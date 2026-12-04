@@ -2,11 +2,14 @@
 #![recursion_limit = "512"]
 #![allow(dead_code)]
 
+mod app;
+mod commands;
 mod config;
 mod encfilter;
 mod keyboard;
 mod logging;
 mod paths;
+mod pending;
 mod queue;
 mod state;
 mod vbox;

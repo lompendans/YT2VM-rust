@@ -390,6 +390,246 @@
       "py": "ChatPlaysApp.save_settings",
       "rust": "config::save_settings",
       "date": "2026-12-04"
+    },
+    {
+      "py": "save_stats",
+      "rust": "state::save_stats",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "source_label",
+      "rust": "state::source_label",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "overlay_icon_svg",
+      "rust": "state::overlay_icon_svg",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "safe_avatar_url",
+      "rust": "state::safe_avatar_url",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "remember_avatar",
+      "rust": "state::remember_avatar",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "set_vm_status",
+      "rust": "state::set_vm_status",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "vm_status_view",
+      "rust": "state::vm_status_view",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "add_to_history",
+      "rust": "state::add_to_history",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "find_vmx_files",
+      "rust": "app::find_vmx_files",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.log",
+      "rust": "app::App::log",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.set_status",
+      "rust": "app::App::set_status",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.trigger_command",
+      "rust": "app::App::trigger_command",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.trigger_command_chain",
+      "rust": "app::App::trigger_command_chain",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.clear_commands",
+      "rust": "app::App::clear_commands",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._vm_programs",
+      "rust": "App::vm_programs",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._vm_paths",
+      "rust": "App::vm_paths",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._vm_program",
+      "rust": "App::vm_program",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._vm_list",
+      "rust": "App::vm_list",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._vm_list_fetch",
+      "rust": "App::vm_list_fetch",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.osvote_cmd_name",
+      "rust": "App::osvote_cmd_name",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._cfg_int",
+      "rust": "App::cfg_int",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._vm_slug",
+      "rust": "App::vm_slug",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._default_alias",
+      "rust": "App::default_alias",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._osvote_style",
+      "rust": "App::osvote_style",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._builtin_cmd_names",
+      "rust": "App::builtin_cmd_names",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._osvote_direct_aliases",
+      "rust": "App::osvote_direct_aliases",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.votable_vms",
+      "rust": "App::votable_vms",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._os_word",
+      "rust": "App::os_word",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.resolve_vm",
+      "rust": "App::resolve_vm",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._osvote_options_text",
+      "rust": "App::osvote_options_text",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._vote_need",
+      "rust": "App::vote_need",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._b64_filter_on",
+      "rust": "App::b64_filter_on",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._split_chain",
+      "rust": "App::split_chain",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.parse_command",
+      "rust": "App::parse_command",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._ingest_chat",
+      "rust": "App::ingest_chat",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._display_text",
+      "rust": "App::display_text",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._enc_trusted",
+      "rust": "App::enc_trusted",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._is_owner_name",
+      "rust": "App::is_owner_name",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._enc_is_blocked",
+      "rust": "App::enc_is_blocked",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._enc_policy",
+      "rust": "App::enc_policy",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._guard_payload",
+      "rust": "App::guard_payload",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._hide_payload",
+      "rust": "App::hide_payload",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._offenders_file",
+      "rust": "App::offenders_file",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._load_offenders",
+      "rust": "App::load_offenders",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._save_offenders",
+      "rust": "App::save_offenders",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._security_gate",
+      "rust": "App::security_gate",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._command_power_ok",
+      "rust": "App::command_power_ok",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._chat_pane_msg",
+      "rust": "App::chat_pane_msg",
+      "date": "2026-12-04"
     }
   ]
 }
