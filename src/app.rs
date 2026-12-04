@@ -105,6 +105,7 @@ pub struct AppState {
     pub replay_buffer: VecDeque<Value>,
     pub ai_last_chain: f64,
     pub ai_cmd_t: HashMap<(String, String), f64>,
+    pub automations: Vec<Value>,
     pub executor_tick: f64,
     pub admins: HashSet<String>,
     pub owners: HashSet<String>,
@@ -171,6 +172,7 @@ pub struct App {
     pub ai: std::sync::Arc<crate::ai::AIAgent>,
     pub ai_capture: Mutex<Option<Vec<String>>>,
     pub ai_probe_res: Mutex<Option<Value>>,
+    pub threads: crate::chatplays::Threads,
     me: once_cell::sync::OnceCell<std::sync::Weak<App>>,
 }
 
@@ -213,9 +215,17 @@ impl App {
             app_name: cfg.str("app_name", "YT2VM"),
             relay_host: cfg.str("relay_host", "127.0.0.1"),
             relay_port: cfg.i64("relay_port", 8080),
+            automations: match cfg.get("automations") { Some(Value::Array(a)) => a.clone(), _ => vec![] },
             ..Default::default()
         };
         vbox::G.write().backend = st.backend.clone();
+        crate::votes::set_vote_timeout(match cfg.get("vote_time") {
+            Some(Value::Number(n)) => n.as_f64().map(|v| (v as i64).clamp(15, 900)).unwrap_or(60),
+            Some(Value::String(s)) => s.trim().parse::<i64>().map(|v| v.clamp(15, 900)).unwrap_or(60),
+            Some(Value::Bool(b)) => (*b as i64).clamp(15, 900),
+            None => 60,
+            _ => 60,
+        });
         let cfg = std::sync::Arc::new(RwLock::new(cfg));
         let qcfg = cfg.clone();
         let dcfg = cfg.clone();
@@ -240,6 +250,7 @@ impl App {
             ai: crate::ai::AIAgent::new(acfg),
             ai_capture: Mutex::new(None),
             ai_probe_res: Mutex::new(None),
+            threads: Default::default(),
             me: once_cell::sync::OnceCell::new(),
         }
     }

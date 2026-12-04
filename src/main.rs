@@ -4,6 +4,7 @@
 
 mod ai;
 mod app;
+mod chatplays;
 mod commands;
 mod config;
 mod crash;

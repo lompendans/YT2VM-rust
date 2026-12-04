@@ -2215,6 +2215,176 @@
       "py": "ChatPlaysApp._ai_chat_feed",
       "rust": "App::ai_chat_feed (ai.rs)",
       "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._help_oneliner",
+      "rust": "App::help_oneliner (chatplays.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._send_help",
+      "rust": "App::send_help (chatplays.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._trace_report",
+      "rust": "App::trace_report (chatplays.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.toggle_osvoting",
+      "rust": "App::set_osvoting (chatplays.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.switch_to_vm",
+      "rust": "App::switch_to_vm (chatplays.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.os_vote",
+      "rust": "App::os_vote (chatplays.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._mod_changevm",
+      "rust": "App::mod_changevm (chatplays.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.pause_vm",
+      "rust": "App::pause_vm (chatplays.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.resume_vm",
+      "rust": "App::resume_vm (chatplays.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.quick_snapshot",
+      "rust": "App::quick_snapshot (chatplays.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.add_automation",
+      "rust": "App::add_automation (chatplays.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.del_automation",
+      "rust": "App::del_automation (chatplays.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.automation_loop",
+      "rust": "App::automation_loop (chatplays.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._run_automation_now",
+      "rust": "App::run_automation_now (chatplays.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._clear_automations",
+      "rust": "App::clear_automations (chatplays.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._add_automation_preset",
+      "rust": "App::add_automation_preset (chatplays.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._replay_update",
+      "rust": "App::replay_update (chatplays.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.start_replay",
+      "rust": "App::start_replay (chatplays.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.stop_replay",
+      "rust": "App::stop_replay (chatplays.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._replay_loop",
+      "rust": "App::replay_loop (chatplays.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._run_bg",
+      "rust": "App::run_bg (chatplays.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.save_session_data_threadsafe",
+      "rust": "App::save_session_data_threadsafe (chatplays.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._manual_cmd",
+      "rust": "App::manual_cmd (chatplays.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._handle_terminal_cmd",
+      "rust": "App::handle_terminal_cmd (chatplays.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.start_terminal_thread",
+      "rust": "App::start_terminal_thread (chatplays.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.extract_all_msgs",
+      "rust": "App::extract_all_msgs (chatplays.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.spawn_multistream",
+      "rust": "App::spawn_multistream (chatplays.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._check_runtime_health",
+      "rust": "App::check_runtime_health (chatplays.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._dll_watch",
+      "rust": "App::dll_watch (chatplays.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.error_watcher_loop",
+      "rust": "App::error_watcher_loop (chatplays.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._freeze_watchdog",
+      "rust": "App::freeze_watchdog (chatplays.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._heartbeat_loop",
+      "rust": "App::heartbeat_loop (chatplays.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.start_app_threads",
+      "rust": "App::start_app_threads (chatplays.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.on_closing",
+      "rust": "App::on_closing (chatplays.rs)",
+      "date": "2026-12-04"
     }
   ]
 }

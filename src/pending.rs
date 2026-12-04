@@ -18,26 +18,6 @@ fn not_ported(name: &'static str) {
 }
 
 impl App {
-    pub fn send_help(&self, _user: &str, _is_mod: bool, _is_admin: bool, _is_owner: bool, _src: &str) {
-        not_ported("_send_help");
-    }
-    pub fn mod_changevm(&self, _user: &str, _arg: &str, _is_owner: bool) {
-        not_ported("_mod_changevm");
-    }
-    pub fn os_vote(&self, _user: &str, _arg: &str, _direct: bool) {
-        not_ported("os_vote");
-    }
-    pub fn trace_report(&self, _n: usize) -> String {
-        not_ported("_trace_report");
-        "trace report is not ported yet".into()
-    }
-    /// Python runs this on a thread; the port must do the same.
-    pub fn switch_to_vm(&self, _name: &str) {
-        not_ported("switch_to_vm");
-    }
-    pub fn start_replay(&self) {
-        not_ported("start_replay");
-    }
     /// Ported: yt2vm.py _chat_pane_msg (lives here until the window module exists).
     pub fn chat_pane_msg(&self, user: &str, text: &str, is_mod: bool, is_owner: bool, src: &str) {
         let label = crate::state::source_label(src);

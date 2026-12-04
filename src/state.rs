@@ -52,6 +52,9 @@ pub fn source_label(src: &str) -> &'static str {
     }
 }
 
+/// When this process started (Python script_start_time).
+pub static SCRIPT_START: once_cell::sync::Lazy<f64> = once_cell::sync::Lazy::new(now_f);
+
 pub fn add_to_history(user: &str, msg: &str, tag: &str, is_mod: bool, is_owner: bool, src: &str, avatar: &str) {
     let label = source_label(src);
     let mut name = user.to_string();

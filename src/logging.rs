@@ -174,6 +174,11 @@ pub fn plog_throttled(key: &str, tag: &str, msg: &str, every: f64, on_change: bo
 
 static TRACE_COUNTS: Lazy<Mutex<HashMap<String, u64>>> = Lazy::new(Default::default);
 
+/// (where, count) of every swallowed error so far (Python `_trace_counts`).
+pub fn trace_counts() -> Vec<(String, u64)> {
+    TRACE_COUNTS.lock().iter().map(|(k, v)| (k.clone(), *v)).collect()
+}
+
 /// Record a swallowed error (Python `_trace`).
 pub fn trace(where_: &str, err: &dyn std::fmt::Display) {
     let key = where_.to_string();

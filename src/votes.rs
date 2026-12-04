@@ -8,8 +8,17 @@ use parking_lot::Mutex;
 use serde_json::{json, Value};
 use std::collections::{HashMap, HashSet};
 
-/// Seconds a vote stays open (yt2vm.py global `vote_timeout`).
-pub const VOTE_TIMEOUT: i64 = 60;
+/// Seconds a vote stays open (yt2vm.py global `vote_timeout`, config "vote_time", 15-900).
+static VOTE_TIMEOUT: std::sync::atomic::AtomicI64 = std::sync::atomic::AtomicI64::new(60);
+
+pub fn vote_timeout() -> i64 {
+    VOTE_TIMEOUT.load(std::sync::atomic::Ordering::Relaxed)
+}
+
+/// Startup: clamp to 15-900 (bad values fall back to 60). The settings page sets it unclamped, like Python.
+pub fn set_vote_timeout(v: i64) {
+    VOTE_TIMEOUT.store(v, std::sync::atomic::Ordering::Relaxed);
+}
 
 #[derive(Clone, Debug, Default)]
 pub struct Vote {
@@ -19,16 +28,18 @@ pub struct Vote {
     pub expires: f64,
     /// OS votes (!osvote) share the table but don't count toward the 3-vote limit.
     pub os: bool,
+    /// The VM an OS vote is for (Python entry["os"]).
+    pub os_name: String,
     /// Extra keys OS votes keep (options, tallies). Unused until os_vote is ported.
     pub extra: serde_json::Map<String, Value>,
 }
 
 impl Vote {
     fn new(user: &str, target: i64, now: f64) -> Self {
-        Vote { voters: HashSet::from([user.to_string()]), target, start_time: now, expires: now + VOTE_TIMEOUT as f64, ..Default::default() }
+        Vote { voters: HashSet::from([user.to_string()]), target, start_time: now, expires: now + vote_timeout() as f64, ..Default::default() }
     }
     fn end(&self) -> f64 {
-        if self.expires > 0.0 { self.expires } else { self.start_time + VOTE_TIMEOUT as f64 }
+        if self.expires > 0.0 { self.expires } else { self.start_time + vote_timeout() as f64 }
     }
 }
 
@@ -139,7 +150,7 @@ impl App {
                     votes.pop(vote_type);
                     msgs.push(format!("{low} passed, running it now."));
                 } else {
-                    msgs.push(format!("{user} started a {low} vote: 1/{target}. Type {low} to join ({VOTE_TIMEOUT}s)."));
+                    msgs.push(format!("{user} started a {low} vote: 1/{target}. Type {low} to join ({}s).", vote_timeout()));
                 }
             } else {
                 plog("VOTE", format!("{user} tried to start {vote_type} but 3 votes are already running"));

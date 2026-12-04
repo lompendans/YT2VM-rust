@@ -321,7 +321,7 @@ impl App {
             }
             "!vmswitch" => {
                 if !a.is_empty() {
-                    self.switch_to_vm(a);
+                    self.switch_to_vm(a, "", "[console]");
                 }
             }
             "!backend" => {
