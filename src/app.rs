@@ -49,6 +49,8 @@ pub enum UiEvent {
     Title(String),
     /// low_power changed: re-apply animation level
     ApplyMotionLevel,
+    /// Ask the window to run one of its refresh routines (Python self.ui(self._xxx)), by name.
+    Call(String),
 }
 
 #[derive(Default)]
@@ -106,6 +108,29 @@ pub struct AppState {
     pub exec_current: String,
     pub exec_started: f64,
     pub exec_done: Option<(String, String, String)>,
+    // vm control
+    pub vnc_port: u16,
+    pub vnc_password: String,
+    pub vnc_keymap: String,
+    pub vmrun_path: String,
+    pub active_url: String,
+    pub twenty_four_seven_mode: bool,
+    pub osvoting_enabled: bool,
+    pub maint_start_t: f64,
+    pub maintenance_gen: u64,
+    pub last_success_time: f64,
+    pub last_escalation_t: f64,
+    pub last_efail_t: f64,
+    pub vm_start_time: f64,
+    pub os_last_switch: f64,
+    pub last_vnc_warn: f64,
+    pub last_com_rebuild_time: f64,
+    pub main_heartbeat: f64,
+    pub vnc_status: Option<(String, String)>,
+    pub app_name: String,
+    pub relay_host: String,
+    pub relay_port: i64,
+    pub song_paused: bool,
 }
 
 pub struct App {
@@ -118,6 +143,8 @@ pub struct App {
     pub ui_rx: Receiver<UiEvent>,
     pub running: std::sync::atomic::AtomicBool,
     pub votes: crate::votes::VoteTable,
+    pub vmware: Mutex<Option<std::sync::Arc<crate::vmware::VMwareController>>>,
+    pub maintenance_lock: Mutex<()>,
 }
 
 impl App {
@@ -140,6 +167,24 @@ impl App {
             last_command_time: now_f(),
             ultra_speed: cfg.bool("ultra_speed", false),
             pico_target: cfg.str("pico_target", "vm"),
+            vnc_port: match cfg.get("vnc_port") {
+                Some(Value::Number(n)) => n.as_u64().unwrap_or(5900) as u16,
+                Some(Value::String(s)) => s.trim().parse().unwrap_or(5900),
+                _ => 5900,
+            },
+            vnc_password: cfg.str("vnc_password", "1234"),
+            vnc_keymap: cfg.str("vnc_keymap", "us"),
+            vmrun_path: { let p = cfg.str("vmrun_path", ""); if p.is_empty() { vbox::find_vmrun() } else { p } },
+            active_url: cfg.str("youtube_url", ""),
+            twenty_four_seven_mode: cfg.bool("auto_start", false),
+            osvoting_enabled: cfg.bool("osvoting_enabled", false),
+            maint_start_t: now_f(),
+            last_success_time: now_f(),
+            last_cmd_ok_t: now_f(),
+            main_heartbeat: now_f(),
+            app_name: cfg.str("app_name", "YT2VM"),
+            relay_host: cfg.str("relay_host", "127.0.0.1"),
+            relay_port: cfg.i64("relay_port", 8080),
             ..Default::default()
         };
         vbox::G.write().backend = st.backend.clone();
@@ -156,6 +201,8 @@ impl App {
             ui_rx,
             running: std::sync::atomic::AtomicBool::new(true),
             votes: Default::default(),
+            vmware: Mutex::new(None),
+            maintenance_lock: Mutex::new(()),
         }
     }
 

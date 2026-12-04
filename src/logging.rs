@@ -411,3 +411,45 @@ pub fn console_log(level: &str, msg: &str) {
         let _ = writeln!(f, "[{date} {ts}] [{}] {}", level.to_lowercase(), msg.to_lowercase());
     }
 }
+
+// ---------------------------------------------------------------- threads
+/// Threads started with `spawn` (name, started at). Rust can't read other threads' stacks,
+/// so the stack dump lists these plus the calling thread's backtrace.
+pub static THREADS: Lazy<Mutex<Vec<(String, std::thread::ThreadId, f64)>>> = Lazy::new(Default::default);
+
+/// Port of `_spawn`: a named background thread that logs when it starts and when it dies.
+pub fn spawn<F: FnOnce() + Send + 'static>(name: &str, f: F) -> Option<std::thread::JoinHandle<()>> {
+    let nm = name.to_string();
+    std::thread::Builder::new()
+        .name(nm.clone())
+        .spawn(move || {
+            let id = std::thread::current().id();
+            THREADS.lock().push((nm.clone(), id, crate::state::now_f()));
+            plog_verbose("THREAD", format!("started '{nm}'"));
+            let r = std::panic::catch_unwind(std::panic::AssertUnwindSafe(f));
+            THREADS.lock().retain(|t| t.1 != id);
+            if let Err(e) = r {
+                let m = e.downcast_ref::<String>().cloned().or_else(|| e.downcast_ref::<&str>().map(|s| s.to_string())).unwrap_or_default();
+                plog("THREAD", format!("'{nm}' died: panic: {m}\n{}", std::backtrace::Backtrace::force_capture()));
+            }
+        })
+        .ok()
+}
+
+/// Port of `_dump_all_stacks`.
+pub fn dump_all_stacks(reason: &str) -> String {
+    let bar = "=".repeat(70);
+    let mut lines = vec![bar.clone(), format!("[{}] STACK DUMP - {reason}", now_str()), bar];
+    for (name, id, t) in THREADS.lock().iter() {
+        lines.push(format!("--- thread '{name}' ({id:?}, running {:.0}s) ---", crate::state::now_f() - t));
+    }
+    let cur = std::thread::current();
+    lines.push(format!("--- thread '{}' (current) ---", cur.name().unwrap_or("?")));
+    for l in std::backtrace::Backtrace::force_capture().to_string().lines().take(60) {
+        lines.push(format!("    {l}"));
+    }
+    let blob = lines.join("\n");
+    write_log(&paths::crash_log(), &format!("\n{blob}\n\n"));
+    plog("STACKS", &blob);
+    blob
+}

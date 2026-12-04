@@ -163,22 +163,24 @@ impl App {
         plog("VOTE", format!("vote PASSED: {clean} - executing"));
         match clean {
             "skipsong" | "stopsong" => {
-                self.obs_media_action("OBS_WEBSOCKET_MEDIA_INPUT_ACTION_STOP");
+                crate::obs::obs_media_action("OBS_WEBSOCKET_MEDIA_INPUT_ACTION_STOP");
                 self.clear_current_song();
             }
-            "pausesong" => self.obs_media_action("OBS_WEBSOCKET_MEDIA_INPUT_ACTION_PAUSE"),
-            "resumesong" => self.obs_media_action("OBS_WEBSOCKET_MEDIA_INPUT_ACTION_PLAY"),
+            "pausesong" => crate::obs::obs_media_action("OBS_WEBSOCKET_MEDIA_INPUT_ACTION_PAUSE"),
+            "resumesong" => crate::obs::obs_media_action("OBS_WEBSOCKET_MEDIA_INPUT_ACTION_PLAY"),
             "votereplay" => {
-                self.obs_media_action("OBS_WEBSOCKET_MEDIA_INPUT_ACTION_RESTART");
-                // Python plays again 1 s later on a thread; the OBS module will own that once ported.
-                self.obs_media_action_later("OBS_WEBSOCKET_MEDIA_INPUT_ACTION_PLAY", 1.0);
+                crate::obs::obs_media_action("OBS_WEBSOCKET_MEDIA_INPUT_ACTION_RESTART");
+                std::thread::spawn(|| {
+                    std::thread::sleep(std::time::Duration::from_secs(1));
+                    crate::obs::obs_media_action("OBS_WEBSOCKET_MEDIA_INPUT_ACTION_PLAY");
+                });
             }
             "voteshuffle" | "voterandom" => {
                 self.shuffle_music_queue();
                 self.log("[system]", "[vote] music queue shuffled.", "sysmsg");
             }
             "votedrop" => {
-                self.obs_media_action("OBS_WEBSOCKET_MEDIA_INPUT_ACTION_STOP");
+                crate::obs::obs_media_action("OBS_WEBSOCKET_MEDIA_INPUT_ACTION_STOP");
                 self.clear_current_song();
                 self.log("[system]", "[vote] current song dropped.", "sysmsg");
             }

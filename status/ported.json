@@ -735,6 +735,561 @@
       "py": "ChatPlaysApp.send_flash",
       "rust": "modcmds::App::send_flash",
       "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._do_vm_maintenance",
+      "rust": "vmctl::do_vm_maintenance",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._do_vm_maintenance_run",
+      "rust": "vmctl::do_vm_maintenance_run",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._do_vm_maintenance_inner",
+      "rust": "vmctl::do_vm_maintenance_inner",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._changevm_cross",
+      "rust": "vmctl::changevm_cross",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._start_vm_safely",
+      "rust": "vmctl::start_vm_safely",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._vmware_wait_running",
+      "rust": "vmctl::vmware_wait_running",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._vmware_wait_ready",
+      "rust": "vmctl::vmware_wait_ready",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._teardown_com_session",
+      "rust": "vmctl::teardown_com_session",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._vbox_pids",
+      "rust": "vmctl::vbox_pids",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._kill_vbox_global",
+      "rust": "vmctl::kill_vbox_global",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._kill_vbox_tasks",
+      "rust": "vmctl::kill_vbox_tasks",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._dismiss_crash_dialogs",
+      "rust": "vmctl::dismiss_crash_dialogs",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._dismiss_crash_dialogs_linux",
+      "rust": "vmctl::dismiss_crash_dialogs_linux",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._crash_dialog_watcher",
+      "rust": "vmctl::crash_dialog_watcher",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._vm_state",
+      "rust": "vmctl::vm_state",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._escalate_recovery",
+      "rust": "vmctl::escalate_recovery",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._idle",
+      "rust": "vmctl::idle",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.vm_health_watchdog",
+      "rust": "vmctl::vm_health_watchdog",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._flag_com_error",
+      "rust": "vmctl::flag_com_error",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._pick_switch",
+      "rust": "vmctl::pick_switch",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._apply_switch",
+      "rust": "vmctl::apply_switch",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._advance_vm_state",
+      "rust": "vmctl::advance_vm_state",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.switch_backend",
+      "rust": "vmctl::switch_backend",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.set_backend",
+      "rust": "vmctl::set_backend",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._vmware",
+      "rust": "vmctl::App::vmware",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._vmware_exec",
+      "rust": "vmctl::vmware_exec",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._vnc_status_work",
+      "rust": "vmctl::vnc_status_work",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._capture_vm_png",
+      "rust": "vmctl::capture_vm_png",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._relaunch_self",
+      "rust": "vmctl::relaunch_self",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.hard_watchdog_loop",
+      "rust": "vmctl::hard_watchdog_loop",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._wincom_connect",
+      "rust": "vbcom::wincom_connect",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._ensure_com_session",
+      "rust": "vbcom::ensure_com_session",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._raw_put",
+      "rust": "vbcom::App::send_scancodes_com",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._send_scancodes",
+      "rust": "vbcom::App::send_scancodes_com",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._mouse_api",
+      "rust": "vbcom::App::has_mouse",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._mouse_flag",
+      "rust": "vbcom::App::mouse_caps",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._mouse_caps",
+      "rust": "vbcom::mouse_caps",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._vb_screen",
+      "rust": "vbcom::vb_screen",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._mouse_pos",
+      "rust": "vbcom::mouse_pos",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._mouse_reconnect",
+      "rust": "vbcom::mouse_reconnect",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._mouse_unavailable",
+      "rust": "vbcom::mouse_unavailable",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._mouse_send",
+      "rust": "vbcom::mouse_send",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._mouse_binding_error",
+      "rust": "vbcom::App::mouse_send",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._mouse_event",
+      "rust": "vbcom::mouse_event",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._mouse_abs",
+      "rust": "vbcom::mouse_abs",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._mouse_click",
+      "rust": "vbcom::mouse_click",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._mouse_drag",
+      "rust": "vbcom::mouse_drag",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._vboxapi_get_vbox",
+      "rust": "vbcom::reconnect_global",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._vboxapi_session",
+      "rust": "vbcom::App::wincom_connect",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._try_vboxapi_fallback",
+      "rust": "vbcom::App::ensure_com_session",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "parse_combo_keys",
+      "rust": "vmware::parse_combo_keys",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "load_saved_vnc_pass",
+      "rust": "vmware::load_saved_vnc_pass",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "save_vnc_pass",
+      "rust": "vmware::save_vnc_pass",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "get_local_ipv4",
+      "rust": "vmware::get_local_ipv4",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_tcp_listening",
+      "rust": "vmware::tcp_listening",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "kill_vnc_squatters",
+      "rust": "vmware::kill_vnc_squatters",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "pick_free_vnc_port",
+      "rust": "vmware::pick_free_vnc_port",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "vnc_port_conflict",
+      "rust": "vmware::vnc_port_conflict",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "build_vnc_translation",
+      "rust": "vmware::build_vnc_translation",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_layout_can_type",
+      "rust": "vmware::layout_can_type",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "vnc_char_for",
+      "rust": "vmware::vnc_char_for",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "VMwareController.__init__",
+      "rust": "vmware::VMwareController::_init__",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "VMwareController._host_type",
+      "rust": "vmware::VMwareController::host_type",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "VMwareController._vmrun",
+      "rust": "vmware::VMwareController::vmrun",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "VMwareController.available",
+      "rust": "vmware::VMwareController::available",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "VMwareController.list_running",
+      "rust": "vmware::VMwareController::list_running",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "VMwareController.is_running",
+      "rust": "vmware::VMwareController::is_running",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "VMwareController.start",
+      "rust": "vmware::VMwareController::start",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "VMwareController.stop",
+      "rust": "vmware::VMwareController::stop",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "VMwareController.reset",
+      "rust": "vmware::VMwareController::reset",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "VMwareController.suspend",
+      "rust": "vmware::VMwareController::suspend",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "VMwareController.list_snapshots",
+      "rust": "vmware::VMwareController::list_snapshots",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "VMwareController.take_snapshot",
+      "rust": "vmware::VMwareController::take_snapshot",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "VMwareController.revert_snapshot",
+      "rust": "vmware::VMwareController::revert_snapshot",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "VMwareController.delete_snapshot",
+      "rust": "vmware::VMwareController::delete_snapshot",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "VMwareController.read_vmx_vnc",
+      "rust": "vmware::VMwareController::read_vmx_vnc",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "VMwareController.resolve_port_conflict",
+      "rust": "vmware::VMwareController::resolve_port_conflict",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "VMwareController.ensure_vnc_in_vmx",
+      "rust": "vmware::VMwareController::ensure_vnc_in_vmx",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "VMwareController.config_get",
+      "rust": "vmware::VMwareController::config_get",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "VMwareController._clear_stuck_modifiers",
+      "rust": "vmware::VMwareController::clear_stuck_modifiers",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "VMwareController._ask_vnc_password",
+      "rust": "vmware::VMwareController::ask_vnc_password",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "VMwareController._port_open",
+      "rust": "vmware::VMwareController::port_open",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "VMwareController.connect",
+      "rust": "vmware::VMwareController::connect",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "VMwareController.disconnect",
+      "rust": "vmware::VMwareController::disconnect",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "VMwareController._screen_size",
+      "rust": "vmware::VMwareController::screen_size",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "VMwareController._clamp",
+      "rust": "vmware::VMwareController::clamp",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "VMwareController._ensure_pos",
+      "rust": "vmware::VMwareController::ensure_pos",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "VMwareController._need",
+      "rust": "vmware::VMwareController::need",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "VMwareController._need_locked",
+      "rust": "vmware::VMwareController::need_locked",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "VMwareController._alt_numpad",
+      "rust": "vmware::VMwareController::alt_numpad",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "VMwareController._flush",
+      "rust": "vmware::VMwareController::flush",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "VMwareController.type_text",
+      "rust": "vmware::VMwareController::type_text",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "VMwareController.press_key",
+      "rust": "vmware::VMwareController::press_key",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "VMwareController.key_combo",
+      "rust": "vmware::VMwareController::key_combo",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "VMwareController.click",
+      "rust": "vmware::VMwareController::click",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "VMwareController.test_connection",
+      "rust": "vmware::VMwareController::test_connection",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "VMwareController.move_abs",
+      "rust": "vmware::VMwareController::move_abs",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "VMwareController.move_rel",
+      "rust": "vmware::VMwareController::move_rel",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "VMwareController.scroll",
+      "rust": "vmware::VMwareController::scroll",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "VMwareController.drag",
+      "rust": "vmware::VMwareController::drag",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "obs_reachable",
+      "rust": "obs::obs_reachable",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_obs_note_fail",
+      "rust": "obs::note_fail",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_obs_managed_scenes",
+      "rust": "obs::managed_scenes",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_obs_client",
+      "rust": "obs::obs_client",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_obs_current_scene",
+      "rust": "obs::ObsClient::current_scene",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_obs_scene_worker",
+      "rust": "obs::scene_worker",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "obs_scene_guard",
+      "rust": "obs::obs_scene_guard",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "set_obs_scene",
+      "rust": "obs::set_obs_scene",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.obs_media_action",
+      "rust": "obs::obs_media_action",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_dump_all_stacks",
+      "rust": "logging::dump_all_stacks",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_spawn",
+      "rust": "logging::spawn",
+      "date": "2026-12-04"
     }
   ]
 }

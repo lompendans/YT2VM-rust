@@ -10,13 +10,20 @@ mod executor;
 mod keyboard;
 mod logging;
 mod modcmds;
+mod obs;
 mod paths;
 mod pending;
 mod queue;
+mod rfb;
 mod state;
+mod vbcom;
 mod vbox;
+mod vmctl;
 mod vminput;
+mod vmware;
 mod votes;
+#[cfg(windows)]
+mod win32dlg;
 
 fn main() {
     paths::enter_appdir();

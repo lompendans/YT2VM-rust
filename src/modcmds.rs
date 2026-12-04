@@ -176,7 +176,7 @@ impl App {
             }
             "!scene" => {
                 if !a.is_empty() {
-                    self.set_obs_scene(a);
+                    crate::obs::set_obs_scene(a);
                     sys(&format!("scene -> {a}"));
                 }
             }
@@ -272,7 +272,7 @@ impl App {
                 sys(&format!("vm protection -> {st}"));
             }
             "!killvnc" | "!killtightvnc" => {
-                let k = self.kill_vnc_squatters("mod command");
+                let k = crate::vmware::kill_vnc_squatters("mod command");
                 flash(&if k.is_empty() { "no host vnc running".to_string() } else { format!("stopped host vnc: {}", k.join(", ")) }, "warn", 6);
             }
             "!altgr" => {
@@ -330,7 +330,7 @@ impl App {
             }
             "!modhelp" => flash("mod cmds: ban/timeout/whois/slowmode/purge/scene/flash/lockdown/vmstatus/snapshotnow", "info", 12),
             "!skip" => {
-                self.obs_media_action("OBS_WEBSOCKET_MEDIA_INPUT_ACTION_STOP");
+                crate::obs::obs_media_action("OBS_WEBSOCKET_MEDIA_INPUT_ACTION_STOP");
                 self.clear_current_song();
                 flash("song skipped", "info", 4);
             }

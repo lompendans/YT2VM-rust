@@ -75,9 +75,12 @@ impl App {
         done
     }
 
-    /// Send scancodes to the VM. COM path not ported yet: always uses VBoxManage.
+    /// Send scancodes to the VM (COM keyboard, or VBoxManage in cli_input mode).
+    /// Errors are flagged for the watchdog; callers that need them use send_scancodes_com.
     pub fn send_scancodes(&self, seq: &[u32]) {
-        self.cli_put_scancodes(seq);
+        if let Err(e) = self.send_scancodes_com(seq) {
+            crate::logging::trace("ChatPlaysApp._send_scancodes", &e);
+        }
     }
 
     pub fn press(&self, seq: &[u32]) {
@@ -132,9 +135,9 @@ impl App {
         }
     }
 
-    /// yt2vm.py `self.cli_input`: true when keys go through VBoxManage. Always true until COM is ported.
+    /// yt2vm.py `self.cli_input`: true when keys go through VBoxManage instead of COM.
     pub fn cli_input(&self) -> bool {
-        true
+        crate::vbcom::cli_input()
     }
 
     /// yt2vm.py `self.executor_tick = time.time()` (the executor watchdog heartbeat).

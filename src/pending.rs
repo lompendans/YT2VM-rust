@@ -21,12 +21,6 @@ impl App {
     pub fn discord_announce(&self, _text: &str) {
         // Discord bridge not ported yet
     }
-    pub fn obs_media_action(&self, _action: &str) {
-        not_ported("obs_media_action");
-    }
-    pub fn obs_media_action_later(&self, _action: &str, _delay: f64) {
-        not_ported("obs_media_action");
-    }
     pub fn clear_current_song(&self) {
         not_ported("music player");
     }
@@ -61,17 +55,10 @@ impl App {
     pub fn os_vote(&self, _user: &str, _arg: &str, _direct: bool) {
         not_ported("os_vote");
     }
-    pub fn set_obs_scene(&self, _scene: &str) {
-        not_ported("set_obs_scene");
-    }
     /// (current song title, songs queued)
     pub fn music_now(&self) -> (String, usize) {
         not_ported("music player");
         ("nothing".into(), 0)
-    }
-    pub fn kill_vnc_squatters(&self, _why: &str) -> Vec<String> {
-        not_ported("kill_vnc_squatters");
-        Vec::new()
     }
     pub fn trace_report(&self, _n: usize) -> String {
         not_ported("_trace_report");
@@ -81,24 +68,11 @@ impl App {
     pub fn switch_to_vm(&self, _name: &str) {
         not_ported("switch_to_vm");
     }
-    pub fn kill_vbox_global(&self) {
-        not_ported("_kill_vbox_global");
-    }
-    pub fn dismiss_crash_dialogs(&self) {
-        not_ported("_dismiss_crash_dialogs");
-    }
-    pub fn kill_vbox_tasks(&self) {
-        not_ported("_kill_vbox_tasks");
-    }
     pub fn start_replay(&self) {
         not_ported("start_replay");
     }
     pub fn discord_on_blocked(&self, _user: &str, _why: &str, _reference: Option<&str>, _listed: bool, _note: &str) {
         not_ported("DiscordBridge.on_blocked");
-    }
-    pub fn do_vm_maintenance(&self, _action: &str, _arg: &str, _user: &str) -> bool {
-        not_ported("_do_vm_maintenance");
-        false
     }
     pub fn discord_maint(&self, _text: &str, _ok: bool) {
         not_ported("_discord_maint");
@@ -108,40 +82,6 @@ impl App {
     }
     pub fn ai_on_exec(&self, _cmd: &str, _arg: &str, _user: &str) {
         // the AI player is not ported yet
-    }
-    pub fn flag_com_error(&self, _err: &str) {
-        // COM session not ported yet (CLI input only)
-    }
-    pub fn ensure_com_session(&self) -> bool {
-        not_ported("_ensure_session (COM)");
-        false
-    }
-    pub fn mouse_click(&self, _button: i64, _times: i64) -> Result<(), String> {
-        not_ported("mouse (COM IMouse)");
-        Ok(())
-    }
-    pub fn mouse_event(&self, _dx: i64, _dy: i64, _dz: i64, _buttons: i64) -> Result<(), String> {
-        not_ported("mouse (COM IMouse)");
-        Ok(())
-    }
-    pub fn mouse_abs(&self, _x: i64, _y: i64, _buttons: i64) -> Result<(), String> {
-        not_ported("mouse (COM IMouse)");
-        Ok(())
-    }
-    pub fn mouse_drag(&self, _dx: i64, _dy: i64) -> Result<(), String> {
-        not_ported("mouse (COM IMouse)");
-        Ok(())
-    }
-    pub fn vmware_exec(&self, _cmd: &str, _arg: &str) -> Result<(), String> {
-        not_ported("VMwareController");
-        Ok(())
-    }
-    pub fn vmware_is_running(&self) -> Result<bool, String> {
-        not_ported("VMwareController");
-        Ok(false)
-    }
-    pub fn vmware_disconnect(&self) {
-        not_ported("VMwareController");
     }
     pub fn pico_connected(&self) -> bool {
         false
