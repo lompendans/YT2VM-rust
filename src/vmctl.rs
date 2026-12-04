@@ -637,7 +637,7 @@ impl App {
         if pids.is_empty() {
             if let Some(r) = run(&["wmic", "process", "where", "name='VirtualBoxVM.exe'", "get", "processid,commandline", "/format:list"], 12) {
                 let mut block = std::collections::HashMap::<String, String>::new();
-                let mut flush = |b: &mut std::collections::HashMap<String, String>, pids: &mut Vec<String>| {
+                let flush = |b: &mut std::collections::HashMap<String, String>, pids: &mut Vec<String>| {
                     let cl = b.get("commandline").cloned().unwrap_or_default().to_lowercase();
                     let pid = b.get("processid").cloned().unwrap_or_default();
                     if !target.is_empty() && cl.contains(&target) && !pid.is_empty() && pid.chars().all(|c| c.is_ascii_digit()) {

@@ -1300,6 +1300,231 @@
       "py": "app_icon_bytes",
       "rust": "web::app_icon_bytes",
       "date": "2026-12-04"
+    },
+    {
+      "py": "platform_report",
+      "rust": "crash::platform_report",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_warn_if_ui_thread",
+      "rust": "crash::warn_if_ui_thread",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_disable_quickedit",
+      "rust": "crash::disable_quickedit",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_rss_mb",
+      "rust": "crash::rss_mb",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_ex_where",
+      "rust": "crash::ex_where",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_crash_line",
+      "rust": "crash::crash_line",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_sys_excepthook",
+      "rust": "crash::install_panic_hook",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_thread_excepthook",
+      "rust": "crash::install_panic_hook",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_hard_exit",
+      "rust": "crash::hard_exit",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_quick_save",
+      "rust": "crash::quick_save",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_sigint_handler",
+      "rust": "crash::sigint_handler",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_install_console_close",
+      "rust": "crash::install_console_close",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_enable_faulthandler",
+      "rust": "crash::enable_faulthandler",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_loaded_dlls",
+      "rust": "crash::loaded_dlls",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_relaunch_allowed",
+      "rust": "crash::relaunch_allowed",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_hide_console",
+      "rust": "crash::hide_console",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_safe_signal",
+      "rust": "crash::install_console_close",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_should_respawn",
+      "rust": "crash::should_respawn",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_qt_excepthook",
+      "rust": "crash::guard_ui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_python_runtime_report",
+      "rust": "(not needed in Rust: no embedded Python runtime)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_runtime_sane",
+      "rust": "(not needed in Rust: no embedded Python runtime)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_missing_packages",
+      "rust": "(not needed in Rust: dependencies are compiled into the binary)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_pip_install",
+      "rust": "(not needed in Rust: dependencies are compiled into the binary)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ensure_packages",
+      "rust": "(not needed in Rust: dependencies are compiled into the binary)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_token_file",
+      "rust": "secrets::token_file",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_dpapi",
+      "rust": "secrets::dpapi",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_clean_token",
+      "rust": "secrets::clean_token",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "discord_token_save",
+      "rust": "secrets::discord_token_save",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "discord_token_load",
+      "rust": "secrets::discord_token_load",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_guest_login_file",
+      "rust": "secrets::guest_login_file",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "guest_password_save",
+      "rust": "secrets::guest_password_save",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "guest_password_load",
+      "rust": "secrets::guest_password_load",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "safe_guest_filename",
+      "rust": "secrets::safe_guest_filename",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_fmt_bytes",
+      "rust": "secrets::fmt_bytes",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_guest_copy_error",
+      "rust": "secrets::guest_copy_error",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "list_serial_ports",
+      "rust": "pico::list_serial_ports",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "PicoController.__init__",
+      "rust": "pico::PicoController::new",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "PicoController.connect",
+      "rust": "pico::connect",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "PicoController.close",
+      "rust": "pico::close",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "PicoController.send_line",
+      "rust": "pico::send_line",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "PicoController.dispatch",
+      "rust": "pico::dispatch",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._apply_pico_target",
+      "rust": "pico::App::apply_pico_target",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.pico_connect",
+      "rust": "pico::App::pico_connect",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.pico_disconnect",
+      "rust": "pico::App::pico_disconnect",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.pico_test",
+      "rust": "pico::App::pico_test",
+      "date": "2026-12-04"
     }
   ]
 }

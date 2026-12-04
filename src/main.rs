@@ -5,6 +5,7 @@
 mod app;
 mod commands;
 mod config;
+mod crash;
 mod encfilter;
 mod executor;
 mod keyboard;
@@ -13,8 +14,10 @@ mod modcmds;
 mod obs;
 mod paths;
 mod pending;
+mod pico;
 mod queue;
 mod rfb;
+mod secrets;
 mod state;
 mod vbcom;
 mod vbox;

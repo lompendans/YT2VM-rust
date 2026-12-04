@@ -526,7 +526,7 @@ impl App {
                 return sz;
             }
         }
-        #[allow(unused_mut)]
+        #[allow(unused_mut, unused_assignments)]
         let mut size: Option<(i64, i64)> = None;
         #[cfg(windows)]
         {

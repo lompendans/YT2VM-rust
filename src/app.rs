@@ -145,6 +145,7 @@ pub struct App {
     pub votes: crate::votes::VoteTable,
     pub vmware: Mutex<Option<std::sync::Arc<crate::vmware::VMwareController>>>,
     pub maintenance_lock: Mutex<()>,
+    pub pico: Mutex<Option<crate::pico::PicoController>>,
 }
 
 impl App {
@@ -203,6 +204,7 @@ impl App {
             votes: Default::default(),
             vmware: Mutex::new(None),
             maintenance_lock: Mutex::new(()),
+            pico: Mutex::new(None),
         }
     }
 

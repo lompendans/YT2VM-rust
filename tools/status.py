@@ -32,6 +32,8 @@ AREAS = [
 ]
 LEFT_OUT_GROUPS = {"Plugins", "Plugin market", "Self-updater", "PluginUI", "_QtModules", "PluginContext",
                    "PluginAPI", "LoadedPlugin", "PluginManager", "UpdateBar"}
+# top-level functions that belong to the self-updater
+LEFT_OUT_NAMES = {"_update_guard_check"}
 LEFT_OUT_METHOD = re.compile(
     r"plugin|market|_docs|docs_|changelog|whats_new|^_?update_(check|install|download|mode|schedule|reschedule|guard|auto|"
     r"progress|ask|restore|set_status|paint|next|prompt)|^build_updates_tab$|^_build_update_card$|^_set_update_(every|mode)$")
@@ -51,7 +53,7 @@ def collect():
         if isinstance(node, (ast.FunctionDef, ast.AsyncFunctionDef)):
             g = area_for(node.lineno)
             fns.append({"py": node.name, "group": g, "lines": node.end_lineno - node.lineno + 1,
-                        "left_out": g in LEFT_OUT_GROUPS})
+                        "left_out": g in LEFT_OUT_GROUPS or node.name in LEFT_OUT_NAMES})
         elif isinstance(node, ast.ClassDef):
             for sub in node.body:
                 if isinstance(sub, (ast.FunctionDef, ast.AsyncFunctionDef)):

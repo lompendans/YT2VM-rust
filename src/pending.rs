@@ -83,13 +83,6 @@ impl App {
     pub fn ai_on_exec(&self, _cmd: &str, _arg: &str, _user: &str) {
         // the AI player is not ported yet
     }
-    pub fn pico_connected(&self) -> bool {
-        false
-    }
-    pub fn pico_dispatch(&self, _cmd: &str, _arg: &str) -> Result<(), String> {
-        not_ported("PicoController");
-        Ok(())
-    }
     /// Ported: yt2vm.py _chat_pane_msg (lives here until the window module exists).
     pub fn chat_pane_msg(&self, user: &str, text: &str, is_mod: bool, is_owner: bool, src: &str) {
         let label = crate::state::source_label(src);
