@@ -182,7 +182,7 @@ pub fn apply(ctx: &egui::Context, t: &Tokens, text_delta: f32) {
     }
     v.widgets.inactive.bg_fill = t.get("raised");
     v.widgets.inactive.weak_bg_fill = t.get("raised");
-    v.widgets.inactive.bg_stroke.color = t.get("line");
+    v.widgets.inactive.bg_stroke = egui::Stroke::new(1.0, t.get("line"));
     v.widgets.inactive.fg_stroke.color = t.get("text");
     v.widgets.hovered.bg_fill = t.get("raised_hover");
     v.widgets.hovered.weak_bg_fill = t.get("raised_hover");
@@ -196,17 +196,18 @@ pub fn apply(ctx: &egui::Context, t: &Tokens, text_delta: f32) {
         s.visuals = v.clone();
         s.spacing.item_spacing = egui::vec2(8.0, 7.0);
         s.spacing.button_padding = egui::vec2(10.0, 5.0);
-        for (ts, base) in [
-            (egui::TextStyle::Body, 14.0),
-            (egui::TextStyle::Button, 14.0),
-            (egui::TextStyle::Small, 11.5),
-            (egui::TextStyle::Heading, 20.0),
-            (egui::TextStyle::Monospace, 13.0),
+        // QF sizes: ui 10 pt body, semi-bold buttons, mono 9.5 pt
+        for (ts, base, fam) in [
+            (egui::TextStyle::Body, pt(10.0), egui::FontFamily::Proportional),
+            (egui::TextStyle::Button, pt(9.5), egui::FontFamily::Name("semi".into())),
+            (egui::TextStyle::Small, pt(8.5), egui::FontFamily::Proportional),
+            (egui::TextStyle::Heading, pt(16.0), egui::FontFamily::Name("semi".into())),
+            (egui::TextStyle::Monospace, pt(9.5), egui::FontFamily::Monospace),
         ] {
-            if let Some(f) = s.text_styles.get_mut(&ts) {
-                f.size = (base + text_delta).max(8.0);
-            }
+            s.text_styles.insert(ts, egui::FontId::new((base + text_delta).max(8.0), fam));
         }
+        s.visuals.widgets.inactive.corner_radius = egui::CornerRadius::same(9);
+        s.spacing.interact_size.y = 30.0;
     });
 }
 
@@ -259,4 +260,56 @@ mod tests {
         assert_eq!(sentence_case("VM CONFIG"), "VM config");
         assert_eq!(sentence_case("open virtualbox now"), "Open VirtualBox now");
     }
+}
+
+// ------------------------------------------------------------------ fonts (_qt_pick_fonts / QF)
+
+/// Load the Qt app's fonts from the system: Segoe UI (ui), Segoe UI Semibold (semi / display),
+/// Cascadia Mono (mono). Missing files fall back to egui's bundled fonts.
+pub fn install_fonts(ctx: &egui::Context) {
+    let dir = std::env::var("WINDIR").map(|w| std::path::PathBuf::from(w).join("Fonts")).unwrap_or_default();
+    let read = |names: &[&str]| names.iter().find_map(|n| std::fs::read(dir.join(n)).ok());
+    let mut defs = egui::FontDefinitions::default();
+    fn add(defs: &mut egui::FontDefinitions, key: &str, bytes: Option<Vec<u8>>, fam: egui::FontFamily) {
+        if let Some(b) = bytes {
+            defs.font_data.insert(key.into(), std::sync::Arc::new(egui::FontData::from_owned(b)));
+            defs.families.entry(fam).or_default().insert(0, key.into());
+        }
+    }
+    add(&mut defs, "ui", read(&["segoeui.ttf"]), egui::FontFamily::Proportional);
+    add(&mut defs, "mono", read(&["CascadiaMono.ttf", "consola.ttf"]), egui::FontFamily::Monospace);
+    let semi = read(&["seguisb.ttf", "segoeuib.ttf"]);
+    let bold = read(&["segoeuib.ttf"]);
+    // named families fall back to the proportional stack for missing glyphs
+    let prop = defs.families.get(&egui::FontFamily::Proportional).cloned().unwrap_or_default();
+    for (name, bytes) in [("semi", semi), ("bold", bold)] {
+        let fam = egui::FontFamily::Name(name.into());
+        defs.families.insert(fam.clone(), prop.clone());
+        add(&mut defs, name, bytes, fam);
+    }
+    ctx.set_fonts(defs);
+}
+
+/// Qt point size -> egui points (96 dpi: 1 pt = 4/3 px).
+pub fn pt(size: f32) -> f32 {
+    size * 4.0 / 3.0
+}
+
+/// QF("ui", size)
+pub fn fui(size: f32) -> egui::FontId {
+    egui::FontId::new(pt(size), egui::FontFamily::Proportional)
+}
+
+/// QF("ui", size, "semi") and QF("display", size) (display defaults to semi-bold)
+pub fn fsemi(size: f32) -> egui::FontId {
+    egui::FontId::new(pt(size), egui::FontFamily::Name("semi".into()))
+}
+
+pub fn fbold(size: f32) -> egui::FontId {
+    egui::FontId::new(pt(size), egui::FontFamily::Name("bold".into()))
+}
+
+/// QF("mono", size)
+pub fn fmono(size: f32) -> egui::FontId {
+    egui::FontId::new(pt(size), egui::FontFamily::Monospace)
 }

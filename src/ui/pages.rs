@@ -3,6 +3,7 @@
 
 use eframe::egui;
 use super::widgets::*;
+use super::theme::{fmono, fsemi, fui};
 use super::{pages2, pages3, Gui};
 use crate::app::App;
 use crate::state::{now_f, LIVE, STATS};
@@ -265,23 +266,27 @@ pub fn scroll(ui: &mut Ui, add: impl FnOnce(&mut Ui)) {
 // ---------------------------------------------------------------------- Dashboard
 fn metric(ui: &mut Ui, g: &Gui, title: &str, val: &str, val_role: &str, sub: &str, trend: (&str, &str), data: Option<(&[f64], &str)>, ok_frac: Option<f32>) {
     let t = g.tok.clone();
-    card(ui, &t, None, None, |ui| {
-        ui.horizontal(|ui| {
-            ui.label(RichText::new(title).size(12.0).strong().color(t.get("muted")));
-            ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
-                ui.label(RichText::new(trend.0).size(11.0).color(t.get(trend.1)));
+    card_pad(ui, &t, None, None, 0, |ui| {
+        egui::Frame::new().inner_margin(egui::Margin { left: 18, right: 18, top: 14, bottom: 0 }).show(ui, |ui| {
+            ui.spacing_mut().item_spacing.y = 1.0;
+            ui.horizontal(|ui| {
+                ui.label(RichText::new(title).font(fsemi(9.0)).color(t.get("muted")));
+                ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
+                    ui.label(RichText::new(trend.0).font(fui(8.5)).color(t.get(trend.1)));
+                });
             });
+            ui.label(RichText::new(val).font(fsemi(23.0)).color(t.get(val_role)));
+            ui.label(RichText::new(sub).font(fui(8.5)).color(t.get("faint")));
         });
-        ui.label(RichText::new(val).size(28.0).color(t.get(val_role)));
-        ui.label(RichText::new(sub).size(11.5).color(t.get("faint")));
         if let Some((d, c)) = data {
             spark(ui, d, t.get(c), 40.0);
         }
         if let Some(f) = ok_frac {
-            // line the bar up with the sparklines' baseline (40 px spark vs 8 px bar)
-            ui.add_space(32.0);
-            okbar(ui, &t, f);
+            // OkBar sits where the sparklines are (40 px), inset 16 px
+            ui.add_space(24.0);
+            egui::Frame::new().inner_margin(egui::Margin { left: 16, right: 16, top: 0, bottom: 4 }).show(ui, |ui| okbar(ui, &t, f));
         }
+        ui.add_space(6.0);
     });
 }
 
@@ -352,18 +357,25 @@ fn dashboard(g: &mut Gui, ui: &mut Ui) {
         ("Overlay server", flask, format!("Port {port}"), "Stopped"),
         ("Real PC", pico_on, "Connected".into(), "Not connected"),
     ];
-    card(ui, &t, None, None, |ui| {
-        ui.columns(6, |cols| {
-            for (i, (nice, on, a, b)) in tiles.iter().enumerate() {
-                cols[i].horizontal(|ui| {
-                    dot(ui, if *on { t.get("ok") } else { t.get("faint") }, 9.0, *on);
-                    ui.vertical(|ui| {
-                        ui.label(RichText::new(*nice).size(11.5).color(t.get("muted")));
-                        ui.label(RichText::new(if *on { a.as_str() } else { b }).strong().color(if *on { t.get("hi") } else { t.get("muted") }));
-                    });
-                });
+    card_pad(ui, &t, None, None, 0, |ui| {
+        let full = ui.max_rect();
+        let cw = full.width() / 6.0;
+        let (rect, _) = ui.allocate_exact_size(egui::vec2(full.width(), 54.0), egui::Sense::hover());
+        for (i, (nice, on, a, b)) in tiles.iter().enumerate() {
+            let x = rect.left() + cw * i as f32;
+            let p = ui.painter();
+            if i > 0 {
+                p.line_segment([egui::pos2(x, rect.top() + 12.0), egui::pos2(x, rect.bottom() - 12.0)], egui::Stroke::new(1.0, t.get("line")));
             }
-        });
+            let c = egui::pos2(x + 26.0, rect.center().y);
+            if *on {
+                let ph = (ui.input(|i| i.time) % 2.0 / 2.0) as f32;
+                p.circle_filled(c, 3.5 + 4.0 * ph, t.get("ok").gamma_multiply(0.35 * (1.0 - ph)));
+            }
+            p.circle_filled(c, 3.5, if *on { t.get("ok") } else { t.get("faint") });
+            p.text(egui::pos2(x + 42.0, rect.center().y - 8.0), egui::Align2::LEFT_CENTER, *nice, fui(8.0), t.get("muted"));
+            p.text(egui::pos2(x + 42.0, rect.center().y + 8.0), egui::Align2::LEFT_CENTER, if *on { a.as_str() } else { b }, fsemi(9.5), if *on { t.get("hi") } else { t.get("muted") });
+        }
     });
     ui.add_space(10.0);
     ui.horizontal_top(|ui| {
@@ -378,7 +390,7 @@ fn dashboard(g: &mut Gui, ui: &mut Ui) {
                     }
                     let enter = r.lost_focus() && ui.input(|i| i.key_pressed(egui::Key::Enter));
                     let active = app.st.lock().active_url.clone();
-                    if button(ui, &t, if chat_on { "Reconnect chat" } else { "Connect chat" }, "primary").clicked() || enter {
+                    if btn(ui, &t, if chat_on { "Reconnect chat" } else { "Connect chat" }, "primary", "md", Some("play"), Some(ui.available_width())).clicked() || enter {
                         app.go_live();
                     }
                     ui.horizontal(|ui| {
@@ -390,14 +402,15 @@ fn dashboard(g: &mut Gui, ui: &mut Ui) {
                 ui.add_space(10.0);
                 card(ui, &t, Some("Machine"), None, |ui| {
                     let (txt, err) = g.status.clone();
-                    if ui.add(egui::Label::new(RichText::new(&txt).size(18.0).color(if err { t.get("bad") } else { t.get("ok") })).sense(egui::Sense::click())).clicked() {
+                    if ui.add(egui::Label::new(RichText::new(&txt).font(fsemi(15.0)).color(if err { t.get("bad") } else { t.get("ok") })).sense(egui::Sense::click())).clicked() {
                         app.cycle_vm();
                     }
                     faint(ui, &t, "Target VM  /  click to cycle");
-                    if button_w(ui, &t, &crate::vbox::vm_name(), "neutral", ui.available_width()).clicked() {
+                    if btn(ui, &t, &crate::vbox::vm_name(), "neutral", "md", Some("machine"), Some(ui.available_width())).clicked() {
                         app.cycle_vm();
                     }
                     let acts = ["Start VM", "Shut down", "Restart", "Revert", "Pause", "Resume", "Snapshot", "Rebuild COM"];
+                    let icons = ["play", "power", "refresh", "undo", "pause", "play", "camera", "wrench"];
                     let w = (ui.available_width() - 8.0) / 2.0;
                     egui::Grid::new("machgrid").spacing([8.0, 8.0]).show(ui, |ui| {
                         for (i, a) in acts.iter().enumerate() {
@@ -406,7 +419,7 @@ fn dashboard(g: &mut Gui, ui: &mut Ui) {
                                 "Revert" => "danger",
                                 _ => "neutral",
                             };
-                            if button_w(ui, &t, a, var, w).clicked() {
+                            if btn(ui, &t, a, var, "sm", Some(icons[i]), Some(w)).clicked() {
                                 match i {
                                     0 => app.vm_action("startvm", ""),
                                     1 => app.vm_action("shutdown", ""),
@@ -428,17 +441,17 @@ fn dashboard(g: &mut Gui, ui: &mut Ui) {
                 card(ui, &t, Some("Chat control"), None, |ui| {
                     let w = (ui.available_width() - 8.0) / 2.0;
                     egui::Grid::new("chatctl").spacing([8.0, 8.0]).show(ui, |ui| {
-                        if button_w(ui, &t, "Toggle chat", "neutral", w).clicked() {
+                        if btn(ui, &t, "Toggle chat", "neutral", "sm", Some("chat"), Some(w)).clicked() {
                             app.toggle_pause_chat();
                         }
-                        if button_w(ui, &t, "Low power", "neutral", w).clicked() {
+                        if btn(ui, &t, "Low power", "neutral", "sm", Some("leaf"), Some(w)).clicked() {
                             toggle_low_power(&app);
                         }
                         ui.end_row();
-                        if button_w(ui, &t, "Export messages", "neutral", w).clicked() {
+                        if btn(ui, &t, "Export messages", "neutral", "sm", Some("download"), Some(w)).clicked() {
                             export_messages(g);
                         }
-                        if button_w(ui, &t, "Minimize", "neutral", w).clicked() {
+                        if btn(ui, &t, "Minimize", "neutral", "sm", Some("minimize"), Some(w)).clicked() {
                             ui.ctx().send_viewport_cmd(egui::ViewportCommand::Minimized(true));
                         }
                     });
@@ -473,17 +486,21 @@ pub fn export_messages(g: &mut Gui) {
 fn console(g: &mut Gui, ui: &mut Ui) {
     let t = g.tok.clone();
     let app = g.app.clone();
-    egui::Frame::new().fill(t.get("card")).stroke(egui::Stroke::new(1.0, t.get("line"))).corner_radius(egui::CornerRadius::same(10)).inner_margin(egui::Margin::same(14)).show(ui, |ui| {
-        ui.horizontal(|ui| {
-            ui.label(RichText::new("Console").size(16.0).strong().color(t.get("hi")));
-            ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
-                if button(ui, &t, "Clear", "ghost").clicked() {
-                    g.console.clear();
-                }
-                segmented(ui, &t, &mut g.console_filter, &[("all", "All"), ("chat", "Chat"), ("system", "System"), ("errors", "Errors")]);
+    card_pad(ui, &t, None, None, 0, |ui| {
+        egui::Frame::new().inner_margin(egui::Margin { left: 18, right: 14, top: 12, bottom: 12 }).show(ui, |ui| {
+            ui.horizontal(|ui| {
+                ui.label(RichText::new("Console").font(fsemi(12.5)).color(t.get("hi")));
+                ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
+                    if btn(ui, &t, "Clear", "ghost", "sm", Some("trash"), None).clicked() {
+                        g.console.clear();
+                    }
+                    segmented(ui, &t, &mut g.console_filter, &[("all", "All"), ("chat", "Chat"), ("system", "System"), ("errors", "Errors")]);
+                });
             });
         });
-        ui.separator();
+        let (r, _) = ui.allocate_exact_size(egui::vec2(ui.available_width(), 1.0), egui::Sense::hover());
+        ui.painter().rect_filled(r, egui::CornerRadius::ZERO, t.get("line"));
+        egui::Frame::new().inner_margin(egui::Margin { left: 18, right: 14, top: 10, bottom: 14 }).show(ui, |ui| {
         let h = (ui.available_height() - 56.0).max(120.0);
         egui::ScrollArea::vertical().id_salt("console").max_height(h).stick_to_bottom(true).auto_shrink([false, false]).show(ui, |ui| {
             for (tag, line) in &g.console {
@@ -504,12 +521,18 @@ fn console(g: &mut Gui, ui: &mut Ui) {
                     "DEBUG" => t.get("faint"),
                     _ => t.get("muted"),
                 };
-                ui.label(RichText::new(line).monospace().color(c));
+                ui.label(RichText::new(line).font(fmono(9.0)).color(c));
             }
         });
-        ui.separator();
+        ui.add_space(8.0);
         ui.horizontal(|ui| {
-            let r = ui.add(egui::TextEdit::singleline(&mut g.cmd_entry).font(egui::TextStyle::Monospace).hint_text("!type hello      Up / Down for history").desired_width(ui.available_width() - 80.0));
+            let r = ui.add(
+                egui::TextEdit::singleline(&mut g.cmd_entry)
+                    .font(fmono(9.5))
+                    .hint_text("!type hello      Up / Down for history")
+                    .margin(egui::Margin::symmetric(12, 9))
+                    .desired_width(ui.available_width() - 90.0),
+            );
             if r.has_focus() {
                 if ui.input(|i| i.key_pressed(egui::Key::ArrowUp)) {
                     if let Some(s) = app.cmd_history(-1) {
@@ -523,12 +546,13 @@ fn console(g: &mut Gui, ui: &mut Ui) {
                 }
             }
             let enter = r.lost_focus() && ui.input(|i| i.key_pressed(egui::Key::Enter));
-            if button(ui, &t, "Run", "primary").clicked() || enter {
+            if btn(ui, &t, "Run", "primary", "md", Some("send"), None).clicked() || enter {
                 if app.on_manual_cmd(&g.cmd_entry) {
                     g.cmd_entry.clear();
                 }
                 r.request_focus();
             }
+        });
         });
     });
 }
@@ -865,7 +889,7 @@ pub fn palette_actions(g: &Gui) -> Vec<String> {
 pub fn palette_run(g: &mut Gui, item: &str) {
     let app = g.app.clone();
     if let Some(p) = item.strip_prefix("Go to ") {
-        g.page = p.into();
+        g.goto(p);
         return;
     }
     if let Some(name) = item.strip_prefix("Theme: ") {
