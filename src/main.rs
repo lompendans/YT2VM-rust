@@ -24,6 +24,7 @@ mod rfb;
 mod secrets;
 mod settings;
 mod state;
+mod tools;
 mod vbcom;
 mod vbox;
 mod vmctl;

@@ -2520,6 +2520,161 @@
       "py": "ChatPlaysApp._restart_app",
       "rust": "App::restart_app (settings.rs)",
       "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.run_diagnostics",
+      "rust": "App::run_diagnostics (tools.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._refresh_diag",
+      "rust": "App::refresh_diag (tools.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._show_diag",
+      "rust": "App::diag_lines (tools.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._open_file",
+      "rust": "App::open_file (tools.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._open_debug_log",
+      "rust": "App::open_debug_log (tools.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._open_local",
+      "rust": "App::open_local (tools.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._open_folder",
+      "rust": "App::open_folder (tools.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._vm_action",
+      "rust": "App::vm_action (tools.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._send_cmd",
+      "rust": "App::send_cmd (tools.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._send_chain",
+      "rust": "App::send_chain (tools.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.on_manual_cmd",
+      "rust": "App::on_manual_cmd (tools.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._cmd_history",
+      "rust": "App::cmd_history (tools.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._inject_test",
+      "rust": "App::inject_test (tools.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._clear_chat_history",
+      "rust": "App::clear_chat_history (tools.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._mod_blacklist",
+      "rust": "App::mod_blacklist (tools.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._mod_clear_votes",
+      "rust": "App::mod_clear_votes (tools.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._refresh_snaps_tab",
+      "rust": "App::refresh_snaps_tab (tools.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._apply_snaps_tab",
+      "rust": "App::apply_snaps_tab (tools.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._snap_set_target",
+      "rust": "App::snap_set_target (tools.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._snap_restore",
+      "rust": "App::snap_restore (tools.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._snap_delete",
+      "rust": "App::snap_delete (tools.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._toggle_b64_ui",
+      "rust": "App::set_b64_filter (tools.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._palette_toggle_b64",
+      "rust": "App::palette_toggle_b64 (tools.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._enc_unblock_selected",
+      "rust": "App::enc_unblock (tools.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._enc_test_run",
+      "rust": "App::enc_test_run (tools.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._clear_offenders",
+      "rust": "App::clear_offenders (tools.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._media_add",
+      "rust": "App::media_add (tools.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._qtype_send",
+      "rust": "App::qtype_send (tools.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._snip_add",
+      "rust": "App::snip_add (tools.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._snip_del",
+      "rust": "App::snip_del (tools.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._launch_app",
+      "rust": "App::launch_app (tools.rs)",
+      "date": "2026-12-04"
     }
   ]
 }

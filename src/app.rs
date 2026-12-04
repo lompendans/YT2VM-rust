@@ -176,6 +176,10 @@ pub struct App {
     /// Last .vmx scan (root, files) for the VMware page.
     pub vmx_found: Mutex<Option<(String, Vec<String>)>>,
     pub relay_proc: Mutex<Option<std::process::Child>>,
+    pub diag_report: Mutex<String>,
+    pub snaps_tab: Mutex<Vec<String>>,
+    /// Console box history and cursor (Python _cmd_hist / _cmd_hist_i).
+    pub cmd_hist: Mutex<(Vec<String>, usize)>,
     me: once_cell::sync::OnceCell<std::sync::Weak<App>>,
 }
 
@@ -256,6 +260,9 @@ impl App {
             threads: Default::default(),
             vmx_found: Mutex::new(None),
             relay_proc: Mutex::new(None),
+            diag_report: Mutex::new(String::new()),
+            snaps_tab: Mutex::new(Vec::new()),
+            cmd_hist: Mutex::new((Vec::new(), 0)),
             me: once_cell::sync::OnceCell::new(),
         }
     }
