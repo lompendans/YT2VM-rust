@@ -57,6 +57,19 @@ pub enum UiEvent {
 
 #[derive(Default)]
 pub struct AppState {
+    pub listener_id: u64,
+    pub listener_tick: f64,
+    pub force_connect: bool,
+    pub yt_bot_chat_id: Option<String>,
+    pub last_msg_time: f64,
+    /// What the stream-URL box holds (Python self.entry_url)
+    pub url_entry: String,
+    pub resolved_id_cache: HashMap<String, String>,
+    pub notlive_vid: String,
+    pub notlive_t: f64,
+    pub last_chat_warn: i64,
+    pub last_chat_warn_t: f64,
+    pub stats_thread_started: bool,
     pub last_shot_req: f64,
     pub discord_token_cache: String,
     pub command_prefix: String,
@@ -183,6 +196,7 @@ impl App {
             vnc_keymap: cfg.str("vnc_keymap", "us"),
             vmrun_path: { let p = cfg.str("vmrun_path", ""); if p.is_empty() { vbox::find_vmrun() } else { p } },
             active_url: cfg.str("youtube_url", ""),
+            url_entry: cfg.str("youtube_url", ""),
             twenty_four_seven_mode: cfg.bool("auto_start", false),
             osvoting_enabled: cfg.bool("osvoting_enabled", false),
             maint_start_t: now_f(),

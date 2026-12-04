@@ -1835,6 +1835,36 @@
       "py": "ChatPlaysApp._test_sendfile",
       "rust": "discord::App::test_sendfile",
       "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.go_live",
+      "rust": "ytchat::App::go_live",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.resolve_live_video_id",
+      "rust": "ytchat::App::resolve_live_video_id",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.is_video_currently_live",
+      "rust": "ytchat::App::is_video_currently_live",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.chat_listener_loop",
+      "rust": "ytchat::App::chat_listener_loop",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.start_stats_thread",
+      "rust": "ytchat::App::start_stats_thread",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.stats_loop",
+      "rust": "ytchat::App::stats_loop",
+      "date": "2026-12-04"
     }
   ]
 }

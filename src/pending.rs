@@ -68,9 +68,6 @@ impl App {
     pub fn ai_on_exec(&self, _cmd: &str, _arg: &str, _user: &str) {
         // the AI player is not ported yet
     }
-    pub fn go_live(&self) {
-        not_ported("go_live");
-    }
     /// Ported: yt2vm.py _chat_pane_msg (lives here until the window module exists).
     pub fn chat_pane_msg(&self, user: &str, text: &str, is_mod: bool, is_owner: bool, src: &str) {
         let label = crate::state::source_label(src);
