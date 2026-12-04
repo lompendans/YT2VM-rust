@@ -18,9 +18,6 @@ fn not_ported(name: &'static str) {
 }
 
 impl App {
-    pub fn discord_announce(&self, _text: &str) {
-        // Discord bridge not ported yet
-    }
     pub fn clear_current_song(&self) {
         not_ported("music player");
     }
@@ -36,9 +33,6 @@ impl App {
     }
     pub fn send_help(&self, _user: &str, _is_mod: bool, _is_admin: bool, _is_owner: bool, _src: &str) {
         not_ported("_send_help");
-    }
-    pub fn cmd_screenshot(&self, _user: &str) {
-        not_ported("_cmd_screenshot");
     }
     pub fn ai_chat_cmd(&self, _cmd: &str, _arg: &str, _user: &str, _is_admin: bool) {
         not_ported("_ai_chat_cmd");
@@ -71,17 +65,11 @@ impl App {
     pub fn start_replay(&self) {
         not_ported("start_replay");
     }
-    pub fn discord_on_blocked(&self, _user: &str, _why: &str, _reference: Option<&str>, _listed: bool, _note: &str) {
-        not_ported("DiscordBridge.on_blocked");
-    }
-    pub fn discord_maint(&self, _text: &str, _ok: bool) {
-        not_ported("_discord_maint");
-    }
-    pub fn discord_press(&self, _cmd: &str, _arg: &str, _user: &str) {
-        // Discord bridge not ported yet
-    }
     pub fn ai_on_exec(&self, _cmd: &str, _arg: &str, _user: &str) {
         // the AI player is not ported yet
+    }
+    pub fn go_live(&self) {
+        not_ported("go_live");
     }
     /// Ported: yt2vm.py _chat_pane_msg (lives here until the window module exists).
     pub fn chat_pane_msg(&self, user: &str, text: &str, is_mod: bool, is_owner: bool, src: &str) {

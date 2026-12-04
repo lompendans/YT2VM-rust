@@ -6,6 +6,7 @@ mod app;
 mod commands;
 mod config;
 mod crash;
+mod discord;
 mod encfilter;
 mod executor;
 mod keyboard;

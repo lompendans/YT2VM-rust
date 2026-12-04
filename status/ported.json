@@ -1525,6 +1525,316 @@
       "py": "ChatPlaysApp.pico_test",
       "rust": "pico::App::pico_test",
       "date": "2026-12-04"
+    },
+    {
+      "py": "_dc_name",
+      "rust": "discord::dc_name",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_noop_rescan",
+      "rust": "discord::DiscordBridge::rescan",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "DiscordBridge.__init__",
+      "rust": "discord::DiscordBridge::new",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "DiscordBridge.running",
+      "rust": "discord::DiscordBridge::running",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "DiscordBridge.online",
+      "rust": "discord::DiscordBridge::online",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "DiscordBridge.cfg",
+      "rust": "discord::DiscordBridge::cfg_bool",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "DiscordBridge._id",
+      "rust": "discord::DiscordBridge::id",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "DiscordBridge.event",
+      "rust": "discord::DiscordBridge::event",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "DiscordBridge._set_state",
+      "rust": "discord::DiscordBridge::set_state",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "DiscordBridge._warn_once",
+      "rust": "discord::DiscordBridge::warn_once",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "DiscordBridge.start",
+      "rust": "discord::DiscordBridge::start",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "DiscordBridge.stop",
+      "rust": "discord::DiscordBridge::stop",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "DiscordBridge.mode_label",
+      "rust": "discord::DiscordBridge::mode_label",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "DiscordBridge._import",
+      "rust": "(not needed in Rust: the gateway client is compiled in)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "DiscordBridge._thread_main",
+      "rust": "discord::DiscordBridge::thread_main",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "DiscordBridge._runner",
+      "rust": "discord::DiscordBridge::run_session",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "DiscordBridge._make_client",
+      "rust": "discord::DiscordBridge::dispatch",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "DiscordBridge._kind_of",
+      "rust": "discord::kind_of",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "DiscordBridge._guild_chats",
+      "rust": "discord::guild_chats",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "DiscordBridge._scan",
+      "rust": "discord::DiscordBridge::scan",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "DiscordBridge.chan_label",
+      "rust": "discord::DiscordBridge::chan_label",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "DiscordBridge.channel_name",
+      "rust": "discord::DiscordBridge::channel_name",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "DiscordBridge._roles",
+      "rust": "discord::DiscordBridge::roles",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "DiscordBridge._spawn",
+      "rust": "std::thread::spawn",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "DiscordBridge._say",
+      "rust": "discord::DiscordBridge::say",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "DiscordBridge._file_drop",
+      "rust": "discord::DiscordBridge::file_drop",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "DiscordBridge._sendfile",
+      "rust": "discord::DiscordBridge::sendfile",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "DiscordBridge._on_message",
+      "rust": "discord::DiscordBridge::on_message",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "DiscordBridge._ingest_loop",
+      "rust": "discord::DiscordBridge::ingest_loop",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "DiscordBridge.pressed",
+      "rust": "discord::DiscordBridge::pressed",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "DiscordBridge.screenshot_now",
+      "rust": "discord::DiscordBridge::screenshot_now",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "DiscordBridge._do_screenshot",
+      "rust": "discord::DiscordBridge::do_screenshot",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "DiscordBridge.announce",
+      "rust": "discord::DiscordBridge::announce",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "DiscordBridge.maint_announce",
+      "rust": "discord::DiscordBridge::maint_announce",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "DiscordBridge._announce_shot",
+      "rust": "discord::DiscordBridge::announce_shot",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "DiscordBridge.log_line",
+      "rust": "discord::DiscordBridge::log_line",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "DiscordBridge.delete_message",
+      "rust": "discord::DiscordBridge::delete_message",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "DiscordBridge.on_blocked",
+      "rust": "discord::DiscordBridge::on_blocked",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "DiscordBridge._flush_loop",
+      "rust": "discord::DiscordBridge::flush_loop",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "DiscordBridge._chan",
+      "rust": "discord::DiscordBridge::chan",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "DiscordBridge._send",
+      "rust": "discord::DiscordBridge::send",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "DiscordBridge._chunks",
+      "rust": "discord::DiscordBridge::chunks",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "DiscordBridge._flush_once",
+      "rust": "discord::DiscordBridge::flush_once",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._discord_exclusive",
+      "rust": "discord::App::discord_exclusive",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._discord_press",
+      "rust": "discord::App::discord_press",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._discord_announce",
+      "rust": "discord::App::discord_announce",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._discord_maint",
+      "rust": "discord::App::discord_maint",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._cmd_screenshot",
+      "rust": "discord::App::cmd_screenshot",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.toggle_crossplay",
+      "rust": "discord::App::toggle_crossplay",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._discord_token_mask",
+      "rust": "discord::App::discord_token_mask",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.save_discord_token",
+      "rust": "discord::App::save_discord_token",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._on_discord_mode",
+      "rust": "discord::App::on_discord_mode",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._save_discord_owners",
+      "rust": "discord::App::save_discord_owners",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._save_discord_toggle",
+      "rust": "discord::App::save_discord_toggle",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._discord_rescan",
+      "rust": "discord::App::discord_rescan",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._discord_set_guild",
+      "rust": "discord::App::discord_set_guild",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._did",
+      "rust": "discord::App::did",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.sendfile_dest",
+      "rust": "discord::App::sendfile_dest",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.send_file_to_vm",
+      "rust": "discord::App::send_file_to_vm",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._copy_to_guest",
+      "rust": "discord::App::copy_to_guest",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._save_sendfile_settings",
+      "rust": "discord::App::save_sendfile_settings",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._test_sendfile",
+      "rust": "discord::App::test_sendfile",
+      "date": "2026-12-04"
     }
   ]
 }

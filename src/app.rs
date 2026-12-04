@@ -51,10 +51,14 @@ pub enum UiEvent {
     ApplyMotionLevel,
     /// Ask the window to run one of its refresh routines (Python self.ui(self._xxx)), by name.
     Call(String),
+    /// Hint line under the Discord token box
+    DiscordHint { text: String, kind: String },
 }
 
 #[derive(Default)]
 pub struct AppState {
+    pub last_shot_req: f64,
+    pub discord_token_cache: String,
     pub command_prefix: String,
     pub custom_commands: BTreeMap<String, Value>,
     pub changevm_whitelist: Vec<String>,
@@ -146,6 +150,8 @@ pub struct App {
     pub vmware: Mutex<Option<std::sync::Arc<crate::vmware::VMwareController>>>,
     pub maintenance_lock: Mutex<()>,
     pub pico: Mutex<Option<crate::pico::PicoController>>,
+    pub discord: std::sync::Arc<crate::discord::DiscordBridge>,
+    pub sendfile_lock: Mutex<()>,
 }
 
 impl App {
@@ -191,6 +197,7 @@ impl App {
         vbox::G.write().backend = st.backend.clone();
         let cfg = std::sync::Arc::new(RwLock::new(cfg));
         let qcfg = cfg.clone();
+        let dcfg = cfg.clone();
         Self {
             cfg,
             st: Mutex::new(st),
@@ -205,6 +212,8 @@ impl App {
             vmware: Mutex::new(None),
             maintenance_lock: Mutex::new(()),
             pico: Mutex::new(None),
+            discord: crate::discord::DiscordBridge::new(dcfg),
+            sendfile_lock: Mutex::new(()),
         }
     }
 

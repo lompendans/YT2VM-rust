@@ -409,7 +409,7 @@ impl VMwareController {
         let mut s = g.borrow_mut();
         f(&mut s)
     }
-    fn get<R>(&self, f: impl FnOnce(&VmwState) -> R) -> R {
+    pub fn get<R>(&self, f: impl FnOnce(&VmwState) -> R) -> R {
         let g = self.lock.lock();
         let s = g.borrow();
         f(&s)
