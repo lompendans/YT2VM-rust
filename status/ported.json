@@ -1865,6 +1865,26 @@
       "py": "ChatPlaysApp.stats_loop",
       "rust": "ytchat::App::stats_loop",
       "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.check_copyright",
+      "rust": "music::App::check_copyright",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.queue_music",
+      "rust": "music::App::queue_music",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.download_music_thread",
+      "rust": "music::App::download_music_thread",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.tick_music_engine",
+      "rust": "music::App::tick_music_engine",
+      "date": "2026-12-04"
     }
   ]
 }

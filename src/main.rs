@@ -12,6 +12,7 @@ mod executor;
 mod keyboard;
 mod logging;
 mod modcmds;
+mod music;
 mod obs;
 mod paths;
 mod pending;

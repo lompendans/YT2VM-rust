@@ -18,19 +18,6 @@ fn not_ported(name: &'static str) {
 }
 
 impl App {
-    pub fn clear_current_song(&self) {
-        not_ported("music player");
-    }
-    pub fn shuffle_music_queue(&self) {
-        not_ported("music player");
-    }
-    pub fn queue_music(&self, _url: &str, _user: &str, _is_owner: bool, _is_mod: bool, _bypass: bool) {
-        not_ported("queue_music");
-    }
-    pub fn check_copyright(&self, _url: &str) -> (bool, String) {
-        not_ported("check_copyright");
-        (false, "not ported yet".into())
-    }
     pub fn send_help(&self, _user: &str, _is_mod: bool, _is_admin: bool, _is_owner: bool, _src: &str) {
         not_ported("_send_help");
     }
@@ -48,11 +35,6 @@ impl App {
     }
     pub fn os_vote(&self, _user: &str, _arg: &str, _direct: bool) {
         not_ported("os_vote");
-    }
-    /// (current song title, songs queued)
-    pub fn music_now(&self) -> (String, usize) {
-        not_ported("music player");
-        ("nothing".into(), 0)
     }
     pub fn trace_report(&self, _n: usize) -> String {
         not_ported("_trace_report");

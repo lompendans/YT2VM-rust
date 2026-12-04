@@ -165,6 +165,8 @@ pub struct App {
     pub pico: Mutex<Option<crate::pico::PicoController>>,
     pub discord: std::sync::Arc<crate::discord::DiscordBridge>,
     pub sendfile_lock: Mutex<()>,
+    pub music: crate::music::Music,
+    me: once_cell::sync::OnceCell<std::sync::Weak<App>>,
 }
 
 impl App {
@@ -228,7 +230,21 @@ impl App {
             pico: Mutex::new(None),
             discord: crate::discord::DiscordBridge::new(dcfg),
             sendfile_lock: Mutex::new(()),
+            music: Default::default(),
+            me: once_cell::sync::OnceCell::new(),
         }
+    }
+
+    /// Wrap in an Arc that methods holding only `&self` can get back with `shared()`.
+    pub fn new_arc(cfg: Config) -> std::sync::Arc<Self> {
+        let a = std::sync::Arc::new(Self::new(cfg));
+        let _ = a.me.set(std::sync::Arc::downgrade(&a));
+        a
+    }
+
+    /// The Arc this app lives in (None for a bare App::new in tests).
+    pub fn shared(&self) -> Option<std::sync::Arc<Self>> {
+        self.me.get().and_then(|w| w.upgrade())
     }
 
     pub fn ui(&self, ev: UiEvent) {
