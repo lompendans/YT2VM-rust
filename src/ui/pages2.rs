@@ -228,7 +228,8 @@ impl Forms2 {
             "_refresh_osvote" => self.refresh_osvote(app),
             "_cv_refresh" => self.cv_refresh(app),
             "_ai_detected" => {
-                if let Some(r) = app.ai_probe_res.lock().clone() {
+                let probe = app.ai_probe_res.lock().clone();
+                if let Some(r) = probe {
                     self.ai_detected(app, r);
                 }
             }
@@ -1651,7 +1652,8 @@ fn discord(g: &mut Gui, ui: &mut Ui) {
                     f.sf_pass.clear();
                 }
                 ui.label("Max file size");
-                if let Some(v) = seg_num(ui, &t, app.cfg.read().i64("sendfile_max_mb", 50) as f64, &[(10.0, "10 MB"), (25.0, "25 MB"), (50.0, "50 MB"), (100.0, "100 MB")]) {
+                let cur_mb = app.cfg.read().i64("sendfile_max_mb", 50) as f64;
+                if let Some(v) = seg_num(ui, &t, cur_mb, &[(10.0, "10 MB"), (25.0, "25 MB"), (50.0, "50 MB"), (100.0, "100 MB")]) {
                     app.cfg.write().set("sendfile_max_mb", json!(v as i64));
                     app.save_settings();
                 }
@@ -2212,8 +2214,9 @@ fn ai(g: &mut Gui, ui: &mut Ui) {
         egui::Grid::new("aicells").spacing([18.0, 8.0]).show(ui, |ui| {
             for (i, (k, v)) in cells.iter().enumerate() {
                 ui.vertical(|ui| {
-                    ui.label(RichText::new(*k).size(11.0).color(t.get("faint")));
-                    ui.label(RichText::new(v).size(17.0).strong().color(t.get("hi")));
+                    ui.set_min_width(72.0);
+                    ui.add(egui::Label::new(RichText::new(*k).size(11.0).color(t.get("faint"))).wrap_mode(egui::TextWrapMode::Extend));
+                    ui.add(egui::Label::new(RichText::new(v).size(17.0).strong().color(t.get("hi"))).wrap_mode(egui::TextWrapMode::Extend));
                 });
                 if i % 6 == 5 {
                     ui.end_row();
@@ -2318,7 +2321,8 @@ fn ai(g: &mut Gui, ui: &mut Ui) {
                     // _ai_pick_vm
                     let v = f.ai_vm.trim().to_string();
                     ai_set(&app, "vm", json!(v));
-                    if let Some(prof) = app.cfg.read().get("ai_profiles").and_then(|p| p.get(&v)).cloned() {
+                    let prof = app.cfg.read().get("ai_profiles").and_then(|p| p.get(&v)).cloned();
+                    if let Some(prof) = prof {
                         f.ai_task = prof.get("task").map(vstr).unwrap_or_default();
                         f.ai_prompt = prof.get("system_prompt").map(vstr).unwrap_or_default();
                         if let Some(p) = prof.get("provider").map(vstr).and_then(|k| crate::ai::AI_PROVIDERS.iter().find(|p| p.key == k)) {

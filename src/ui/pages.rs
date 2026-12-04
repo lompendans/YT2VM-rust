@@ -76,19 +76,23 @@ impl Forms {
         };
         let vbox_path = c.str("vbox_path", &crate::vbox::vbox_manage_cmd());
         drop(c);
+        let (snap, say_admin) = {
+            let st = app.st.lock();
+            (st.current_snapshot.clone(), st.say_admin_only)
+        };
         let mut f = Forms {
             bg: Default::default(),
             vbox_path,
             vm: crate::vbox::vm_name(),
             vms: vec![],
-            snap: app.st.lock().current_snapshot.clone(),
+            snap,
             snaps: vec![],
             vmx_map: BTreeMap::new(),
             macro_name: String::new(),
             macro_actions: String::new(),
             macro_sel: None,
             general,
-            say_admin: app.st.lock().say_admin_only,
+            say_admin,
             p2: pages2::Forms2::load(app),
             p3: pages3::Forms3::load(app),
         };
@@ -274,7 +278,8 @@ fn metric(ui: &mut Ui, g: &Gui, title: &str, val: &str, val_role: &str, sub: &st
             spark(ui, d, t.get(c), 40.0);
         }
         if let Some(f) = ok_frac {
-            ui.add_space(6.0);
+            // line the bar up with the sparklines' baseline (40 px spark vs 8 px bar)
+            ui.add_space(32.0);
             okbar(ui, &t, f);
         }
     });

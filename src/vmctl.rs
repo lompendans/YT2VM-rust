@@ -1114,7 +1114,8 @@ impl App {
         self.st.lock().vmrun_cache = None;
         crate::vbcom::reset_mouse_cache();
         if old == "vmware" && name != "vmware" {
-            if let Some(v) = self.vmware.lock().clone() {
+            let vw = self.vmware.lock().clone();
+            if let Some(v) = vw {
                 v.disconnect();
             }
         }

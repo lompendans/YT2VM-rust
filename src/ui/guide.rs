@@ -166,7 +166,8 @@ pub fn show(ctx: &egui::Context, t: &super::theme::Tokens, g: &mut Guide, app_na
                 });
             });
             ui.add_space(10.0);
-            ui.horizontal_top(|ui| {
+            // a fixed-height row: the separator would otherwise stretch to the full screen height
+            ui.allocate_ui_with_layout(egui::vec2(ui.available_width(), 400.0), egui::Layout::left_to_right(egui::Align::Min), |ui| {
                 ui.vertical(|ui| {
                     ui.set_width(220.0);
                     for (i, (title, _)) in CHAPTERS.iter().enumerate() {
@@ -176,7 +177,7 @@ pub fn show(ctx: &egui::Context, t: &super::theme::Tokens, g: &mut Guide, app_na
                     }
                 });
                 ui.separator();
-                egui::ScrollArea::vertical().id_salt(("guide", g.chapter)).max_height(460.0).auto_shrink([false, false]).show(ui, |ui| {
+                egui::ScrollArea::vertical().id_salt(("guide", g.chapter)).max_height(400.0).auto_shrink([false, false]).show(ui, |ui| ui.vertical(|ui| {
                     for (tag, c) in CHAPTERS[g.chapter].1 {
                         let c = c.replace("{app}", app_name);
                         match *tag {
@@ -203,7 +204,7 @@ pub fn show(ctx: &egui::Context, t: &super::theme::Tokens, g: &mut Guide, app_na
                             }
                         }
                     }
-                });
+                }));
             });
             ui.add_space(8.0);
             ui.horizontal(|ui| {

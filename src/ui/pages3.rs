@@ -842,8 +842,9 @@ fn chattools(g: &mut Gui, ui: &mut Ui) {
     {
         let f = &mut g.f.p3;
         card(ui, &t, Some("Send to chat and overlays"), None, |ui| {
+            // measure before the grid: inside a grid cell available_width collapses
+            let w = (ui.available_width() - 200.0).max(160.0);
             egui::Grid::new("ct").num_columns(2).spacing([16.0, 8.0]).show(ui, |ui| {
-                let w = ui.available_width() - 90.0;
                 ui.label("Announce");
                 ui.horizontal(|ui| {
                     ui.add(egui::TextEdit::singleline(&mut f.announce).hint_text("Announcement text").desired_width(w));
@@ -1212,7 +1213,7 @@ fn appearance(g: &mut Gui, ui: &mut Ui) {
     let app = g.app.clone();
     let cur = app.cfg.read().str("ui_theme", "original");
     card(ui, &t, Some("Theme"), Some("Changes apply right away and are saved."), |ui| {
-        let w = (ui.available_width() - 30.0) / 4.0;
+        let w = (ui.available_width() - 36.0) / 4.0;
         egui::Grid::new("themes").spacing([10.0, 10.0]).show(ui, |ui| {
             for (i, b) in super::theme::STUDIO_BASE.iter().enumerate() {
                 // ThemeSwatch: a little preview of the theme's colors
@@ -1224,15 +1225,18 @@ fn appearance(g: &mut Gui, ui: &mut Ui) {
                     .corner_radius(egui::CornerRadius::same(10))
                     .inner_margin(egui::Margin::same(10))
                     .show(ui, |ui| {
-                        ui.set_width(w - 20.0);
-                        ui.horizontal(|ui| {
-                            for k in ["side", "card", "accent", "ok", "bad"] {
-                                let (rect, _) = ui.allocate_exact_size(egui::vec2(14.0, 14.0), egui::Sense::hover());
-                                ui.painter().rect_filled(rect, egui::CornerRadius::same(4), bt.get(k));
-                            }
+                        // a grid cell lays out left-to-right; the swatch stacks top-down
+                        ui.vertical(|ui| {
+                            ui.set_width(w - 22.0);
+                            ui.horizontal(|ui| {
+                                for k in ["side", "card", "accent", "ok", "bad"] {
+                                    let (rect, _) = ui.allocate_exact_size(egui::vec2(14.0, 14.0), egui::Sense::hover());
+                                    ui.painter().rect_filled(rect, egui::CornerRadius::same(4), bt.get(k));
+                                }
+                            });
+                            ui.label(RichText::new(b.name).strong().color(bt.get("hi")));
+                            ui.add(egui::Label::new(RichText::new(b.desc).size(11.0).color(bt.get("muted"))).wrap());
                         });
-                        ui.label(RichText::new(b.name).strong().color(bt.get("hi")));
-                        ui.label(RichText::new(b.desc).size(11.0).color(bt.get("muted")));
                     })
                     .response
                     .interact(egui::Sense::click());
