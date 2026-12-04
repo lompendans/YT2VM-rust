@@ -81,6 +81,7 @@ pub struct AppState {
     pub recent_bot_messages: VecDeque<String>,
     pub replay_buffer: VecDeque<Value>,
     pub ai_last_chain: f64,
+    pub executor_tick: f64,
     pub admins: HashSet<String>,
     pub owners: HashSet<String>,
 }

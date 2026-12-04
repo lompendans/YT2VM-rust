@@ -13,6 +13,7 @@ mod pending;
 mod queue;
 mod state;
 mod vbox;
+mod vminput;
 
 fn main() {
     paths::enter_appdir();

@@ -630,6 +630,51 @@
       "py": "ChatPlaysApp._chat_pane_msg",
       "rust": "App::chat_pane_msg",
       "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._cli_put_string",
+      "rust": "vminput::cli_put_string",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._vb_type",
+      "rust": "vminput::vb_type",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._cli_put_scancodes",
+      "rust": "vminput::cli_put_scancodes",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._press",
+      "rust": "vminput::press",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._release",
+      "rust": "vminput::release",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._tap",
+      "rust": "vminput::tap",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._break",
+      "rust": "vminput::break_codes",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._release_all_mods",
+      "rust": "vminput::release_all_mods",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._type_char",
+      "rust": "vminput::type_char",
+      "date": "2026-12-04"
     }
   ]
 }
