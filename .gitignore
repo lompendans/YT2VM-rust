@@ -7,3 +7,10 @@ market_server/
 # Rust build output
 /target/
 .cargo/
+
+# files the app writes while running
+/*_log*.txt
+/keycodes.json
+/settings*.json*
+/stats*.json
+/*.tmp
