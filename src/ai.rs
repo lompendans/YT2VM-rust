@@ -1425,7 +1425,7 @@ impl AIAgent {
         base
     }
 
-    fn context(&self, diff: Option<f64>, sent: (u32, u32), real: (u32, u32)) -> String {
+    pub fn context(&self, diff: Option<f64>, sent: (u32, u32), real: (u32, u32)) -> String {
         let now = now_f();
         let mut parts = Vec::new();
         let mut task = self.pcfg("task", "").trim().to_string();

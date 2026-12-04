@@ -282,6 +282,7 @@ impl App {
 
     pub fn ui(&self, ev: UiEvent) {
         let _ = self.ui_tx.send(ev);
+        crate::ui::poke();
     }
 
     pub fn toast(&self, text: &str, kind: &str) {

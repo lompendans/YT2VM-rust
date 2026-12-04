@@ -2675,6 +2675,3191 @@
       "py": "ChatPlaysApp._launch_app",
       "rust": "App::launch_app (tools.rs)",
       "date": "2026-12-04"
+    },
+    {
+      "py": "_StderrFilter.__init__",
+      "rust": "(not needed in Rust: egui animates, scrolls and hovers itself)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_StderrFilter.write",
+      "rust": "(not needed in Rust: egui animates, scrolls and hovers itself)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_StderrFilter.flush",
+      "rust": "(not needed in Rust: egui animates, scrolls and hovers itself)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_QtMotion.__init__",
+      "rust": "(not needed in Rust: egui animates, scrolls and hovers itself)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_QtMotion.on",
+      "rust": "(not needed in Rust: egui animates, scrolls and hovers itself)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_QtMotion.ambient",
+      "rust": "(not needed in Rust: egui animates, scrolls and hovers itself)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_QtMotion.set_level",
+      "rust": "(not needed in Rust: egui animates, scrolls and hovers itself)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_QtMotion.ms",
+      "rust": "(not needed in Rust: egui animates, scrolls and hovers itself)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_QtMotion._safe",
+      "rust": "(not needed in Rust: egui animates, scrolls and hovers itself)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_QtMotion.value",
+      "rust": "(not needed in Rust: egui animates, scrolls and hovers itself)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_QtMotion.tween",
+      "rust": "(not needed in Rust: egui animates, scrolls and hovers itself)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_QtMotion.color",
+      "rust": "(not needed in Rust: egui animates, scrolls and hovers itself)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_QtMotion.busy",
+      "rust": "(not needed in Rust: egui animates, scrolls and hovers itself)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_QtMotion.cancel",
+      "rust": "(not needed in Rust: egui animates, scrolls and hovers itself)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_QtMotion.finish",
+      "rust": "(not needed in Rust: egui animates, scrolls and hovers itself)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_QtMotion.loop",
+      "rust": "(not needed in Rust: egui animates, scrolls and hovers itself)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_QtMotion.unloop",
+      "rust": "(not needed in Rust: egui animates, scrolls and hovers itself)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_QtMotion.looping",
+      "rust": "(not needed in Rust: egui animates, scrolls and hovers itself)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_QtMotion._kick",
+      "rust": "(not needed in Rust: egui animates, scrolls and hovers itself)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_QtMotion._frame",
+      "rust": "(not needed in Rust: egui animates, scrolls and hovers itself)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_QtMotion.stats",
+      "rust": "(not needed in Rust: egui animates, scrolls and hovers itself)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_HoverMixin._hover_init",
+      "rust": "(not needed in Rust: egui animates, scrolls and hovers itself)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_HoverMixin._hov_set",
+      "rust": "(not needed in Rust: egui animates, scrolls and hovers itself)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_HoverMixin._hov_to",
+      "rust": "(not needed in Rust: egui animates, scrolls and hovers itself)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_HoverMixin.enterEvent",
+      "rust": "(not needed in Rust: egui animates, scrolls and hovers itself)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_HoverMixin.leaveEvent",
+      "rust": "(not needed in Rust: egui animates, scrolls and hovers itself)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "SmoothScroll.__init__",
+      "rust": "(not needed in Rust: egui animates, scrolls and hovers itself)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "SmoothScroll._done",
+      "rust": "(not needed in Rust: egui animates, scrolls and hovers itself)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "SmoothScroll.add",
+      "rust": "(not needed in Rust: egui animates, scrolls and hovers itself)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "SmoothScroll.wheelEvent",
+      "rust": "(not needed in Rust: egui animates, scrolls and hovers itself)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_qt_pick_fonts",
+      "rust": "(not needed in Rust: Qt helper; egui has its own fonts, layouts and painting)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QF",
+      "rust": "(not needed in Rust: Qt helper; egui has its own fonts, layouts and painting)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "qc",
+      "rust": "(not needed in Rust: Qt helper; egui has its own fonts, layouts and painting)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_breath",
+      "rust": "(not needed in Rust: Qt helper; egui has its own fonts, layouts and painting)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "theme_hub",
+      "rust": "(not needed in Rust: Qt helper; egui has its own fonts, layouts and painting)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_qt_filter",
+      "rust": "(not needed in Rust: Qt helper; egui has its own fonts, layouts and painting)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_dlg_parent",
+      "rust": "(not needed in Rust: Qt helper; egui has its own fonts, layouts and painting)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_win_app_id",
+      "rust": "(not needed in Rust: Qt helper; egui has its own fonts, layouts and painting)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_win_titlebar",
+      "rust": "(not needed in Rust: Qt helper; egui has its own fonts, layouts and painting)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "build_qss",
+      "rust": "(not needed in Rust: Qt helper; egui has its own fonts, layouts and painting)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_role_for",
+      "rust": "(not needed in Rust: Qt helper; egui has its own fonts, layouts and painting)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "set_role",
+      "rust": "(not needed in Rust: Qt helper; egui has its own fonts, layouts and painting)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "set_font",
+      "rust": "(not needed in Rust: Qt helper; egui has its own fonts, layouts and painting)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "refont_all",
+      "rust": "(not needed in Rust: Qt helper; egui has its own fonts, layouts and painting)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "hbox",
+      "rust": "(not needed in Rust: Qt helper; egui has its own fonts, layouts and painting)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "vbox",
+      "rust": "(not needed in Rust: Qt helper; egui has its own fonts, layouts and painting)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_lay_add",
+      "rust": "(not needed in Rust: Qt helper; egui has its own fonts, layouts and painting)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_clear_layout",
+      "rust": "(not needed in Rust: Qt helper; egui has its own fonts, layouts and painting)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_qt_destroy",
+      "rust": "(not needed in Rust: Qt helper; egui has its own fonts, layouts and painting)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_icon_pix",
+      "rust": "(not needed in Rust: Qt helper; egui has its own fonts, layouts and painting)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "T",
+      "rust": "ui::theme::Tokens",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_QtBridge.__init__",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_QtBridge.poke",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_QtBridge._run",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtRoot.__init__",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtRoot.after",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtRoot.after_idle",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtRoot.after_cancel",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtRoot.pending",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtRoot.title",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtRoot.update",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtRoot.iconify",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtRoot.deiconify",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtRoot.state",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtRoot.winfo_width",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtRoot.winfo_height",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtRoot.winfo_rootx",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtRoot.winfo_rooty",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtRoot.winfo_screenwidth",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtRoot.winfo_screenheight",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtRoot.winfo_viewable",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtRoot.clipboard_clear",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtRoot.clipboard_append",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtRoot.clipboard_set",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtRoot.attributes",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtRoot.focus_get",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtRoot.destroy",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtRoot.mainloop",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "app_icon",
+      "rust": "ui::run",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "write_app_icon_file",
+      "rust": "ui::run",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "role_color",
+      "rust": "ui::theme::Tokens::get",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_btn_palette",
+      "rust": "ui::widgets::button",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Button.__init__",
+      "rust": "ui::widgets::button",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Button.variant",
+      "rust": "ui::widgets::button",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Button.setVariant",
+      "rust": "ui::widgets::button",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Button.setIcon",
+      "rust": "ui::widgets::button",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Button.set_busy",
+      "rust": "ui::widgets::button",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Button._spin_frame",
+      "rust": "ui::widgets::button",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Button.config",
+      "rust": "ui::widgets::button",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Button.cget",
+      "rust": "ui::widgets::button",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Button.sizeHint",
+      "rust": "ui::widgets::button",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Button.minimumSizeHint",
+      "rust": "ui::widgets::button",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Button._set_press",
+      "rust": "ui::widgets::button",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Button._press_to",
+      "rust": "ui::widgets::button",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Button.mousePressEvent",
+      "rust": "ui::widgets::button",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Button.mouseReleaseEvent",
+      "rust": "ui::widgets::button",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Button._rip_tick",
+      "rust": "ui::widgets::button",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Button.paintEvent",
+      "rust": "ui::widgets::button",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Button.focusInEvent",
+      "rust": "ui::widgets::button",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Button.focusOutEvent",
+      "rust": "ui::widgets::button",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Button.keyPressEvent",
+      "rust": "ui::widgets::button",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "IconButton.__init__",
+      "rust": "ui::widgets::button",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "IconButton.setIcon",
+      "rust": "ui::widgets::button",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "IconButton.paintEvent",
+      "rust": "ui::widgets::button",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Toggle.__init__",
+      "rust": "ui::widgets::toggle",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Toggle.get",
+      "rust": "ui::widgets::toggle",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Toggle.set",
+      "rust": "ui::widgets::toggle",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Toggle._set_pos",
+      "rust": "ui::widgets::toggle",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Toggle._animate",
+      "rust": "ui::widgets::toggle",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Toggle.sizeHint",
+      "rust": "ui::widgets::toggle",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Toggle.hitButton",
+      "rust": "ui::widgets::toggle",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Toggle.paintEvent",
+      "rust": "ui::widgets::toggle",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Card.__init__",
+      "rust": "ui::widgets::card",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Card.add",
+      "rust": "ui::widgets::card",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Card.add_action",
+      "rust": "ui::widgets::card",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Card.paintEvent",
+      "rust": "ui::widgets::card",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "LineEdit.__init__",
+      "rust": "ui::widgets::field",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "LineEdit.get",
+      "rust": "ui::widgets::field",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "LineEdit.set",
+      "rust": "ui::widgets::field",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "LineEdit.delete",
+      "rust": "ui::widgets::field",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "LineEdit.insert",
+      "rust": "ui::widgets::field",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "LineEdit.icursor",
+      "rust": "ui::widgets::field",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "LineEdit.focus_set",
+      "rust": "ui::widgets::field",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Combo.__init__",
+      "rust": "ui::widgets::combo",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Combo.get",
+      "rust": "ui::widgets::combo",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Combo.set",
+      "rust": "ui::widgets::combo",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Combo.set_values",
+      "rust": "ui::widgets::combo",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Combo.values",
+      "rust": "ui::widgets::combo",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Combo.__getitem__",
+      "rust": "ui::widgets::combo",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Combo.__setitem__",
+      "rust": "ui::widgets::combo",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Combo.config",
+      "rust": "ui::widgets::combo",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Combo.current",
+      "rust": "ui::widgets::combo",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Combo.paintEvent",
+      "rust": "ui::widgets::combo",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "NumberEdit.__init__",
+      "rust": "ui::widgets::spin",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "NumberEdit.number",
+      "rust": "ui::widgets::spin",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "LogView.__init__",
+      "rust": "ui::pages3::log_view",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "LogView.append_line",
+      "rust": "ui::pages3::log_view",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "LogView.append_many",
+      "rust": "ui::pages3::log_view",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "LogView.set_text",
+      "rust": "ui::pages3::log_view",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "LogView.get_text",
+      "rust": "ui::pages3::log_view",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ListBox.__init__",
+      "rust": "ui::widgets::list_box",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ListBox.set_items",
+      "rust": "ui::widgets::list_box",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ListBox.add",
+      "rust": "ui::widgets::list_box",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ListBox.selected_index",
+      "rust": "ui::widgets::list_box",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ListBox.curselection",
+      "rust": "ui::widgets::list_box",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ListBox.delete",
+      "rust": "ui::widgets::list_box",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ListBox.insert",
+      "rust": "ui::widgets::list_box",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ListBox.get",
+      "rust": "ui::widgets::list_box",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ListBox.size",
+      "rust": "ui::widgets::list_box",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ListBox.see",
+      "rust": "ui::widgets::list_box",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ListBox.selection_set",
+      "rust": "ui::widgets::list_box",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ListBox.selection_clear",
+      "rust": "ui::widgets::list_box",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ListBox.selected_text",
+      "rust": "ui::widgets::list_box",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ListBox.items",
+      "rust": "ui::widgets::list_box",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Dot.__init__",
+      "rust": "ui::widgets::dot",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Dot.set",
+      "rust": "ui::widgets::dot",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Dot.set_pulse",
+      "rust": "ui::widgets::dot",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Dot._frame",
+      "rust": "ui::widgets::dot",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Dot.paintEvent",
+      "rust": "ui::widgets::dot",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Spark.__init__",
+      "rust": "ui::widgets::spark",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Spark.set_data",
+      "rust": "ui::widgets::spark",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Spark.set_role",
+      "rust": "ui::widgets::spark",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Spark.reveal",
+      "rust": "ui::widgets::spark",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Spark._set_reveal",
+      "rust": "ui::widgets::spark",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Spark.ping",
+      "rust": "ui::widgets::spark",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Spark._set_pulse",
+      "rust": "ui::widgets::spark",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Spark.paintEvent",
+      "rust": "ui::widgets::spark",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Segmented.__init__",
+      "rust": "ui::widgets::segmented",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Segmented._index",
+      "rust": "ui::widgets::segmented",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Segmented.get",
+      "rust": "ui::widgets::segmented",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Segmented.set",
+      "rust": "ui::widgets::segmented",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Segmented._set_pos",
+      "rust": "ui::widgets::segmented",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Segmented._widths",
+      "rust": "ui::widgets::segmented",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Segmented.sizeHint",
+      "rust": "ui::widgets::segmented",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Segmented._hit",
+      "rust": "ui::widgets::segmented",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Segmented.mouseMoveEvent",
+      "rust": "ui::widgets::segmented",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Segmented.leaveEvent",
+      "rust": "ui::widgets::segmented",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Segmented.mousePressEvent",
+      "rust": "ui::widgets::segmented",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Segmented.paintEvent",
+      "rust": "ui::widgets::segmented",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "EmptyState.__init__",
+      "rust": "ui::widgets::empty_state",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "EmptyState.showEvent",
+      "rust": "ui::widgets::empty_state",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "EmptyState.hideEvent",
+      "rust": "ui::widgets::empty_state",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "EmptyState._frame",
+      "rust": "ui::widgets::empty_state",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "EmptyState._paint_art",
+      "rust": "ui::widgets::empty_state",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "TkText.__init__",
+      "rust": "ui::pages3::log_view",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "TkText.configure",
+      "rust": "ui::pages3::log_view",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "TkText.tag_config",
+      "rust": "ui::pages3::log_view",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "TkText._fmt",
+      "rust": "ui::pages3::log_view",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "TkText.insert",
+      "rust": "ui::pages3::log_view",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "TkText.delete",
+      "rust": "ui::pages3::log_view",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "TkText.get",
+      "rust": "ui::pages3::log_view",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "TkText.see",
+      "rust": "ui::pages3::log_view",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "TkText.index",
+      "rust": "ui::pages3::log_view",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "TkText.yview_moveto",
+      "rust": "ui::pages3::log_view",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_MainWindow.__init__",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_MainWindow.closeEvent",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_MainWindow.changeEvent",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "OkBar.__init__",
+      "rust": "ui::widgets::okbar",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "OkBar.set_value",
+      "rust": "ui::widgets::okbar",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "OkBar.paintEvent",
+      "rust": "ui::widgets::okbar",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "MusicArt.__init__",
+      "rust": "ui::pages::music",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "MusicArt.frame",
+      "rust": "ui::pages::music",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "MusicArt.paintEvent",
+      "rust": "ui::pages::music",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ConsoleView.__init__",
+      "rust": "ui::pages::console",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ConsoleView._fmt",
+      "rust": "ui::pages::console",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ConsoleView._pass",
+      "rust": "ui::pages::console",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ConsoleView.add_many",
+      "rust": "ui::pages::console",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ConsoleView.set_filter",
+      "rust": "ui::pages::console",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ConsoleView.rerender",
+      "rust": "ui::pages::console",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ConsoleView.clear_all",
+      "rust": "ui::pages::console",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ConsoleView.configure",
+      "rust": "ui::pages::console",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ConsoleView.tag_config",
+      "rust": "ui::pages::console",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ConsoleView.delete",
+      "rust": "ui::pages::console",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ConsoleView.insert",
+      "rust": "ui::pages::console",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ConsoleView.see",
+      "rust": "ui::pages::console",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ConsoleView.index",
+      "rust": "ui::pages::console",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "CmdEntry.__init__",
+      "rust": "ui::pages::console",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "CmdEntry.keyPressEvent",
+      "rust": "ui::pages::console",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Pill.__init__",
+      "rust": "ui::widgets::pill",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Pill.set",
+      "rust": "ui::widgets::pill",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Pill.retheme",
+      "rust": "ui::widgets::pill",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ClickRow.__init__",
+      "rust": "ui::pages2::discord",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ClickRow._set_sel",
+      "rust": "ui::pages2::discord",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ClickRow.set_selected",
+      "rust": "ui::pages2::discord",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ClickRow.mouseReleaseEvent",
+      "rust": "ui::pages2::discord",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ClickRow.paintEvent",
+      "rust": "ui::pages2::discord",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ThemeSwatch.__init__",
+      "rust": "ui::pages3::appearance",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ThemeSwatch._set_sel",
+      "rust": "ui::pages3::appearance",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ThemeSwatch.set_selected",
+      "rust": "ui::pages3::appearance",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ThemeSwatch.mouseReleaseEvent",
+      "rust": "ui::pages3::appearance",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ThemeSwatch.sizeHint",
+      "rust": "ui::pages3::appearance",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ThemeSwatch.paintEvent",
+      "rust": "ui::pages3::appearance",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "AccentChip.__init__",
+      "rust": "ui::pages3::appearance",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "AccentChip._set_sel",
+      "rust": "ui::pages3::appearance",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "AccentChip.set_selected",
+      "rust": "ui::pages3::appearance",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "AccentChip.mouseReleaseEvent",
+      "rust": "ui::pages3::appearance",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "AccentChip.paintEvent",
+      "rust": "ui::pages3::appearance",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "BridgeMark.__init__",
+      "rust": "ui::pages2::discord",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "BridgeMark.frame",
+      "rust": "ui::pages2::discord",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "BridgeMark.paintEvent",
+      "rust": "ui::pages2::discord",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "StatCell.__init__",
+      "rust": "ui::pages2::stat_cell",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_variant_for",
+      "rust": "ui::widgets::button",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "RailButton.__init__",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "RailButton.set_active",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "RailButton._set_act",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "RailButton.enterEvent",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "RailButton.leaveEvent",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "RailButton.paintEvent",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Rail.__init__",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Rail._retheme",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Rail.paintEvent",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "NavItem.__init__",
+      "rust": "ui::Gui::side_nav",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "NavItem.set_active",
+      "rust": "ui::Gui::side_nav",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "NavItem._set_act",
+      "rust": "ui::Gui::side_nav",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "NavItem.set_intro",
+      "rust": "ui::Gui::side_nav",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "NavItem.set_badge",
+      "rust": "ui::Gui::side_nav",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "NavItem._set_bflash",
+      "rust": "ui::Gui::side_nav",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "NavItem.mousePressEvent",
+      "rust": "ui::Gui::side_nav",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "NavItem.paintEvent",
+      "rust": "ui::Gui::side_nav",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ActivityCard.__init__",
+      "rust": "ui::pages::metric",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ActivityCard.set_activity",
+      "rust": "ui::pages::metric",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ActivityCard._frame",
+      "rust": "ui::pages::metric",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ActivityCard._paint_bar",
+      "rust": "ui::pages::metric",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ActivityCard.paintEvent",
+      "rust": "ui::pages::metric",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "SideNav.__init__",
+      "rust": "ui::Gui::side_nav",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "SideNav._paint_ind",
+      "rust": "ui::Gui::side_nav",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "SideNav.paintEvent",
+      "rust": "ui::Gui::side_nav",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "SideNav.move_indicator",
+      "rust": "ui::Gui::side_nav",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "SideNav._ind_step",
+      "rust": "ui::Gui::side_nav",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "TallyPill.__init__",
+      "rust": "ui::widgets::pill",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "TallyPill._resize",
+      "rust": "ui::widgets::pill",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "TallyPill.set",
+      "rust": "ui::widgets::pill",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "TallyPill._set_flash",
+      "rust": "ui::widgets::pill",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "TallyPill._frame",
+      "rust": "ui::widgets::pill",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "TallyPill._colors",
+      "rust": "ui::widgets::pill",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "TallyPill.paintEvent",
+      "rust": "ui::widgets::pill",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Header.__init__",
+      "rust": "ui::Gui::header",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Header.set_page",
+      "rust": "ui::Gui::header",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Header._set_intro",
+      "rust": "ui::Gui::header",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Header.resizeEvent",
+      "rust": "ui::Gui::header",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Header._fit",
+      "rust": "ui::Gui::header",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Header.paintEvent",
+      "rust": "ui::Gui::header",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatModel.__init__",
+      "rust": "ui::Gui::chat_pane",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatModel.rowCount",
+      "rust": "ui::Gui::chat_pane",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatModel.data",
+      "rust": "ui::Gui::chat_pane",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatModel.push",
+      "rust": "ui::Gui::chat_pane",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatModel.clear",
+      "rust": "ui::Gui::chat_pane",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatDelegate._fonts",
+      "rust": "ui::Gui::chat_pane",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatDelegate._layout",
+      "rust": "ui::Gui::chat_pane",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatDelegate.sizeHint",
+      "rust": "ui::Gui::chat_pane",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatDelegate.paint",
+      "rust": "ui::Gui::chat_pane",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatView.__init__",
+      "rust": "ui::Gui::chat_pane",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatView.push",
+      "rust": "ui::Gui::chat_pane",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatView._anim_tick",
+      "rust": "ui::Gui::chat_pane",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatView.resizeEvent",
+      "rust": "ui::Gui::chat_pane",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPane.__init__",
+      "rust": "ui::Gui::chat_pane",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPane._on_follow",
+      "rust": "ui::Gui::chat_pane",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPane.set_state",
+      "rust": "ui::Gui::chat_pane",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPane._state_frame",
+      "rust": "ui::Gui::chat_pane",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPane._paint_state",
+      "rust": "ui::Gui::chat_pane",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPane.push",
+      "rust": "ui::Gui::chat_pane",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPane.clear",
+      "rust": "ui::Gui::chat_pane",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPane.paintEvent",
+      "rust": "ui::Gui::chat_pane",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "StatusBar.__init__",
+      "rust": "ui::Gui::status_bar",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "StatusBar.paintEvent",
+      "rust": "ui::Gui::status_bar",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Toast.__init__",
+      "rust": "ui::Gui::toasts_layer",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Toast._col",
+      "rust": "ui::Gui::toasts_layer",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Toast.start",
+      "rust": "ui::Gui::toasts_layer",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Toast._set_frac",
+      "rust": "ui::Gui::toasts_layer",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Toast.enterEvent",
+      "rust": "ui::Gui::toasts_layer",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Toast.leaveEvent",
+      "rust": "ui::Gui::toasts_layer",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Toast.mousePressEvent",
+      "rust": "ui::Gui::toasts_layer",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Toast.paintEvent",
+      "rust": "ui::Gui::toasts_layer",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ToastHost.__init__",
+      "rust": "ui::Gui::toasts_layer",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ToastHost.show",
+      "rust": "ui::Gui::toasts_layer",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ToastHost._target_x",
+      "rust": "ui::Gui::toasts_layer",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ToastHost._layout",
+      "rust": "ui::Gui::toasts_layer",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ToastHost._slide",
+      "rust": "ui::Gui::toasts_layer",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ToastHost.reflow",
+      "rust": "ui::Gui::toasts_layer",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ToastHost.drop",
+      "rust": "ui::Gui::toasts_layer",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_fuzzy",
+      "rust": "ui::pages::fuzzy",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "PaletteList.__init__",
+      "rust": "ui::Gui::palette_layer",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "PaletteList.set_items",
+      "rust": "ui::Gui::palette_layer",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "PaletteList._set_sel_y",
+      "rust": "ui::Gui::palette_layer",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "PaletteList.move_sel",
+      "rust": "ui::Gui::palette_layer",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "PaletteList.mouseMoveEvent",
+      "rust": "ui::Gui::palette_layer",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "PaletteList.mousePressEvent",
+      "rust": "ui::Gui::palette_layer",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "PaletteList.paintEvent",
+      "rust": "ui::Gui::palette_layer",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "CommandPalette.__init__",
+      "rust": "ui::Gui::palette_layer",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "CommandPalette._paint_sicon",
+      "rust": "ui::Gui::palette_layer",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "CommandPalette._paint_panel",
+      "rust": "ui::Gui::palette_layer",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "CommandPalette.paintEvent",
+      "rust": "ui::Gui::palette_layer",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "CommandPalette.mousePressEvent",
+      "rust": "ui::Gui::palette_layer",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "CommandPalette._items",
+      "rust": "ui::Gui::palette_layer",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "CommandPalette.refresh",
+      "rust": "ui::Gui::palette_layer",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "CommandPalette._place",
+      "rust": "ui::Gui::palette_layer",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "CommandPalette.open",
+      "rust": "ui::Gui::palette_layer",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "CommandPalette._set_dim",
+      "rust": "ui::Gui::palette_layer",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "CommandPalette.close",
+      "rust": "ui::Gui::palette_layer",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "CommandPalette.showEvent",
+      "rust": "ui::Gui::palette_layer",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "CommandPalette.resizeEvent",
+      "rust": "ui::Gui::palette_layer",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "CommandPalette.eventFilter",
+      "rust": "ui::Gui::palette_layer",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "CommandPalette._run",
+      "rust": "ui::Gui::palette_layer",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "SidebarShell.__init__",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "SidebarShell.chatbox",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "SidebarShell.show_tip",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "SidebarShell.hide_tip",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "SidebarShell.add",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "SidebarShell.frame_for",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "SidebarShell.label_of",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "SidebarShell.group_of",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "SidebarShell.row_visible",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "SidebarShell.tabs",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "SidebarShell.index",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "SidebarShell.remove",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "SidebarShell.set_row_visible",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "SidebarShell.set_badge",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "SidebarShell._group_items",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "SidebarShell._rebuild_list",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "SidebarShell._place_indicator",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "SidebarShell.show_group",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "SidebarShell.select",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "SidebarShell._page_anim",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "SidebarShell.step",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "SidebarShell.focus_search",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "SidebarShell.toggle_chat_pane",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "SidebarShell._layout_chat",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "SidebarShell.resizeEvent",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "SidebarShell.toast",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "SidebarShell.push_chat",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "SidebarShell.clear_chat",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "SidebarShell.set_chat_state",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "SidebarShell.set_activity",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "SidebarShell.set_tally",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "SidebarShell.set_status",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "SidebarShell.pulse",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "SidebarShell.shine",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "SidebarShell.apply_tokens",
+      "rust": "ui::Gui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_hex_to_rgb",
+      "rust": "ui::theme::hex_to_rgb",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_rgb_to_hex",
+      "rust": "ui::theme::rgb_to_hex",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "shade",
+      "rust": "ui::theme::shade",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "mix",
+      "rust": "ui::theme::mix",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_hx",
+      "rust": "ui::theme::hx",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_lum",
+      "rust": "ui::theme::lum",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_sentence_case",
+      "rust": "ui::theme::sentence_case",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_is_caps_label",
+      "rust": "ui::theme::sentence_case",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_studio_resolve",
+      "rust": "ui::theme::studio_resolve",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_studio_fg_role",
+      "rust": "ui::theme::Tokens::get",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_studio_bg_role",
+      "rust": "ui::theme::Tokens::get",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_studio_color",
+      "rust": "ui::theme::col",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_studio_variant",
+      "rust": "ui::widgets::button",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_studio_button_colors",
+      "rust": "ui::widgets::button",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI.__init__",
+      "rust": "ui::Gui::new",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI.ui",
+      "rust": "ui::Gui::tick",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._schedule_ui_tick",
+      "rust": "ui::Gui::tick",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._tab",
+      "rust": "ui::Gui::new",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._st_card",
+      "rust": "ui::widgets::card",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._grid_buttons",
+      "rust": "ui::widgets::grid_buttons",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._section",
+      "rust": "ui::widgets::section",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._field",
+      "rust": "ui::widgets::field",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._apply_palette",
+      "rust": "ui::theme::apply",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._studio_init",
+      "rust": "ui::theme::apply",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._apply_tokens_everywhere",
+      "rust": "ui::theme::apply",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._studio_restyle",
+      "rust": "ui::theme::apply",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._dip",
+      "rust": "ui::theme::apply",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._studio_keys",
+      "rust": "ui::theme::apply",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._studio_finish",
+      "rust": "ui::theme::apply",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._on_page_shown",
+      "rust": "ui::Gui::new",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._minimize_window",
+      "rust": "ui::pages::palette_run",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI.build_unified_dashboard",
+      "rust": "ui::Gui::new",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._build_dashboard_page",
+      "rust": "ui::pages::dashboard",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._paint_console_chips",
+      "rust": "ui::pages::console",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._set_console_filter",
+      "rust": "ui::pages::console",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._clear_console",
+      "rust": "ui::pages::console",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI.update_gui_console",
+      "rust": "ui::Gui::tick",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI.update_status_display",
+      "rust": "ui::Gui::handle",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._update_vm_label",
+      "rust": "ui::Gui::tick",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._count",
+      "rust": "ui::widgets::spark",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._draw_okbar",
+      "rust": "ui::widgets::spark",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._spark_pulse",
+      "rust": "ui::widgets::spark",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._draw_sparks",
+      "rust": "ui::widgets::spark",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._dash_tick",
+      "rust": "ui::Gui::dash_tick",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._process_ui_queue_body",
+      "rust": "ui::Gui::tick",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._build_music_page",
+      "rust": "ui::pages::music",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._build_vmconfig_page",
+      "rust": "ui::pages::vm_config",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI.build_commands_tab",
+      "rust": "ui::pages::commands",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._build_settings_page",
+      "rust": "ui::pages::settings",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI.build_extra_tab",
+      "rust": "ui::pages3::extra",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._spin",
+      "rust": "ui::widgets::spin",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._osv_set",
+      "rust": "ui::pages2::osvoting",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._osv_clashes",
+      "rust": "ui::pages2::osvoting",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._osv_set_style",
+      "rust": "ui::pages2::osvoting",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._osv_set_cmd",
+      "rust": "ui::pages2::osvoting",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI.build_osvoting_tab",
+      "rust": "ui::pages2::osvoting",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._refresh_osvote",
+      "rust": "ui::pages2::Forms2::refresh_osvote",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._snaps_for",
+      "rust": "ui::pages2::snaps_for",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._vm_lists_reload",
+      "rust": "ui::pages2::Forms2::vm_lists_reload",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._vm_lists_rerender",
+      "rust": "ui::pages2::osvoting",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._vm_program_button",
+      "rust": "ui::pages2::prog_button",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._vm_program_dialog",
+      "rust": "ui::pages2::prog_dialog",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._vm_program_save",
+      "rust": "ui::pages2::vm_program_save",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._osv_apply_snaps",
+      "rust": "ui::pages2::osvoting",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._osv_save",
+      "rust": "ui::pages2::osvoting",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._osv_switch_now",
+      "rust": "ui::pages2::osvoting",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._osv_cancel",
+      "rust": "ui::pages2::osvoting",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._osv_reset_cd",
+      "rust": "ui::pages2::osvoting",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._osvote_live_refresh",
+      "rust": "ui::pages2::osvoting",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI.build_realpc_tab",
+      "rust": "ui::pages3::realpc",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI.build_automation_tab",
+      "rust": "ui::pages3::automation",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._refresh_auto_list",
+      "rust": "ui::pages3::automation",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI.build_eventlog_tab",
+      "rust": "ui::pages3::eventlog",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI.build_appearance_tab",
+      "rust": "ui::pages3::appearance",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._refresh_appearance_marks",
+      "rust": "ui::pages3::appearance",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI.build_obs_tab",
+      "rust": "ui::pages3::obs",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._obs_guard_refresh",
+      "rust": "ui::pages3::obs",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI.build_keys_tab",
+      "rust": "ui::pages3::keys",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI.build_mouse_tab",
+      "rust": "ui::pages3::mouse",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI.build_macros_tab",
+      "rust": "ui::pages3::macros",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI.build_moderation_tab",
+      "rust": "ui::pages3::moderation",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._refresh_mod_list",
+      "rust": "ui::pages3::moderation",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI.build_snapshots_tab",
+      "rust": "ui::pages3::snapshots",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI.build_overlays_tab",
+      "rust": "ui::pages3::overlays",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._pulse_opts",
+      "rust": "ui::pages3::overlays",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._pulse_url",
+      "rust": "ui::pages3::pulse_url",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._pulse_set",
+      "rust": "ui::pages3::overlays",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._build_pulse_card",
+      "rust": "ui::pages3::overlays",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._open_url",
+      "rust": "ui::pages3::overlays",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._copy",
+      "rust": "ui::pages3::overlays",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI.build_chattools_tab",
+      "rust": "ui::pages3::chattools",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI.build_system_tab",
+      "rust": "ui::pages3::system",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._ai_set",
+      "rust": "ui::pages2::ai",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._ai_get",
+      "rust": "ui::pages2::ai",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._ai_spin",
+      "rust": "ui::pages2::ai",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._ai_seg",
+      "rust": "ui::pages2::ai",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._ai_toggle",
+      "rust": "ui::pages2::ai",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI.build_ai_tab",
+      "rust": "ui::pages2::ai",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._ai_toggle_enabled",
+      "rust": "ui::pages2::ai",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._ai_start",
+      "rust": "ui::pages2::ai",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._ai_step_once",
+      "rust": "ui::pages2::ai",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._ai_cur_provider",
+      "rust": "ui::pages2::ai",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._ai_fill_conn",
+      "rust": "ui::pages2::ai",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._ai_save_conn",
+      "rust": "ui::pages2::ai",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._ai_url_done",
+      "rust": "ui::pages2::ai",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._ai_pick_provider",
+      "rust": "ui::pages2::ai",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._ai_fill_models",
+      "rust": "ui::pages2::ai",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._ai_pick_model",
+      "rust": "ui::pages2::ai",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._ai_detect",
+      "rust": "ui::pages2::ai",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._ai_detected",
+      "rust": "ui::pages2::ai",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._ai_pick_vm",
+      "rust": "ui::pages2::ai",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._ai_switch_vm",
+      "rust": "ui::pages2::ai",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._ai_save_task",
+      "rust": "ui::pages2::ai",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._ai_save_prompt",
+      "rust": "ui::pages2::ai",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._ai_save_profile",
+      "rust": "ui::pages2::ai",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._ai_show_prompt",
+      "rust": "ui::pages2::ai",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._ai_reflect_now",
+      "rust": "ui::pages2::ai",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._ai_search_run",
+      "rust": "ui::pages2::ai",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._ai_add_learning",
+      "rust": "ui::pages2::ai",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._ai_delete_learning",
+      "rust": "ui::pages2::ai",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._ai_export",
+      "rust": "ui::pages2::ai",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._ai_refresh",
+      "rust": "ui::pages2::ai",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI.build_replay_tab",
+      "rust": "ui::pages3::replay",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI.build_media_tab",
+      "rust": "ui::pages3::media",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI.build_quicktype_tab",
+      "rust": "ui::pages3::quicktype",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._refresh_snippets",
+      "rust": "ui::pages3::quicktype",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI.build_winapps_tab",
+      "rust": "ui::pages3::winapps",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI.build_backup_tab",
+      "rust": "ui::pages3::backup",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI.build_help_tab",
+      "rust": "ui::pages3::help",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._render_help",
+      "rust": "ui::pages3::help",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI.build_diagnostics_tab",
+      "rust": "ui::pages3::diagnostics",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._copy_diag",
+      "rust": "ui::pages3::diagnostics",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI.build_changevm_tab",
+      "rust": "ui::pages2::changevm",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._cv_refresh",
+      "rust": "ui::pages2::changevm",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._cv_apply_snaps",
+      "rust": "ui::pages2::changevm",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._cv_save",
+      "rust": "ui::pages2::changevm",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI.build_command_power_tab",
+      "rust": "ui::pages2::command_power",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._cp_save",
+      "rust": "ui::pages2::command_power",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._discord_mark_frame",
+      "rust": "ui::pages2::discord",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._discord_logo",
+      "rust": "ui::pages2::discord",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI.build_discord_tab",
+      "rust": "ui::pages2::discord",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._paint_discord_mode",
+      "rust": "ui::pages2::discord",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._set_discord_hint",
+      "rust": "ui::pages2::discord",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._sync_security_marks",
+      "rust": "ui::pages2::discord",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._refresh_discord_page",
+      "rust": "ui::pages2::discord",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._discord_poll",
+      "rust": "ui::pages2::discord",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI.build_vms_tab",
+      "rust": "ui::pages2::vms",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._render_vms",
+      "rust": "ui::pages2::vms",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._select_vmx",
+      "rust": "ui::pages2::vms",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._vmw_action",
+      "rust": "ui::pages2::vmw_action",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._drain_ui_calls",
+      "rust": "ui::Gui::tick",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._motion_level_name",
+      "rust": "ui::pages3::set_motion",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.set_motion",
+      "rust": "ui::pages3::set_motion",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.toast",
+      "rust": "ui::Gui::toast",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._build_tab",
+      "rust": "ui::pages::show",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.on_macro_select",
+      "rust": "ui::pages::commands",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.auto_refresh_vbox_ui",
+      "rust": "ui::pages::Forms::auto_refresh_vbox_ui",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._apply_vbox_refresh",
+      "rust": "ui::pages::Forms::take_bg",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._vm_list_changed",
+      "rust": "ui::pages::Forms::take_bg",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._palette_run",
+      "rust": "ui::pages::palette_run",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._palette_actions",
+      "rust": "ui::pages::palette_actions",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._ok_target",
+      "rust": "ui::widgets::okbar",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._okbar_step",
+      "rust": "ui::widgets::okbar",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._ui_sec",
+      "rust": "ui::Gui::tick",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.process_ui_queue",
+      "rust": "ui::Gui::tick",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._fill_discord_combos",
+      "rust": "ui::pages2::discord",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._fill_channel_combos",
+      "rust": "ui::pages2::discord",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._on_discord_pick",
+      "rust": "ui::pages2::discord",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._apply_changevm_enabled",
+      "rust": "ui::pages2::changevm",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._cv_available_vms",
+      "rust": "ui::pages2::Forms2::cv_refresh",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._vnc_tick",
+      "rust": "ui::pages2::vms",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._browse_vmrun",
+      "rust": "ui::pages2::vms",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._browse_vm_folder",
+      "rust": "ui::pages2::vms",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._eventlog_tick",
+      "rust": "ui::pages3::eventlog",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._load_log",
+      "rust": "ui::pages3::load_log",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.set_text_size",
+      "rust": "ui::pages3::set_text_size",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.apply_accent",
+      "rust": "ui::pages3::apply_accent",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._set_tokens",
+      "rust": "ui::theme::studio_resolve",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.apply_theme",
+      "rust": "ui::pages3::apply_theme",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.toggle_dark_light",
+      "rust": "ui::pages3::toggle_dark_light",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._toggle_low_power",
+      "rust": "ui::pages::toggle_low_power",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._toggle_console",
+      "rust": "ui::pages3::toggle_console",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._sys_diag_tick",
+      "rust": "ui::pages3::system",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_on_main",
+      "rust": "app::App::ui (UiEvent channel)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "qt_call_sync",
+      "rust": "app::App::ui (UiEvent channel)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_QtMessageBox._show",
+      "rust": "rfd::FileDialog / egui::Window",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_QtMessageBox.showinfo",
+      "rust": "rfd::FileDialog / egui::Window",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_QtMessageBox.showwarning",
+      "rust": "rfd::FileDialog / egui::Window",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_QtMessageBox.showerror",
+      "rust": "rfd::FileDialog / egui::Window",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_QtMessageBox.askyesno",
+      "rust": "rfd::FileDialog / egui::Window",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_QtMessageBox.askokcancel",
+      "rust": "rfd::FileDialog / egui::Window",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_QtFileDialog.askopenfilename",
+      "rust": "rfd::FileDialog / egui::Window",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_QtFileDialog.asksaveasfilename",
+      "rust": "rfd::FileDialog / egui::Window",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_QtFileDialog.askdirectory",
+      "rust": "rfd::FileDialog / egui::Window",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_QtSimpleDialog.askstring",
+      "rust": "rfd::FileDialog / egui::Window",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_QtSimpleDialog.askinteger",
+      "rust": "rfd::FileDialog / egui::Window",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ModernDialog.__init__",
+      "rust": "rfd::FileDialog / egui::Window",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ModernDialog._accept_default",
+      "rust": "rfd::FileDialog / egui::Window",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ModernDialog._finish",
+      "rust": "rfd::FileDialog / egui::Window",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ModernDialog.keyPressEvent",
+      "rust": "rfd::FileDialog / egui::Window",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ModernDialog._paint_panel",
+      "rust": "rfd::FileDialog / egui::Window",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ModernDialog._paint_icon",
+      "rust": "rfd::FileDialog / egui::Window",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ModernDialog.showEvent",
+      "rust": "rfd::FileDialog / egui::Window",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ModernDialog.run",
+      "rust": "rfd::FileDialog / egui::Window",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "draw_icon",
+      "rust": "(not needed in Rust: Qt icon painter; egui pages use text labels)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "paint_logo",
+      "rust": "(not needed in Rust: Qt icon painter; egui pages use text labels)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtLabel.config",
+      "rust": "egui::Ui::label",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtLabel.cget",
+      "rust": "egui::Ui::label",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "L",
+      "rust": "egui::Ui::label",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "row_widget",
+      "rust": "egui::Ui::horizontal",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Divider.__init__",
+      "rust": "egui::Ui::separator",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Divider.paintEvent",
+      "rust": "egui::Ui::separator",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "TextArea.__init__",
+      "rust": "egui::TextEdit::multiline",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "TextArea.get",
+      "rust": "egui::TextEdit::multiline",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "TextArea.set",
+      "rust": "egui::TextEdit::multiline",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "TextArea.delete",
+      "rust": "egui::TextEdit::multiline",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "TextArea.insert",
+      "rust": "egui::TextEdit::multiline",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "FormGrid.__init__",
+      "rust": "egui::Grid",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "FormGrid.field",
+      "rust": "egui::Grid",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "FormGrid.full",
+      "rust": "egui::Grid",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "SearchBox.__init__",
+      "rust": "egui::TextEdit",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "SearchBox.mousePressEvent",
+      "rust": "egui::TextEdit",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "SearchBox.paintEvent",
+      "rust": "egui::TextEdit",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "handle_exception",
+      "rust": "egui::TextEdit",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Spinner.__init__",
+      "rust": "(not needed in Rust: egui widget animations)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Spinner.start",
+      "rust": "(not needed in Rust: egui widget animations)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Spinner.stop",
+      "rust": "(not needed in Rust: egui widget animations)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Spinner._frame",
+      "rust": "(not needed in Rust: egui widget animations)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "Spinner.paintEvent",
+      "rust": "(not needed in Rust: egui widget animations)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "LogoMark.__init__",
+      "rust": "(not needed in Rust: egui widget animations)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "LogoMark.shine",
+      "rust": "(not needed in Rust: egui widget animations)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "LogoMark._set_shine",
+      "rust": "(not needed in Rust: egui widget animations)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "LogoMark.set_caret",
+      "rust": "(not needed in Rust: egui widget animations)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "LogoMark.enterEvent",
+      "rust": "(not needed in Rust: egui widget animations)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "LogoMark.paintEvent",
+      "rust": "(not needed in Rust: egui widget animations)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtVar.__init__",
+      "rust": "(not needed in Rust: egui is immediate mode; no bound variables)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtVar.get",
+      "rust": "(not needed in Rust: egui is immediate mode; no bound variables)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtVar.set",
+      "rust": "(not needed in Rust: egui is immediate mode; no bound variables)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtVar.on_change",
+      "rust": "(not needed in Rust: egui is immediate mode; no bound variables)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_user_logo",
+      "rust": "(not needed in Rust: no custom logo files in the egui side nav)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI.make_scrollable",
+      "rust": "(not needed in Rust: Qt widget plumbing; egui builds the page directly)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._btn",
+      "rust": "(not needed in Rust: Qt widget plumbing; egui builds the page directly)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._st_label",
+      "rust": "(not needed in Rust: Qt widget plumbing; egui builds the page directly)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._st_button",
+      "rust": "(not needed in Rust: Qt widget plumbing; egui builds the page directly)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._row",
+      "rust": "(not needed in Rust: Qt widget plumbing; egui builds the page directly)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._add_dashboard_buttons",
+      "rust": "(not needed in Rust: Qt widget plumbing; egui builds the page directly)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._bind_tab_scroll",
+      "rust": "(not needed in Rust: Qt widget plumbing; egui builds the page directly)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI.toggle_ctk",
+      "rust": "(not needed in Rust: Qt widget plumbing; egui builds the page directly)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI.toggle_ttkbootstrap",
+      "rust": "(not needed in Rust: Qt widget plumbing; egui builds the page directly)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._bind_secret_replay",
+      "rust": "(not needed in Rust: Qt widget plumbing; egui builds the page directly)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._apply_motion_level",
+      "rust": "(not needed in Rust: egui animates and repaints itself)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._motion_start",
+      "rust": "(not needed in Rust: egui animates and repaints itself)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._dash_enter",
+      "rust": "(not needed in Rust: egui animates and repaints itself)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._rise",
+      "rust": "(not needed in Rust: egui animates and repaints itself)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._health_frame",
+      "rust": "(not needed in Rust: egui animates and repaints itself)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI._update_every",
+      "rust": "(not needed in Rust: updater left out of the port)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._register_scroll",
+      "rust": "(not needed in Rust: egui ScrollArea scrolls smoothly itself)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._run_repaint_hooks",
+      "rust": "(not needed in Rust: egui repaints every frame)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "QtAppUI.show_welcome_guide",
+      "rust": "ui::guide::show",
+      "date": "2026-12-04"
     }
   ]
 }
