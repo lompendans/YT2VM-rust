@@ -3,3 +3,7 @@ plugins/*
 __pycache__/
 # the market server is kept private - never commit it
 market_server/
+
+# Rust build output
+/target/
+.cargo/

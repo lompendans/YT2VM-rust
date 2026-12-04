@@ -1,0 +1,20 @@
+//! YT2VM — Rust port of https://github.com/reallyiron/YT2VM (original by @Reallyiron).
+#![recursion_limit = "512"]
+#![allow(dead_code)]
+
+mod config;
+mod encfilter;
+mod keyboard;
+mod logging;
+mod paths;
+mod queue;
+mod vbox;
+
+fn main() {
+    paths::enter_appdir();
+    logging::plog("INIT", format!("YT2VM {} (Rust) starting", paths::VERSION));
+    let vms = vbox::init_default_vm();
+    let res = config::load_settings(&vbox::vm_name(), &vbox::vbox_manage_cmd());
+    logging::plog("INIT", format!("vms={vms:?} settings keys={}", res.config.0.len()));
+    logging::out_flush(std::time::Duration::from_secs(2));
+}

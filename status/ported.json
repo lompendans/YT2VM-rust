@@ -1,0 +1,395 @@
+{
+  "_note": "Python qualname in yt2vm.py -> Rust item that replaces it. tools/status.py turns this into status/index.html.",
+  "ported": [
+    {
+      "py": "write_log",
+      "rust": "logging::write_log",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_out_thread_name",
+      "rust": "logging::thread_name",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "plog",
+      "rust": "logging::plog",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_out_write",
+      "rust": "logging::out_write",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_out_pump",
+      "rust": "logging::out_pump",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "out_flush",
+      "rust": "logging::out_flush",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "plog_throttled",
+      "rust": "logging::plog_throttled",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_out_start",
+      "rust": "logging::OUT",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_trace",
+      "rust": "logging::trace",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "log_event",
+      "rust": "logging::log_event",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "log_crash",
+      "rust": "logging::log_crash",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "dbg",
+      "rust": "logging::dbg",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "dbg_run",
+      "rust": "logging::dbg_run",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "safe_json_dump",
+      "rust": "logging::safe_json_dump",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_jlog_flush",
+      "rust": "logging::jlog_flush",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_jlog_loop",
+      "rust": "logging::jlog_add",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_jlog_add",
+      "rust": "logging::jlog_add",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "append_to_json_log",
+      "rust": "logging::append_to_json_log",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "append_to_all_msgs_log",
+      "rust": "logging::append_to_all_msgs_log",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "log_vote_action",
+      "rust": "logging::log_vote_action",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "log_music_action",
+      "rust": "logging::log_music_action",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "console_log",
+      "rust": "logging::console_log",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_appdir",
+      "rust": "paths::appdir",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "find_vmrun",
+      "rust": "vbox::find_vmrun",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "run_vbox",
+      "rust": "vbox::run_vbox",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "is_vbox_lock_error",
+      "rust": "vbox::is_vbox_lock_error",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_active_backend",
+      "rust": "vbox::active_backend",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "resolve_vbox_path",
+      "rust": "vbox::resolve_vbox_path",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "get_all_vbox_vms",
+      "rust": "vbox::get_all_vbox_vms",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "get_vbox_snapshots",
+      "rust": "vbox::get_vbox_snapshots",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "normalize_payload",
+      "rust": "encfilter::normalize_payload",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_enc_wordy",
+      "rust": "encfilter::enc_wordy",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_enc_shape",
+      "rust": "encfilter::enc_shape",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_enc_blob",
+      "rust": "encfilter::enc_blob",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_enc_codey",
+      "rust": "encfilter::enc_codey",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_enc_b85",
+      "rust": "encfilter::enc_b85",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_enc_int_bytes",
+      "rust": "encfilter::enc_int_bytes",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_enc_texty",
+      "rust": "encfilter::enc_texty",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_enc_meaning",
+      "rust": "encfilter::enc_meaning",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_enc_decodings",
+      "rust": "encfilter::enc_decodings",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_enc_confirm",
+      "rust": "encfilter::enc_confirm",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_enc_seq_bytes",
+      "rust": "encfilter::enc_seq_bytes",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_enc_scan",
+      "rust": "encfilter::enc_scan",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_RecentIds.__init__",
+      "rust": "encfilter::RecentIds::new",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_RecentIds.add",
+      "rust": "encfilter::RecentIds::add",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_RecentIds.__contains__",
+      "rust": "encfilter::RecentIds::contains",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_RecentIds.__len__",
+      "rust": "encfilter::RecentIds::len",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_RecentIds.clear",
+      "rust": "encfilter::RecentIds::clear",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "OffenderList.add",
+      "rust": "encfilter::OffenderList::add",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "OffenderList.discard",
+      "rust": "encfilter::OffenderList::discard",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "OffenderList.blocked",
+      "rust": "encfilter::OffenderList::blocked",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "OffenderList.expire",
+      "rust": "encfilter::OffenderList::expire",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "payload_is_dangerous",
+      "rust": "keyboard::payload_is_dangerous",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "is_dead_key",
+      "rust": "keyboard::is_dead_key",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_wait_seconds",
+      "rust": "keyboard::wait_seconds",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "get_typed_codes",
+      "rust": "keyboard::get_typed_codes",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "clean_text",
+      "rust": "keyboard::clean_text",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "parse_xy",
+      "rust": "keyboard::parse_xy",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "safe_int",
+      "rust": "keyboard::safe_int",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "escape_html",
+      "rust": "keyboard::escape_html",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "FairCommandQueue.__init__",
+      "rust": "queue::FairCommandQueue::new",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "FairCommandQueue._limit",
+      "rust": "queue::FairCommandQueue::limit",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "FairCommandQueue._note",
+      "rust": "queue::FairCommandQueue::note",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "FairCommandQueue._viewer_jobs",
+      "rust": "queue::FairCommandQueue::put_job",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "FairCommandQueue.put",
+      "rust": "queue::FairCommandQueue::put",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "FairCommandQueue.put_nowait",
+      "rust": "queue::FairCommandQueue::put",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "FairCommandQueue.put_job",
+      "rust": "queue::FairCommandQueue::put_job",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "FairCommandQueue._next_job",
+      "rust": "queue::FairCommandQueue::next_job",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "FairCommandQueue.get",
+      "rust": "queue::FairCommandQueue::get",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "FairCommandQueue.get_nowait",
+      "rust": "queue::FairCommandQueue::get_nowait",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "FairCommandQueue.qsize",
+      "rust": "queue::FairCommandQueue::qsize",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "FairCommandQueue.empty",
+      "rust": "queue::FairCommandQueue::is_empty",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "FairCommandQueue.clear",
+      "rust": "queue::FairCommandQueue::clear",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "FairCommandQueue.waiting_viewers",
+      "rust": "queue::FairCommandQueue::waiting_viewers",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "FairCommandQueue.pending_for",
+      "rust": "queue::FairCommandQueue::pending_for",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_sanitize_config",
+      "rust": "config::sanitize_config",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.load_settings",
+      "rust": "config::load_settings",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.save_settings",
+      "rust": "config::save_settings",
+      "date": "2026-12-04"
+    }
+  ]
+}
