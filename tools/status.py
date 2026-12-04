@@ -103,10 +103,23 @@ def cell_class(f):
     return "lo" if f["left_out"] else ("ok" if f.get("rust") else "todo")
 
 
+def square_size(n, w, h):
+    """Largest square side so that n squares fit in a w x h box."""
+    lo, hi = 0.5, max(0.5, min(w, h))
+    for _ in range(40):
+        mid = (lo + hi) / 2
+        if int(w // mid) * int(h // mid) >= n:
+            lo = mid
+        else:
+            hi = mid
+    return lo
+
+
 def render_group(name, fns, w, h):
-    """A group box of size w x h px with one cell per function."""
-    fns = sorted(fns, key=lambda f: -f["lines"])
-    cells = squarify([(f["lines"], f) for f in fns], 0, 0, w, h)
+    """A group box of size w x h px filled with one equal square per function, in source order."""
+    s = square_size(len(fns), w, h)
+    cols = max(1, int(w // s))
+    cells = [((i % cols) * s, (i // cols) * s, s, s, f) for i, f in enumerate(fns)]
     parts = []
     for cx, cy, cw, ch, f in cells:
         tip = f"{f['py']} ({f['lines']} lines)"
@@ -130,8 +143,8 @@ def group_label(name, fns):
 
 
 def render_treemap_section(groups, width, height):
-    order = sorted(groups.items(), key=lambda kv: -sum(f["lines"] for f in kv[1]))
-    boxes = squarify([(sum(f["lines"] for f in fns), (name, fns)) for name, fns in order], 0, 0, width, height)
+    order = sorted(groups.items(), key=lambda kv: -len(kv[1]))
+    boxes = squarify([(len(fns), (name, fns)) for name, fns in order], 0, 0, width, height)
     out = [f'<div class="map" style="width:{width}px;height:{height}px">']
     for x, y, w, h, (name, fns) in boxes:
         out.append(f'<div class="grp" style="left:{x:.2f}px;top:{y:.2f}px;width:{w:.2f}px;height:{h:.2f}px" '
@@ -178,10 +191,10 @@ def main():
     groups = {}
     for f in fns:
         groups.setdefault(f["group"], []).append(f)
-    size = {g: sum(f["lines"] for f in v) for g, v in groups.items()}
-    large = {g: v for g, v in groups.items() if size[g] >= 1500}
-    medium = {g: v for g, v in groups.items() if 250 <= size[g] < 1500}
-    small = {g: v for g, v in groups.items() if size[g] < 250}
+    size = {g: len(v) for g, v in groups.items()}
+    large = {g: v for g, v in groups.items() if size[g] >= 100}
+    medium = {g: v for g, v in groups.items() if 20 <= size[g] < 100}
+    small = {g: v for g, v in groups.items() if size[g] < 20}
 
     todo = [f for f in fns if not f["left_out"]]
     done = [f for f in todo if f.get("rust")]
@@ -246,7 +259,7 @@ a{{color:#58a6ff}}
 <h2>{stats_line("Small areas", [f for v in small.values() for f in v])}</h2>
 {render_small_section(small)}
 <footer>* {left_out_n} functions for plugins, the plugin market and the self-updater are left out of the port for now and don't count.
-Each cell is one function or method in <a href="../yt2vm.py">yt2vm.py</a> {html.escape(version_of_source())}, sized by its lines; hover for its name and the Rust item that replaces it.
+Each square is one function or method in <a href="../yt2vm.py">yt2vm.py</a> {html.escape(version_of_source())}; hover for its name and the Rust item that replaces it.
 Generated {dt.date.today().isoformat()} by <code>tools/status.py</code> from <code>status/ported.json</code>.
 Original YT2VM by <a href="https://github.com/reallyiron/YT2VM">@Reallyiron</a>.</footer>
 </main></body></html>
