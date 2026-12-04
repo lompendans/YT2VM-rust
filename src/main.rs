@@ -8,6 +8,7 @@ mod keyboard;
 mod logging;
 mod paths;
 mod queue;
+mod state;
 mod vbox;
 
 fn main() {

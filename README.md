@@ -4,7 +4,11 @@ A Rust port of [YT2VM](https://github.com/reallyiron/YT2VM) by **@Reallyiron**. 
 
 > **Work in progress.** The port is not usable as a replacement yet. See the status page for exactly what is done.
 
-**Status:** [`status/index.html`](status/index.html). Every function in the original `yt2vm.py` is one cell. Green = ported, grey = still Python only, striped = left out for now.
+## Status
+
+[![Port status](status/status.svg)](status/index.html)
+
+Every square is one function in the original `yt2vm.py`. Green = ported, grey = still Python only, striped = left out for now. The interactive version (hover a square to see the function and the Rust code that replaces it) is [`status/index.html`](status/index.html).
 
 ## Goal
 
@@ -47,6 +51,8 @@ After porting a function, add it to `status/ported.json` (Python name, Rust item
 ```
 python tools/status.py
 ```
+
+This rewrites both `status/index.html` and `status/status.svg`.
 
 To regenerate the encoding-filter test cases from the original Python filter (`tests/enc_parity.json`), extract the `_enc_*` block of `yt2vm.py` into `encfilter_py.py` and run `python tests/gen_enc_parity.py <its folder> tests/enc_parity.json`.
 

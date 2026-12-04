@@ -19,6 +19,7 @@ SRC = os.path.join(ROOT, "yt2vm.py")
 PORTED = os.path.join(ROOT, "status", "ported.json")
 PARITY = os.path.join(ROOT, "tests", "enc_parity.json")
 OUT = os.path.join(ROOT, "status", "index.html")
+OUT_SVG = os.path.join(ROOT, "status", "status.svg")
 
 # Top-level functions are grouped by where they sit in yt2vm.py (2.5.0).
 AREAS = [
@@ -267,7 +268,69 @@ Original YT2VM by <a href="https://github.com/reallyiron/YT2VM">@Reallyiron</a>.
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w", encoding="utf-8") as f:
         f.write(page)
+    badges = [("functions ported", f"{p:.2f}%", pcol), ("lines ported", f"{lines_done}/{lines_all}", "#2ea043")]
+    if parity:
+        badges.append(("encoding filter vs Python", f"{len(cases)}/{len(cases)}", "#2ea043"))
+    badges.append(("ported in 7 days", f"+{recent} functions", "#2f81f7"))
+    with open(OUT_SVG, "w", encoding="utf-8") as f:
+        f.write(render_svg(fns, large, medium, small, badges))
     print(f"{len(done)}/{len(todo)} functions ({p:.2f}%), {lines_done}/{lines_all} lines, {left_out_n} left out -> {OUT}")
+
+
+SVG_FILL = {"ok": "#2ea043", "todo": "#5b6068", "lo": "url(#lo)"}
+
+
+def svg_group(name, fns, x, y, w, h):
+    s = square_size(len(fns), w, h)
+    cols = max(1, int(w // s))
+    out = [f'<rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" fill="#1b1d20" stroke="#111214"/>']
+    for i, f in enumerate(fns):
+        cx, cy = x + (i % cols) * s, y + (i // cols) * s
+        out.append(f'<rect x="{cx:.1f}" y="{cy:.1f}" width="{s:.1f}" height="{s:.1f}" fill="{SVG_FILL[cell_class(f)]}" '
+                   f'stroke="#26292d" stroke-width=".5"><title>{html.escape(f["py"])}</title></rect>')
+    if w > 40 and h > 14:
+        out.append(f'<text x="{x + 3:.1f}" y="{y + 13:.1f}" class="l">{html.escape(name[: max(3, int(w / 7))])}</text>')
+    return "".join(out)
+
+
+def render_svg(fns, large, medium, small, badges):
+    """Static picture of the status page for the README (GitHub can't show the HTML page there)."""
+    W = 1000
+    out, y = [], 10
+    x = 10
+    for label, value, color in badges:
+        lw, vw = 12 + 7.4 * len(label), 12 + 7.8 * len(value)
+        out.append(f'<rect x="{x:.0f}" y="{y}" width="{lw:.0f}" height="24" fill="#4a4d52"/>'
+                   f'<text x="{x + 6:.0f}" y="{y + 17}" class="b">{html.escape(label)}</text>'
+                   f'<rect x="{x + lw:.0f}" y="{y}" width="{vw:.0f}" height="24" fill="{color}"/>'
+                   f'<text x="{x + lw + 6:.0f}" y="{y + 17}" class="b">{html.escape(value)}</text>')
+        x += lw + vw + 8
+    y += 50
+    out.append(f'<text x="10" y="{y}" class="h">{html.escape(stats_line("All of yt2vm.py*", fns))}</text>')
+    for title, groups, height in (("Large areas", large, 220), ("Medium areas", medium, 220)):
+        y += 30
+        out.append(f'<text x="10" y="{y}" class="h">{html.escape(stats_line(title, [f for v in groups.values() for f in v]))}</text>')
+        y += 10
+        order = sorted(groups.items(), key=lambda kv: -len(kv[1]))
+        for bx, by, bw, bh, (name, gf) in squarify([(len(v), (n, v)) for n, v in order], 10, y, W - 20, height):
+            out.append(svg_group(name, gf, bx, by, bw, bh))
+        y += height
+    y += 30
+    out.append(f'<text x="10" y="{y}" class="h">{html.escape(stats_line("Small areas", [f for v in small.values() for f in v]))}</text>')
+    y += 10
+    cols, tw, th = 11, (W - 20 - 10 * 2) / 11, 26
+    for i, (name, gf) in enumerate(sorted(small.items(), key=lambda kv: kv[0].lower().lstrip("_"))):
+        out.append(svg_group(name, gf, 10 + (i % cols) * (tw + 2), y + (i // cols) * (th + 2), tw, th))
+    y += ((len(small) + cols - 1) // cols) * (th + 2) + 24
+    out.append(f'<text x="10" y="{y}" class="f">Green = ported to Rust, grey = still Python only, striped = left out for now '
+               f'(plugins, plugin market, self-updater). One square per function in yt2vm.py.</text>')
+    y += 14
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{y}" viewBox="0 0 {W} {y}">'
+            '<defs><pattern id="lo" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">'
+            '<rect width="6" height="6" fill="#2a2d31"/><rect width="3" height="6" fill="#363a40"/></pattern>'
+            '<style>text{font-family:Segoe UI,Helvetica,Arial,sans-serif;fill:#e6e6e6}.b{font-size:13px;fill:#fff}'
+            '.h{font-size:16px}.l{font-size:12px;paint-order:stroke;stroke:#000;stroke-width:2.5px}.f{font-size:12px;fill:#9a9ea5}</style></defs>'
+            f'<rect width="{W}" height="{y}" fill="#111214"/>' + "".join(out) + "</svg>\n")
 
 
 def version_of_source():

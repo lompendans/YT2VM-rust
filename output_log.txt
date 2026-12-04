@@ -1,0 +1,2 @@
+[18:58:57.236] [config::tests::san] [SETTINGS  ] repaired settings with the wrong type: auto_start, stats_interval, typing_speed, app_name, snippets, viewer_rate_limit
+[18:58:57.236] [queue::tests::per_] [QUEUE     ] spam has too many commands waiting - dropped their oldest so their newest runs (total dropped this way: 1)
