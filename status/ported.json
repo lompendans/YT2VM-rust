@@ -2385,6 +2385,141 @@
       "py": "ChatPlaysApp.on_closing",
       "rust": "App::on_closing (chatplays.rs)",
       "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.save_custom_cmd",
+      "rust": "App::save_custom_cmd (settings.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.delete_custom_cmd",
+      "rust": "App::delete_custom_cmd (settings.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.refresh_macro_list",
+      "rust": "App::macro_list (settings.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.update_say_admin",
+      "rust": "App::update_say_admin (settings.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.save_vbox_settings",
+      "rust": "App::save_vbox_settings (settings.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.save_general_settings",
+      "rust": "App::save_general_settings (settings.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._save_vmware_settings",
+      "rust": "App::save_vmware_settings (settings.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._scan_vms",
+      "rust": "App::scan_vms (settings.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.save_obs",
+      "rust": "App::save_obs (settings.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.toggle_overlay_chat",
+      "rust": "App::toggle_overlay_chat (settings.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.set_overlay_scale",
+      "rust": "App::set_overlay_scale (settings.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.toggle_split_overlay",
+      "rust": "App::toggle_split_overlay (settings.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.toggle_247",
+      "rust": "App::toggle_247 (settings.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.toggle_chat",
+      "rust": "App::toggle_chat (settings.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.cycle_layout",
+      "rust": "App::cycle_layout (settings.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.toggle_pause_chat",
+      "rust": "App::toggle_pause_chat (settings.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.cycle_vm",
+      "rust": "App::cycle_vm (settings.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._skip_song",
+      "rust": "App::skip_song (settings.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.send_flash_ui",
+      "rust": "App::send_flash_ui (settings.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.launch_relay",
+      "rust": "App::launch_relay (settings.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._open_relay",
+      "rust": "App::open_relay (settings.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._backup_config",
+      "rust": "App::backup_config (settings.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._save_snaplist",
+      "rust": "App::save_snaplist (settings.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._clear_server_log",
+      "rust": "App::clear_server_log (settings.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._reload_settings",
+      "rust": "App::reload_settings (settings.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._quick_save_settings",
+      "rust": "App::quick_save_settings (settings.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._restart_app",
+      "rust": "App::restart_app (settings.rs)",
+      "date": "2026-12-04"
     }
   ]
 }

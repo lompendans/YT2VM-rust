@@ -22,6 +22,7 @@ mod pico;
 mod queue;
 mod rfb;
 mod secrets;
+mod settings;
 mod state;
 mod vbcom;
 mod vbox;

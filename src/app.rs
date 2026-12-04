@@ -173,6 +173,9 @@ pub struct App {
     pub ai_capture: Mutex<Option<Vec<String>>>,
     pub ai_probe_res: Mutex<Option<Value>>,
     pub threads: crate::chatplays::Threads,
+    /// Last .vmx scan (root, files) for the VMware page.
+    pub vmx_found: Mutex<Option<(String, Vec<String>)>>,
+    pub relay_proc: Mutex<Option<std::process::Child>>,
     me: once_cell::sync::OnceCell<std::sync::Weak<App>>,
 }
 
@@ -251,6 +254,8 @@ impl App {
             ai_capture: Mutex::new(None),
             ai_probe_res: Mutex::new(None),
             threads: Default::default(),
+            vmx_found: Mutex::new(None),
+            relay_proc: Mutex::new(None),
             me: once_cell::sync::OnceCell::new(),
         }
     }
