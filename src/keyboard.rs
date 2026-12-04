@@ -150,17 +150,22 @@ const IP_GRABBERS: &[&str] = &[
     "2no.co", "ipstack", "ipdata", "showmyip", "myipaddress", "ip-lookup", "iplocator",
 ];
 
+/// yt2vm.py `_dpl`: the built-in list plus words mods add with !blockword (until restart).
+pub static DPL: once_cell::sync::Lazy<parking_lot::RwLock<Vec<String>>> =
+    once_cell::sync::Lazy::new(|| parking_lot::RwLock::new(DANGEROUS.iter().map(|s| s.to_string()).collect()));
+
 /// Which dangerous fragment `text` contains (also through leetspeak), if any.
-pub fn payload_is_dangerous(text: &str) -> Option<&'static str> {
+pub fn payload_is_dangerous(text: &str) -> Option<String> {
     let raw = text.to_lowercase();
-    if let Some(f) = DANGEROUS.iter().find(|f| raw.contains(**f)) {
-        return Some(f);
+    let dpl = DPL.read();
+    if let Some(f) = dpl.iter().find(|f| raw.contains(f.as_str())) {
+        return Some(f.clone());
     }
     let norm = normalize_payload(text);
-    DANGEROUS.iter().chain(IP_GRABBERS).copied().find(|frag| {
+    dpl.iter().map(|s| s.as_str()).chain(IP_GRABBERS.iter().copied()).find(|frag| {
         let nf = normalize_payload(frag);
-        nf.len() >= 4 && norm.contains(&nf)
-    })
+        nf.chars().count() >= 4 && norm.contains(&nf)
+    }).map(|s| s.to_string())
 }
 
 /// Drop characters outside the BMP.
@@ -208,8 +213,8 @@ mod tests {
         assert!(is_dead_key('^', "GERMAN"));
         assert!(!is_dead_key('^', "FRENCH"));
         assert_eq!(payload_is_dangerous("open sh0utd0wn now"), None);
-        assert_eq!(payload_is_dangerous("shutdown /s"), Some("shutdown"));
-        assert_eq!(payload_is_dangerous("go to gr4bify dot link"), Some("grabify"));
+        assert_eq!(payload_is_dangerous("shutdown /s"), Some("shutdown".to_string()));
+        assert_eq!(payload_is_dangerous("go to gr4bify dot link"), Some("grabify".to_string()));
         assert_eq!(parse_xy("10,20", 0, 16384), Some((10, 20)));
         assert_eq!(parse_xy("10", 0, 16384), None);
         assert_eq!(safe_int("3.9", None, None), Some(3));

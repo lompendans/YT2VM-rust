@@ -703,7 +703,7 @@ impl App {
                 }
                 "!flash" => {
                     if is_admin && !arg.is_empty() {
-                        self.send_flash(&arg);
+                        self.send_flash(&arg, "info", 6);
                     }
                     continue;
                 }

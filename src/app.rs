@@ -45,6 +45,10 @@ pub enum UiEvent {
     Status(String),
     SyncSecurityMarks,
     VmListChanged,
+    /// Window title suffix (!title)
+    Title(String),
+    /// low_power changed: re-apply animation level
+    ApplyMotionLevel,
 }
 
 #[derive(Default)]
@@ -84,6 +88,24 @@ pub struct AppState {
     pub executor_tick: f64,
     pub admins: HashSet<String>,
     pub owners: HashSet<String>,
+    // executor
+    pub vmrun_cache: Option<(f64, bool)>,
+    pub last_cmd_ok_t: f64,
+    pub last_cmd_err_t: f64,
+    pub last_vmw_err_t: f64,
+    pub efail_count: u32,
+    pub consecutive_failures: u32,
+    pub watchdog_action_level: u32,
+    pub exec_err_streak: u32,
+    pub ultra_speed: bool,
+    pub pico_enabled: bool,
+    pub pico_target: String,
+    pub vm_maintenance: bool,
+    pub executor_id: u64,
+    pub exec_user: Option<String>,
+    pub exec_current: String,
+    pub exec_started: f64,
+    pub exec_done: Option<(String, String, String)>,
 }
 
 pub struct App {
@@ -94,6 +116,8 @@ pub struct App {
     pub cmd_queue: FairCommandQueue<Action>,
     pub ui_tx: Sender<UiEvent>,
     pub ui_rx: Receiver<UiEvent>,
+    pub running: std::sync::atomic::AtomicBool,
+    pub votes: crate::votes::VoteTable,
 }
 
 impl App {
@@ -114,6 +138,8 @@ impl App {
             },
             vmx_path: cfg.str("vmx_path", ""),
             last_command_time: now_f(),
+            ultra_speed: cfg.bool("ultra_speed", false),
+            pico_target: cfg.str("pico_target", "vm"),
             ..Default::default()
         };
         vbox::G.write().backend = st.backend.clone();
@@ -128,6 +154,8 @@ impl App {
             cmd_queue: FairCommandQueue::new(Box::new(move |k, d| qcfg.read().f64(k, d))),
             ui_tx,
             ui_rx,
+            running: std::sync::atomic::AtomicBool::new(true),
+            votes: Default::default(),
         }
     }
 

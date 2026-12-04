@@ -32,6 +32,13 @@ The original `yt2vm.py` stays in this repo as the reference for the port, and th
 | `src/encfilter.rs` | the encoding filter (`_enc_scan` and helpers), `OffenderList`, `_RecentIds` | **5,608 messages give the same result and reason as the Python filter** |
 | `src/keyboard.rs` | scancode tables (`keycodes.json`), `get_typed_codes`, dead keys, `!wait` parsing, `payload_is_dangerous` | unit test |
 | `src/queue.rs` | `FairCommandQueue` | unit test |
+| `src/state.rs` | chat history, avatars, overlay icons, VM status, stats, live overlay values | unit test |
+| `src/app.rs` | app state, `log`, `trigger_command` / chains, VM list, OS-vote aliases | |
+| `src/commands.rs` | `parse_command`, `_split_chain` (macros), security gate, command power, encoding-filter policy | unit test |
+| `src/vminput.rs` | keyboard input to the VM through VBoxManage (`_vb_type`, `_tap`, ...) | unit test |
+| `src/executor.rs` | `executor_loop`, `run_cmd_worker`, `_run_watched`, `_vm_is_running` | unit test |
+| `src/votes.rs` | `process_vote`, `_vote_run`, `_vote_say`, vote expiry | unit test |
+| `src/modcmds.rs` | `_handle_mod_command` (ban, timeout, lockdown, ...), `send_flash` | unit test |
 
 Settings files are read and written in the same format, so a `settings.json` from the Python version keeps working.
 

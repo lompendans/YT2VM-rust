@@ -675,6 +675,66 @@
       "py": "ChatPlaysApp._type_char",
       "rust": "vminput::type_char",
       "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._maint_messages",
+      "rust": "executor::maint_messages",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._maint_who",
+      "rust": "executor::maint_who",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._vm_is_running",
+      "rust": "executor::App::vm_is_running",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._vm_is_running_blocking",
+      "rust": "executor::App::vm_is_running_blocking",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.run_cmd_worker",
+      "rust": "executor::App::run_cmd_worker",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._run_watched",
+      "rust": "executor::App::run_watched",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.executor_loop",
+      "rust": "executor::App::executor_loop",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._vote_say",
+      "rust": "votes::App::vote_say",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.process_vote",
+      "rust": "votes::App::process_vote",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._vote_run",
+      "rust": "votes::App::vote_run",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._handle_mod_command",
+      "rust": "modcmds::App::handle_mod_command",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp.send_flash",
+      "rust": "modcmds::App::send_flash",
+      "date": "2026-12-04"
     }
   ]
 }

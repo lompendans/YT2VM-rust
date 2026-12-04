@@ -6,14 +6,17 @@ mod app;
 mod commands;
 mod config;
 mod encfilter;
+mod executor;
 mod keyboard;
 mod logging;
+mod modcmds;
 mod paths;
 mod pending;
 mod queue;
 mod state;
 mod vbox;
 mod vminput;
+mod votes;
 
 fn main() {
     paths::enter_appdir();
