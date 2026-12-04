@@ -1290,6 +1290,16 @@
       "py": "_spawn",
       "rust": "logging::spawn",
       "date": "2026-12-04"
+    },
+    {
+      "py": "start_flask",
+      "rust": "web::start_flask",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "app_icon_bytes",
+      "rust": "web::app_icon_bytes",
+      "date": "2026-12-04"
     }
   ]
 }

@@ -453,3 +453,8 @@ pub fn dump_all_stacks(reason: &str) -> String {
     plog("STACKS", &blob);
     blob
 }
+
+/// threading.active_count(): named threads plus the main thread.
+pub fn thread_count() -> usize {
+    THREADS.lock().len() + 1
+}

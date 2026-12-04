@@ -21,6 +21,7 @@ mod vbox;
 mod vmctl;
 mod vminput;
 mod vmware;
+mod web;
 mod votes;
 #[cfg(windows)]
 mod win32dlg;
