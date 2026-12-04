@@ -21,15 +21,6 @@ impl App {
     pub fn send_help(&self, _user: &str, _is_mod: bool, _is_admin: bool, _is_owner: bool, _src: &str) {
         not_ported("_send_help");
     }
-    pub fn ai_chat_cmd(&self, _cmd: &str, _arg: &str, _user: &str, _is_admin: bool) {
-        not_ported("_ai_chat_cmd");
-    }
-    pub fn ai_chat_feed(&self, _user: &str, _text: &str, _src: &str) {
-        // the AI player is not ported yet; nothing to feed
-    }
-    pub fn ai_capture_note(&self, _clean_user: &str, _note: &str) {
-        // only used while the AI player runs a step
-    }
     pub fn mod_changevm(&self, _user: &str, _arg: &str, _is_owner: bool) {
         not_ported("_mod_changevm");
     }
@@ -46,9 +37,6 @@ impl App {
     }
     pub fn start_replay(&self) {
         not_ported("start_replay");
-    }
-    pub fn ai_on_exec(&self, _cmd: &str, _arg: &str, _user: &str) {
-        // the AI player is not ported yet
     }
     /// Ported: yt2vm.py _chat_pane_msg (lives here until the window module exists).
     pub fn chat_pane_msg(&self, user: &str, text: &str, is_mod: bool, is_owner: bool, src: &str) {

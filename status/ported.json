@@ -1885,6 +1885,336 @@
       "py": "ChatPlaysApp.tick_music_engine",
       "rust": "music::App::tick_music_engine",
       "date": "2026-12-04"
+    },
+    {
+      "py": "ai_base_url",
+      "rust": "ai::ai_base_url",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_ai_is_local_host",
+      "rust": "ai::ai_is_local_host",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ai_conn_error",
+      "rust": "ai::ai_conn_error",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_ai_http",
+      "rust": "ai::ai_http",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_ai_vision_by_name",
+      "rust": "ai::ai_vision_by_name",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ai_probe",
+      "rust": "ai::ai_probe",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ai_chat",
+      "rust": "ai::ai_chat",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ai_parse_reply",
+      "rust": "ai::ai_parse_reply",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ai_shot_to_jpeg",
+      "rust": "ai::ai_shot_to_jpeg",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "_ai_diff",
+      "rust": "ai::ai_diff",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "AIMemory.__init__",
+      "rust": "ai::AIMemory::open",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "AIMemory._clean",
+      "rust": "ai::clean",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "AIMemory.add",
+      "rust": "ai::add",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "AIMemory.event",
+      "rust": "ai::event",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "AIMemory.flush",
+      "rust": "ai::flush",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "AIMemory._terms",
+      "rust": "ai::AIMemory::terms",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "AIMemory.search",
+      "rust": "ai::search",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "AIMemory.recent",
+      "rust": "ai::recent",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "AIMemory.top",
+      "rust": "ai::top",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "AIMemory.events_since",
+      "rust": "ai::events_since",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "AIMemory.last_event_id",
+      "rust": "ai::last_event_id",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "AIMemory.delete",
+      "rust": "ai::delete",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "AIMemory.counts",
+      "rust": "ai::counts",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "AIMemory.export",
+      "rust": "ai::export",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "AIMemory.close",
+      "rust": "ai::close",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "AIAgent.__init__",
+      "rust": "ai::AIAgent::new",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "AIAgent.cfg",
+      "rust": "ai::AIAgent::cfg",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "AIAgent.cfg_int",
+      "rust": "ai::AIAgent::cfg_int",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "AIAgent.cfg_float",
+      "rust": "ai::AIAgent::cfg_float",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "AIAgent.target_vm",
+      "rust": "ai::AIAgent::target_vm",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "AIAgent.profile",
+      "rust": "ai::AIAgent::profile",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "AIAgent.pcfg",
+      "rust": "ai::AIAgent::pcfg",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "AIAgent.log",
+      "rust": "ai::AIAgent::log",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "AIAgent.save_state",
+      "rust": "ai::AIAgent::save_state",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "AIAgent.on_chat",
+      "rust": "ai::AIAgent::on_chat",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "AIAgent.on_exec",
+      "rust": "ai::AIAgent::on_exec",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "AIAgent.ask",
+      "rust": "ai::AIAgent::ask",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "AIAgent.teach",
+      "rust": "ai::AIAgent::teach",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "AIAgent.running",
+      "rust": "ai::AIAgent::running",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "AIAgent.start",
+      "rust": "ai::AIAgent::start",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "AIAgent.pause",
+      "rust": "ai::AIAgent::pause",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "AIAgent.resume",
+      "rust": "ai::AIAgent::resume",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "AIAgent.stop",
+      "rust": "ai::AIAgent::stop",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "AIAgent.step_once",
+      "rust": "ai::AIAgent::step_once",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "AIAgent._sleep",
+      "rust": "ai::AIAgent::sleep",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "AIAgent._run",
+      "rust": "ai::AIAgent::run",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "AIAgent._why_wait",
+      "rust": "ai::AIAgent::why_wait",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "AIAgent._screenshot",
+      "rust": "ai::AIAgent::screenshot",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "AIAgent._commands_help",
+      "rust": "ai::AIAgent::commands_help",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "AIAgent._blocked",
+      "rust": "ai::AIAgent::blocked",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "AIAgent._system_prompt",
+      "rust": "ai::AIAgent::system_prompt",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "AIAgent._context",
+      "rust": "ai::AIAgent::context",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "AIAgent._think_param",
+      "rust": "ai::AIAgent::think_param",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "AIAgent._call_model",
+      "rust": "ai::AIAgent::call_model",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "AIAgent._step",
+      "rust": "ai::AIAgent::step",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "AIAgent._say",
+      "rust": "ai::AIAgent::say",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "AIAgent._finish_task",
+      "rust": "ai::AIAgent::finish_task",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "AIAgent._execute",
+      "rust": "ai::AIAgent::execute",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "AIAgent.reflect",
+      "rust": "ai::AIAgent::reflect",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._ai_chat_cmd",
+      "rust": "App::ai_chat_cmd (ai.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._ai_set_task",
+      "rust": "App::ai_set_task (ai.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._ai_boot",
+      "rust": "App::ai_boot (ai.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._ai_boot_done",
+      "rust": "App::ai_boot_done (ai.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._ai_idle_learn",
+      "rust": "App::ai_idle_learn (ai.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._ai_shutdown",
+      "rust": "App::ai_shutdown (ai.rs)",
+      "date": "2026-12-04"
+    },
+    {
+      "py": "ChatPlaysApp._ai_chat_feed",
+      "rust": "App::ai_chat_feed (ai.rs)",
+      "date": "2026-12-04"
     }
   ]
 }

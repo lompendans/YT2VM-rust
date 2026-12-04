@@ -2,6 +2,7 @@
 #![recursion_limit = "512"]
 #![allow(dead_code)]
 
+mod ai;
 mod app;
 mod commands;
 mod config;

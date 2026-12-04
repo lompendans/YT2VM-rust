@@ -104,6 +104,7 @@ pub struct AppState {
     pub recent_bot_messages: VecDeque<String>,
     pub replay_buffer: VecDeque<Value>,
     pub ai_last_chain: f64,
+    pub ai_cmd_t: HashMap<(String, String), f64>,
     pub executor_tick: f64,
     pub admins: HashSet<String>,
     pub owners: HashSet<String>,
@@ -120,6 +121,7 @@ pub struct AppState {
     pub pico_enabled: bool,
     pub pico_target: String,
     pub vm_maintenance: bool,
+    pub switching_vm: bool,
     pub executor_id: u64,
     pub exec_user: Option<String>,
     pub exec_current: String,
@@ -166,6 +168,9 @@ pub struct App {
     pub discord: std::sync::Arc<crate::discord::DiscordBridge>,
     pub sendfile_lock: Mutex<()>,
     pub music: crate::music::Music,
+    pub ai: std::sync::Arc<crate::ai::AIAgent>,
+    pub ai_capture: Mutex<Option<Vec<String>>>,
+    pub ai_probe_res: Mutex<Option<Value>>,
     me: once_cell::sync::OnceCell<std::sync::Weak<App>>,
 }
 
@@ -214,6 +219,7 @@ impl App {
         let cfg = std::sync::Arc::new(RwLock::new(cfg));
         let qcfg = cfg.clone();
         let dcfg = cfg.clone();
+        let acfg = cfg.clone();
         Self {
             cfg,
             st: Mutex::new(st),
@@ -231,6 +237,9 @@ impl App {
             discord: crate::discord::DiscordBridge::new(dcfg),
             sendfile_lock: Mutex::new(()),
             music: Default::default(),
+            ai: crate::ai::AIAgent::new(acfg),
+            ai_capture: Mutex::new(None),
+            ai_probe_res: Mutex::new(None),
             me: once_cell::sync::OnceCell::new(),
         }
     }
@@ -239,6 +248,7 @@ impl App {
     pub fn new_arc(cfg: Config) -> std::sync::Arc<Self> {
         let a = std::sync::Arc::new(Self::new(cfg));
         let _ = a.me.set(std::sync::Arc::downgrade(&a));
+        a.ai.attach(&a);
         a
     }
 
@@ -272,6 +282,9 @@ impl App {
 
     pub fn log_full(&self, user: &str, message: &str, tag: &str, mut is_mod: bool, mut is_owner: bool) {
         static TAG_RE: Lazy<Regex> = Lazy::new(|| Regex::new(r"(?i)\[(error|warn|vote|alert|success|started)\]\s*").unwrap());
+        if self.ai_capture_log(user, message) {
+            return;
+        }
         let mut user = user.to_string();
         if user == "[system]" || user.to_lowercase() == "system" || user == "[SYSTEM]" {
             user = "[system]".into();
