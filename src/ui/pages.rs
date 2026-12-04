@@ -242,7 +242,10 @@ pub fn show(g: &mut Gui, ui: &mut Ui, page: &str) {
     let app = g.app.clone();
     g.f.take_bg(&app);
     match page {
-        "Dashboard" => dashboard(g, ui),
+        "Dashboard" => {
+            let vis = ui.available_height();
+            scroll(ui, |ui| dashboard(g, ui, vis))
+        }
         "VM Config" => scroll(ui, |ui| vm_config(g, ui)),
         "Commands" => commands(g, ui),
         "Settings" => scroll(ui, |ui| settings(g, ui)),
@@ -290,7 +293,8 @@ fn metric(ui: &mut Ui, g: &Gui, title: &str, val: &str, val_role: &str, sub: &st
     });
 }
 
-fn dashboard(g: &mut Gui, ui: &mut Ui) {
+fn dashboard(g: &mut Gui, ui: &mut Ui, vis: f32) {
+    let y0 = ui.cursor().top();
     let t = g.tok.clone();
     let app = g.app.clone();
     let (viewers, likes) = {
@@ -367,20 +371,23 @@ fn dashboard(g: &mut Gui, ui: &mut Ui) {
             if i > 0 {
                 p.line_segment([egui::pos2(x, rect.top() + 12.0), egui::pos2(x, rect.bottom() - 12.0)], egui::Stroke::new(1.0, t.get("line")));
             }
-            let c = egui::pos2(x + 26.0, rect.center().y);
+            let c = egui::pos2(x + 20.0, rect.center().y);
             if *on {
                 let ph = (ui.input(|i| i.time) % 2.0 / 2.0) as f32;
                 p.circle_filled(c, 3.5 + 4.0 * ph, t.get("ok").gamma_multiply(0.35 * (1.0 - ph)));
             }
             p.circle_filled(c, 3.5, if *on { t.get("ok") } else { t.get("faint") });
-            p.text(egui::pos2(x + 42.0, rect.center().y - 8.0), egui::Align2::LEFT_CENTER, *nice, fui(8.0), t.get("muted"));
-            p.text(egui::pos2(x + 42.0, rect.center().y + 8.0), egui::Align2::LEFT_CENTER, if *on { a.as_str() } else { b }, fsemi(9.5), if *on { t.get("hi") } else { t.get("muted") });
+            p.text(egui::pos2(x + 33.0, rect.center().y - 8.0), egui::Align2::LEFT_CENTER, *nice, fui(8.0), t.get("muted"));
+            p.text(egui::pos2(x + 33.0, rect.center().y + 8.0), egui::Align2::LEFT_CENTER, if *on { a.as_str() } else { b }, fsemi(9.5), if *on { t.get("hi") } else { t.get("muted") });
         }
     });
     ui.add_space(10.0);
+    // Columns are as tall as the left stack or the rest of the view, whichever is bigger;
+    // the whole page scrolls when the window is too short, so nothing gets clipped.
+    let rest = (vis - (ui.cursor().top() - y0) - 20.0).max(360.0);
     ui.horizontal_top(|ui| {
-        ui.allocate_ui_with_layout(egui::vec2(372.0, ui.available_height()), egui::Layout::top_down(egui::Align::Min), |ui| {
-            egui::ScrollArea::vertical().id_salt("dashleft").show(ui, |ui| {
+        let left_h = ui.allocate_ui_with_layout(egui::vec2(360.0, 0.0), egui::Layout::top_down(egui::Align::Min), |ui| {
+            {
                 ui.set_width(360.0);
                 card(ui, &t, Some("Stream"), Some("YouTube link, @handle or video ID"), |ui| {
                     let mut url = app.st.lock().url_entry.clone();
@@ -456,10 +463,17 @@ fn dashboard(g: &mut Gui, ui: &mut Ui) {
                         }
                     });
                 });
-            });
-        });
+            }
+        })
+        .response
+        .rect
+        .height();
         ui.add_space(14.0);
-        ui.vertical(|ui| console(g, ui));
+        let h = left_h.max(rest);
+        ui.allocate_ui_with_layout(egui::vec2(ui.available_width(), h), egui::Layout::top_down(egui::Align::Min), |ui| {
+            ui.set_min_height(h);
+            console(g, ui)
+        });
     });
 }
 

@@ -661,7 +661,8 @@ impl Gui {
             ui.painter().rect_filled(r, CornerRadius::ZERO, t.get("line"));
         };
         div(ui);
-        let foot_h = 46.0;
+        // divider + spacing + 30 px toggle/button row + bottom padding
+        let foot_h = 30.0 + 10.0 + 14.0 + 3.0 * ui.spacing().item_spacing.y + 2.0;
         let list_h = (ui.available_height() - foot_h).max(40.0);
         ui.allocate_ui(egui::vec2(ui.available_width(), list_h), |ui| {
             if self.chat.is_empty() {
@@ -689,7 +690,7 @@ impl Gui {
             widgets::toggle_f(ui, &t, &mut self.chat_follow, "Follow new messages", 9.0);
             ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
                 ui.add_space(14.0);
-                if widgets::btn(ui, &t, "Clear", "neutral", "sm", Some(""), None).clicked() {
+                if widgets::btn(ui, &t, "Clear", "neutral", "sm", Some("trash"), None).clicked() {
                     self.chat.clear();
                     self.chat_count = 0;
                 }
