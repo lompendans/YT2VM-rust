@@ -176,9 +176,9 @@ impl App {
         }
     }
 
-    /// _open_folder: the folder the exe is in. Returns an error line for the backup page.
+    /// _open_folder: the folder settings and logs live in. Returns an error line for the backup page.
     pub fn open_folder(&self) -> Option<String> {
-        let folder = std::env::current_exe().ok().and_then(|p| p.parent().map(|d| d.to_string_lossy().into_owned())).unwrap_or_else(|| ".".into());
+        let folder = crate::paths::data_dir().to_string_lossy().into_owned();
         open_path(&folder).err().map(|e| format!("error: {e}"))
     }
 

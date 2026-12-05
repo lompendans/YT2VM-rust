@@ -169,7 +169,7 @@ pub fn overlay_icon_svg(name: &str, color: Option<&str>) -> Option<String> {
     let name = name.trim().to_lowercase();
     let (builtin, default) = builtin_icon(&name)?;
     let mut svg = builtin.to_string();
-    for folder in [appdir().join("assets").join("icons"), appdir().join("icons")] {
+    for folder in [crate::paths::data_dir().join("icons"), appdir().join("assets").join("icons"), appdir().join("icons")] {
         let fp = folder.join(format!("{name}.svg"));
         if let Ok(md) = std::fs::metadata(&fp) {
             if md.is_file() && md.len() < 200_000 {

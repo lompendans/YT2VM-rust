@@ -40,7 +40,7 @@ pub static SUFFIX: Lazy<String> = Lazy::new(|| {
     }
 });
 
-/// Directory that holds settings, logs and data (next to the executable).
+/// Folder the executable lives in.
 pub fn appdir() -> PathBuf {
     std::env::current_exe()
         .ok()
@@ -49,9 +49,54 @@ pub fn appdir() -> PathBuf {
         .unwrap_or_else(|| std::env::current_dir().unwrap_or_default())
 }
 
-/// Python does `os.chdir(_appdir())` on start; we do the same so relative names work.
+/// Folder that holds settings, logs and data: `%APPDATA%\YT2VM` (or `$XDG_CONFIG_HOME/YT2VM`,
+/// `~/.config/YT2VM`). A file named `portable` or `portable.txt` next to the exe keeps
+/// everything next to the exe instead, like the Python version.
+pub fn data_dir() -> PathBuf {
+    static DIR: Lazy<PathBuf> = Lazy::new(|| {
+        let exe = appdir();
+        if exe.join("portable").exists() || exe.join("portable.txt").exists() {
+            return exe;
+        }
+        let base = std::env::var_os("APPDATA")
+            .map(PathBuf::from)
+            .or_else(|| std::env::var_os("XDG_CONFIG_HOME").map(PathBuf::from))
+            .or_else(|| std::env::var_os("HOME").map(|h| PathBuf::from(h).join(".config")));
+        match base.map(|b| b.join("YT2VM")) {
+            Some(d) if std::fs::create_dir_all(&d).is_ok() => d,
+            _ => exe,
+        }
+    });
+    DIR.clone()
+}
+
+/// One-time copy of an old exe-folder setup (settings, logs, stats, AI db ...) into the data
+/// folder, so updating to this build keeps everything. Files are copied, never moved.
+fn migrate_from_exe_dir(data: &std::path::Path) {
+    let exe = appdir();
+    if exe == data || data.join(settings_file()).exists() || !exe.join(settings_file()).exists() {
+        return;
+    }
+    let Ok(rd) = std::fs::read_dir(&exe) else { return };
+    for e in rd.flatten() {
+        let p = e.path();
+        if !p.is_file() {
+            continue;
+        }
+        let ext = p.extension().and_then(|x| x.to_str()).unwrap_or("").to_ascii_lowercase();
+        if matches!(ext.as_str(), "exe" | "pdb" | "dll" | "py" | "pyc" | "zip") {
+            continue;
+        }
+        let _ = std::fs::copy(&p, data.join(e.file_name()));
+    }
+}
+
+/// Python does `os.chdir(_appdir())` on start; we chdir into the data folder so every
+/// relative file name (settings.json, logs, stats ...) lands there.
 pub fn enter_appdir() {
-    let _ = std::env::set_current_dir(appdir());
+    let d = data_dir();
+    migrate_from_exe_dir(&d);
+    let _ = std::env::set_current_dir(&d);
 }
 
 fn sfx(base: &str, ext: &str) -> String {
