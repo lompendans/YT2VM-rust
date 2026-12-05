@@ -4,7 +4,7 @@
 use once_cell::sync::Lazy;
 use std::path::PathBuf;
 
-pub const VERSION: &str = "2.5.0";
+pub const VERSION: &str = "2.5.1";
 
 /// `--multistream` -> 2, `--multistreamN` -> N+1, otherwise 1.
 pub static INSTANCE_ID: Lazy<u32> = Lazy::new(|| {
