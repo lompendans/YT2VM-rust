@@ -249,6 +249,7 @@ pub fn show(g: &mut Gui, ui: &mut Ui, page: &str) {
         "VM Config" => scroll(ui, |ui| vm_config(g, ui)),
         "Commands" => commands(g, ui),
         "Settings" => scroll(ui, |ui| settings(g, ui)),
+        "Updates" => scroll(ui, |ui| super::updates::page(g, ui)),
         "Music Queue" => scroll(ui, |ui| music(g, ui)),
         _ => {
             if !pages2::show(g, ui, page) && !pages3::show(g, ui, page) {

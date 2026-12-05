@@ -8,6 +8,7 @@ pub mod pages3;
 pub mod theme;
 pub mod widgets;
 pub mod icons;
+pub mod updates;
 
 use eframe::egui;
 use crate::app::{App, UiEvent};
@@ -32,9 +33,9 @@ pub fn poke() {
     }
 }
 
-/// Nav groups (yt2vm.py _ng). Plugins / Plugin Market / Plugin Docs / Updates are left out of the port.
+/// Nav groups (yt2vm.py _ng). Plugins / Plugin Market / Plugin Docs are left out of the port.
 pub const NAV: &[(&str, &[&str])] = &[
-    ("Main", &["Dashboard", "VM Config", "Commands", "AI", "Settings"]),
+    ("Main", &["Dashboard", "VM Config", "Commands", "AI", "Settings", "Updates"]),
     ("Control", &["Keys", "Mouse", "Macros", "Quick Type", "Win Apps"]),
     ("Machine", &["VMS", "Snapshots", "ChangeVM", "Command Power", "OS Voting", "Real PC", "System"]),
     ("Stream", &["OBS", "Discord", "Overlays", "Media", "Music Queue", "Chat Tools", "Moderation"]),
@@ -54,6 +55,7 @@ pub fn page_blurb(page: &str) -> &'static str {
         "Commands" => "Built-in chat commands and your own macros.",
         "AI" => "Let a vision AI watch the VM and play it with chat commands, learning as it goes.",
         "Settings" => "Prefix, layout, timings and how much load chat is allowed to put on the VM.",
+        "Updates" => "How often YT2VM looks for a new version on GitHub, and what it does when it finds one.",
         "Keys" => "Send keys, text and combos straight into the VM.",
         "Mouse" => "Move, click and scroll inside the VM.",
         "Macros" => "One-click command sequences.",
@@ -192,6 +194,7 @@ pub struct Gui {
     pub guide: Option<guide::Guide>,
     pub last_in_group: HashMap<String, String>,
     pub chat_follow: bool,
+    pub upd_restore_ask: bool,
     pub chat_count: usize,
     applied_theme: (String, String, i64),
     title: String,
@@ -238,6 +241,7 @@ impl Gui {
             guide: if std::path::Path::new(guide::GUIDE_FLAG).exists() { None } else { Some(guide::Guide::new()) },
             last_in_group: HashMap::new(),
             chat_follow: true,
+            upd_restore_ask: false,
             chat_count: 0,
             applied_theme: (theme_key, accent, delta),
             title: String::new(),
@@ -841,6 +845,7 @@ impl eframe::App for Gui {
             .rect;
         self.toasts_layer(&ctx, main);
         self.palette_layer(&ctx);
+        updates::dialogs(self, &ctx);
         if let Some(mut gd) = self.guide.take() {
             let name = self.app.st.lock().app_name.clone();
             if guide::show(&ctx, &t, &mut gd, &name) {

@@ -5843,8 +5843,8 @@
     },
     {
       "py": "QtAppUI._update_every",
-      "rust": "(not needed in Rust: updater left out of the port)",
-      "date": "2026-12-04"
+      "rust": "updater::every",
+      "date": "2026-12-05"
     },
     {
       "py": "ChatPlaysApp._register_scroll",
@@ -5860,6 +5860,176 @@
       "py": "QtAppUI.show_welcome_guide",
       "rust": "ui::guide::show",
       "date": "2026-12-04"
+    },
+    {
+      "py": "_update_guard_check",
+      "rust": "updater::guard_check",
+      "date": "2026-12-05"
+    },
+    {
+      "py": "_update_urls",
+      "rust": "updater::repo (GitHub Releases of the fork)",
+      "date": "2026-12-05"
+    },
+    {
+      "py": "_src_hash",
+      "rust": "updater::check (sha256 vs the release asset digest)",
+      "date": "2026-12-05"
+    },
+    {
+      "py": "update_supported",
+      "rust": "updater::supported",
+      "date": "2026-12-05"
+    },
+    {
+      "py": "update_check",
+      "rust": "updater::check",
+      "date": "2026-12-05"
+    },
+    {
+      "py": "update_download",
+      "rust": "updater::download + updater::verify",
+      "date": "2026-12-05"
+    },
+    {
+      "py": "update_install",
+      "rust": "updater::install",
+      "date": "2026-12-05"
+    },
+    {
+      "py": "UpdateBar.__init__",
+      "rust": "widgets::okbar (ui/updates.rs dialogs)",
+      "date": "2026-12-05"
+    },
+    {
+      "py": "UpdateBar._set",
+      "rust": "widgets::okbar",
+      "date": "2026-12-05"
+    },
+    {
+      "py": "UpdateBar._tick",
+      "rust": "widgets::okbar",
+      "date": "2026-12-05"
+    },
+    {
+      "py": "UpdateBar.set_value",
+      "rust": "updater::progress",
+      "date": "2026-12-05"
+    },
+    {
+      "py": "UpdateBar.paintEvent",
+      "rust": "widgets::okbar",
+      "date": "2026-12-05"
+    },
+    {
+      "py": "QtAppUI.build_updates_tab",
+      "rust": "ui::updates::page",
+      "date": "2026-12-05"
+    },
+    {
+      "py": "QtAppUI._set_update_every",
+      "rust": "ui::updates::page (When to check)",
+      "date": "2026-12-05"
+    },
+    {
+      "py": "QtAppUI._set_update_mode",
+      "rust": "ui::updates::page (When an update is found)",
+      "date": "2026-12-05"
+    },
+    {
+      "py": "QtAppUI._update_next_label",
+      "rust": "ui::updates::page",
+      "date": "2026-12-05"
+    },
+    {
+      "py": "QtAppUI._build_update_card",
+      "rust": "ui::updates::page",
+      "date": "2026-12-05"
+    },
+    {
+      "py": "QtAppUI._update_set_status",
+      "rust": "updater::set_status",
+      "date": "2026-12-05"
+    },
+    {
+      "py": "QtAppUI._update_paint_buttons",
+      "rust": "ui::updates::page (Install button)",
+      "date": "2026-12-05"
+    },
+    {
+      "py": "ChatPlaysApp._update_mode",
+      "rust": "updater::update_mode",
+      "date": "2026-12-05"
+    },
+    {
+      "py": "ChatPlaysApp._update_schedule",
+      "rust": "updater::start",
+      "date": "2026-12-05"
+    },
+    {
+      "py": "ChatPlaysApp._update_reschedule",
+      "rust": "updater::reschedule",
+      "date": "2026-12-05"
+    },
+    {
+      "py": "ChatPlaysApp._update_guard_clear",
+      "rust": "updater::start (guard clear after 20 s)",
+      "date": "2026-12-05"
+    },
+    {
+      "py": "ChatPlaysApp._whats_new_note",
+      "rust": "updater::start (what's-new toast)",
+      "date": "2026-12-05"
+    },
+    {
+      "py": "ChatPlaysApp.update_check_now",
+      "rust": "updater::check_now",
+      "date": "2026-12-05"
+    },
+    {
+      "py": "ChatPlaysApp._update_check_work",
+      "rust": "updater::check_work",
+      "date": "2026-12-05"
+    },
+    {
+      "py": "ChatPlaysApp._update_prompt",
+      "rust": "ui::updates::dialogs (Update available)",
+      "date": "2026-12-05"
+    },
+    {
+      "py": "ChatPlaysApp.update_install_now",
+      "rust": "updater::install_now",
+      "date": "2026-12-05"
+    },
+    {
+      "py": "ChatPlaysApp._update_auto_run",
+      "rust": "updater::install_now",
+      "date": "2026-12-05"
+    },
+    {
+      "py": "ChatPlaysApp._update_progress",
+      "rust": "updater::progress + ui::updates::dialogs",
+      "date": "2026-12-05"
+    },
+    {
+      "py": "ChatPlaysApp._update_install_work",
+      "rust": "updater::install_work",
+      "date": "2026-12-05"
+    },
+    {
+      "py": "ChatPlaysApp.show_changelog",
+      "rust": "ui::updates::page (What's new opens the release notes)",
+      "date": "2026-12-05"
+    },
+    {
+      "py": "ChatPlaysApp._update_ask_restart",
+      "rust": "updater::restart_into",
+      "date": "2026-12-05"
+    },
+    {
+      "py": "ChatPlaysApp._update_restore_backup",
+      "rust": "updater::restore_backup + ui::updates::dialogs",
+      "date": "2026-12-05"
     }
   ]
 }

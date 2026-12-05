@@ -17,7 +17,6 @@ The goal is a 1:1 port of `yt2vm.py` (2.5.0): same commands, same settings file,
 Left out for now:
 
 - **Plugins and the Plugin Market.** Plugins are Python code.
-- **The self-updater.** It replaces `yt2vm.py` from GitHub, which doesn't apply to a compiled program.
 
 The original `yt2vm.py` stays in this repo as the reference for the port, and the status page is generated from it. The original README is in [README.python.md](README.python.md).
 
@@ -50,6 +49,18 @@ You need [Rust](https://rustup.rs) (stable).
 cargo build --release
 cargo test
 ```
+
+## Releases and updates
+
+The app updates itself from the [releases of this repo](https://github.com/lompendans/YT2VM-rust/releases), the way `yt2vm.py` follows the `main` branch of the original. On start (and on the interval picked on the Updates page) it takes the highest version that has a build for the system it runs on, and installs it when that version is the same or higher than its own and the file differs. The old build is kept as `yt2vm.exe.bak-<version>`, and if a new build fails to start three times, the old one is put back.
+
+To publish an update:
+
+1. Raise `VERSION` in `src/paths.rs` (and `version` in `Cargo.toml`).
+2. Build the Windows exe (`cargo build --release`) and the Linux build (`cargo zigbuild --release --target x86_64-unknown-linux-gnu.2.31`, packed as `yt2vm/yt2vm` in `yt2vm-linux-x86_64.tar.gz`).
+3. Create a release tagged `v<version>-rust` with `yt2vm.exe` and `yt2vm-linux-x86_64.tar.gz` attached.
+
+The updater looks for an asset ending in `.exe` on Windows and one with `linux` in its name ending in `.tar.gz` on Linux. `YT2VM_UPDATE_REPO=owner/repo` points it at another repo for testing.
 
 ## Updating the status page
 

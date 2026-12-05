@@ -26,6 +26,7 @@ mod settings;
 mod state;
 mod tools;
 mod ui;
+mod updater;
 mod vbcom;
 mod vbox;
 mod vmctl;
@@ -39,6 +40,7 @@ mod win32dlg;
 
 fn main() {
     paths::enter_appdir();
+    updater::guard_check();
     crash::enable_faulthandler();
     crash::install_console_close();
     logging::plog("INIT", format!("YT2VM {} (Rust) starting", paths::VERSION));
@@ -88,6 +90,7 @@ fn main() {
             logging::plog("DISCORD", "was enabled but no saved token - open the Discord page to paste it");
         }
     }
+    updater::start(&app);
     {
         let a = app.clone();
         let note = res.note.clone();

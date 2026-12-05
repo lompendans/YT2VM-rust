@@ -4,7 +4,7 @@ usage:  python tools/status.py            (run from the repo root)
 
 Every function and method in yt2vm.py is one cell, sized by its line count.
 Green = listed in status/ported.json, grey = still to port, striped = left out
-for now (plugins, plugin market, self-updater).
+for now (plugins, plugin market).
 """
 import ast
 import datetime as dt
@@ -30,13 +30,11 @@ AREAS = [
     (9857, 10171, "Theme studio"), (10171, 10917, "Plugins"), (10917, 11585, "Plugin market"),
     (11585, 11940, "Self-updater"), (11940, 13263, "AI helpers"), (13263, 13308, "Settings"), (24914, 10 ** 9, "Main"),
 ]
-LEFT_OUT_GROUPS = {"Plugins", "Plugin market", "Self-updater", "PluginUI", "_QtModules", "PluginContext",
-                   "PluginAPI", "LoadedPlugin", "PluginManager", "UpdateBar"}
-# top-level functions that belong to the self-updater
-LEFT_OUT_NAMES = {"_update_guard_check"}
-LEFT_OUT_METHOD = re.compile(
-    r"plugin|market|_docs|docs_|changelog|whats_new|^_?update_(check|install|download|mode|schedule|reschedule|guard|auto|"
-    r"progress|ask|restore|set_status|paint|next|prompt)|^build_updates_tab$|^_build_update_card$|^_set_update_(every|mode)$")
+LEFT_OUT_GROUPS = {"Plugins", "Plugin market", "PluginUI", "_QtModules", "PluginContext",
+                   "PluginAPI", "LoadedPlugin", "PluginManager"}
+# top-level functions that are left out (none since the self-updater was ported)
+LEFT_OUT_NAMES = set()
+LEFT_OUT_METHOD = re.compile(r"plugin|market|_docs|docs_")
 
 
 def area_for(line):
@@ -261,7 +259,7 @@ a{{color:#58a6ff}}
 <div class="scroll">{render_treemap_section(medium, 1028, 300)}</div>
 <h2>{stats_line("Small areas", [f for v in small.values() for f in v])}</h2>
 {render_small_section(small)}
-<footer>* {left_out_n} functions for plugins, the plugin market and the self-updater are left out of the port for now and don't count.
+<footer>* {left_out_n} functions for plugins and the plugin market are left out of the port for now and don't count.
 Each square is one function or method in <a href="../yt2vm.py">yt2vm.py</a> {html.escape(version_of_source())}; hover for its name and the Rust item that replaces it.
 Generated {dt.date.today().isoformat()} by <code>tools/status.py</code> from <code>status/ported.json</code>.
 Original YT2VM by <a href="https://github.com/reallyiron/YT2VM">@Reallyiron</a>.</footer>
@@ -325,7 +323,7 @@ def render_svg(fns, large, medium, small, badges):
         out.append(svg_group(name, gf, 10 + (i % cols) * (tw + 2), y + (i // cols) * (th + 2), tw, th))
     y += ((len(small) + cols - 1) // cols) * (th + 2) + 24
     out.append(f'<text x="10" y="{y}" class="f">Green = ported to Rust, grey = still Python only, striped = left out for now '
-               f'(plugins, plugin market, self-updater). One square per function in yt2vm.py.</text>')
+               f'(plugins, plugin market). One square per function in yt2vm.py.</text>')
     y += 14
     return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{y}" viewBox="0 0 {W} {y}">'
             '<defs><pattern id="lo" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">'
