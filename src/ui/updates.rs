@@ -50,7 +50,7 @@ pub fn page(g: &mut Gui, ui: &mut Ui) {
     ui.add_space(10.0);
     card(ui, &t, Some("When to check"), Some("YT2VM always checks right after it starts. Pick how often it checks again while it's running."), |ui| {
         let mut v = updater::every(&app);
-        if segmented(ui, &t, &mut v, EVERY) {
+        if ui.horizontal(|ui| segmented(ui, &t, &mut v, EVERY)).inner {
             app.cfg.write().set("update_every", v.clone());
             app.save_settings();
             updater::reschedule(&app);
@@ -79,7 +79,7 @@ pub fn page(g: &mut Gui, ui: &mut Ui) {
         Some("Update automatically shows the 'Updating To Version' screen and restarts YT2VM by itself. If the VM is busy switching or reverting, it waits for that first."),
         |ui| {
             let mut m = updater::update_mode(&app);
-            if segmented(ui, &t, &mut m, MODES) {
+            if ui.horizontal(|ui| segmented(ui, &t, &mut m, MODES)).inner {
                 app.cfg.write().set("update_mode", m.clone());
                 app.save_settings();
                 updater::reschedule(&app);
